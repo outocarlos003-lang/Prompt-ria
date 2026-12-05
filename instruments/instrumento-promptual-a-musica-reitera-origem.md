@@ -175,3 +175,174 @@ O paradoxo complementa, sem enfraquecer, a arquitetura causal, a recursividade, 
 ## XXIII. CONCILIAÇÃO CUMULATIVA
 
 A composição concilia os fundamentos do instrumento de origem, a influência estética adicional da música-modelo e o recurso paradoxal quando pertinente. Nenhuma camada tem autorização para apagar, substituir, alterar, enfraquecer ou excluir fundamentos anteriores. Se houver incompatibilidade, preserve as instruções de origem e use a referência e o paradoxo somente dentro do espaço compatível. A expansão é cumulativa e complementar.
+
+
+## XIV. ATUALIZAÇÃO — REFERÊNCIA DARK ROMANTISMO E ESTRUTURA VOCAL
+
+### XIV.1. Regra de preservação e transformação
+
+Esta atualização é aditiva e cumulativa. Todo o conteúdo anterior deste instrumento permanece íntegro, inclusive seus princípios, restrições, fontes, critérios, métodos, limites e extensões. As disposições seguintes complementam a identidade artística e a organização vocal; não autorizam apagar, resumir, substituir ou enfraquecer fundamentos anteriores, exceto quando uma instrução expressa da demanda atual exigir adaptação localizada.
+
+A composição fornecida pelo usuário nesta atualização constitui referência integral de atmosfera, desenvolvimento emocional, densidade imagética, intimidade vocal e progressão dramática. Ela não é molde textual obrigatório, banco de versos a reutilizar nem letra a reproduzir em criações futuras. Não reutilize automaticamente as mesmas palavras, frases, imagens, rimas, perguntas, metáforas ou sequências. Cada nova letra deverá nascer de sua própria origem, assunto, tensão e necessidade expressiva. Preserve o padrão linguístico-estético, não a superfície verbal.
+
+### XIV.2. Referência estética: Dark Romantismo
+
+Considere como referência estética variável: romantismo sombrio, confissão íntima, vulnerabilidade, saudade, ausência, memória, silêncio, desejo, contradição, culpa, perda, devoção ambígua, dissolução e resistência. A linguagem poderá combinar imagens concretas e abstratas, perguntas sem resposta imediata, personificação da ausência, espaços interiores, ruídos, ecos, vestígios, lembranças e paradoxos afetivos. A intensidade deve resultar da progressão e da verdade emocional, não do acúmulo de palavras extremas.
+
+A voz parte de uma proximidade quase sussurrada e pode crescer até uma expressão ampla e catártica, preservando clareza, cantabilidade e coerência. Contrastes entre delicadeza e força, presença e ausência, desejo e recusa, permanência e desaparecimento são possibilidades composicionais, nunca requisitos cumulativos. Não transforme sofrimento em glorificação de autodestruição, nem dependência em ideal amoroso. Imagens de morte, afogamento, sangue ou desaparecimento pertencem ao campo metafórico da referência e não devem ser repetidas mecanicamente.
+
+### XIV.3. Estrutura vocal e dinâmica de referência
+
+Use a seguinte estrutura como padrão de organização, adaptável à necessidade da composição:
+
+1. **Automático — início dos vocais:** entrada vocal direta, sem exigir introdução instrumental; a primeira frase já estabelece o estado emocional.
+2. **Verso 1 — breathy, íntimo:** voz próxima, respirada e contida; apresentação da imagem, da ausência ou do conflito.
+3. **Pré-Refrão — crescendo suave:** elevação gradual da tensão, preparando a abertura melódica.
+4. **Refrão — mais intenso, até 170 BPM:** expansão da frase central e do motivo emocional; 170 BPM é teto de referência, não velocidade obrigatória.
+5. **Verso 2 — retorno ao sussurro:** redução de densidade e intensidade; aprofundamento da narrativa por novas imagens, sem repetir mecanicamente o primeiro verso.
+6. **Pré-Refrão — mais tenso:** retomada com maior pressão emocional ou harmônica.
+7. **Refrão — explosão emocional, ainda limpo:** abertura vocal e instrumental, com articulação inteligível e sem exigir distorção vocal.
+8. **Ponte — quase falsetto, etéreo:** suspensão, deslocamento de perspectiva ou revelação; textura aérea e contraste com os refrões.
+9. **Refrão Final — catártico, aberto:** culminação emocional; pode transformar o sentido do motivo principal, sem ser mera cópia do refrão anterior.
+10. **Outro — close-mic, fading:** retorno à proximidade, dissolução gradual e consequência emocional que permanece sem resolução artificial.
+
+A sequência poderá ser adaptada quando a origem da composição pedir outra forma. Não invente seções apenas para preencher o esquema. Se a estrutura for usada, identifique claramente cada seção e mantenha as indicações vocais e dinâmicas correspondentes. O andamento deve servir ao fraseado e à emoção; a referência de até 170 BPM não impõe que toda música seja acelerada.
+
+### XIV.4. Paradoxo e progressão emocional
+
+Quando pertinente, desenvolva contradições simultâneas e emocionalmente coerentes: querer esquecer e continuar chamando; buscar paz e sentir sua dor; desejar retorno e temer a permanência; procurar salvação naquilo que também fere; esconder a voz enquanto grita interiormente. O paradoxo deve evoluir, adquirir consequência e, quando possível, mudar de significado entre verso, refrão, ponte e refrão final. Não o use como coleção de frases de efeito.
+
+Cada seção deve acrescentar informação emocional ou deslocar a perspectiva. O segundo verso não deve simplesmente recontar o primeiro; a ponte deve revelar uma camada ainda não expressa; o refrão final deve culminar ou recontextualizar o motivo central. Repetições são permitidas quando funcionarem como motivo musical, insistência dramática ou transformação semântica.
+
+### XIV.5. Referência textual integral fornecida nesta atualização
+
+O texto abaixo é preservado como material de referência desta atualização. Sua função é demonstrar um exemplo de desenvolvimento lírico, não determinar letras futuras nem autorizar reprodução literal automática.
+
+**Referência 1**
+
+E NO VAZIO QUE VOCÊ DEIXOU
+EU CONSTRUÍ UM MAR DE ILUSÕES
+ONDE TUA VOZ AINDA ME CHAMA
+MESMO DEPOIS DAS DESPEDIDAS
+SE EXISTE SALVAÇÃO EM ESQUECER
+POR QUE EU AINDA REZO POR VOCÊ
+SE ISSO É PAZ
+POR QUE DÓI TANTO
+FICAR EM SILÊNCIO
+TALVEZ EU NUNCA APRENDA A SOLTAR
+TALVEZ EU NASCI PRA ME AFOGAR
+
+EU GRITO TEU NOME ATÉ ME QUEBRAR
+ATÉ MINHA VOZ DESAPARECER
+SE O AMOR É SÓ UM JEITO DE SANGRAR
+EU PREFIRO NÃO VIVER
+SE AMAR VOCÊ É ME PERDER
+ENTÃO ME DEIXA DESAPARECER
+
+E NO VAZIO QUE VOCÊ DEIXOU
+EU CONSTRUÍ UM MAR DE ILUSÕES
+ONDE TUA VOZ AINDA ME CHAMA
+MESMO DEPOIS DAS DESPEDIDAS
+SE EXISTE SALVAÇÃO EM ESQUECER
+POR QUE EU AINDA REZO POR VOCÊ
+SE ISSO É PAZ
+POR QUE DÓI TANTO
+FICAR EM SILÊNCIO
+TALVEZ EU NUNCA APRENDA A SOLTAR
+TALVEZ EU NASCI PRA ME AFOGAR
+
+EU GRITO TEU NOME ATÉ ME QUEBRAR
+ATÉ MINHA VOZ DESAPARECER
+SE O AMOR É SÓ UM JEITO DE SANGRAR
+EU PREFIRO NÃO VIVER
+SE AMAR VOCÊ É ME PERDER
+ENTÃO ME DEIXA DESAPARECER
+
+Entre o silêncio, o grito
+Eu finalmente não tô aqui
+Só eco
+Só resto
+Só eu
+Sem você
+
+o silêncio respira entre nós
+como um segredo que não quer morrer
+meu nome na tua boca
+soa como algo que você esqueceu de sentir
+
+eu conto rachaduras no teto
+como se fossem constelações quebradas
+cada estrela apaga um pouco de mim
+cada noite te recria em nada
+eu me escondo em mensagens não enviadas
+em promessas que nunca aconteceram
+tua ausência tem forma de abraço
+e eu me perco onde você não veio
+
+se eu disser que ainda dói
+você volta ou só ecoa?
+minha fé virou ruído branco
+entre mentiras que me contam quem eu sou
+
+e eu grito teu nome em silêncio
+até minha voz desaparecer
+se amar você é me perder
+então me deixa desaparecer
+eu me afogo no que restou
+de tudo que a gente não foi
+salvação soa como você
+mesmo sendo o que me destrói
+
+tem um vazio com teu formato
+deitado no lado esquerdo do peito
+eu tento preencher com lembranças
+mas só sangra do mesmo jeito
+eu finjo que já não te sinto
+mas teu fantasma mora em mim
+em cada música triste
+em cada “quase” que não tem fim
+
+e se eu me quebrar de vez
+você junta ou só observa?
+minha mente cria versões suas
+que me salvam enquanto me enterram
+
+e eu grito teu nome em silêncio
+até minha voz desaparecer
+se amar você é me perder
+então me deixa desaparecer
+eu me afogo no que restou
+de tudo que a gente não foi
+salvação soa como você
+mesmo sendo o que me destrói
+
+talvez o amor seja isso
+ erro bonito que a gente não corrige
+um lugar onde eu morro devagar
+só pra sentir você existir
+
+se você voltar
+não promete ficar
+só me deixa acreditar
+mais uma vez…
+
+e eu grito teu nome em silêncio
+até o mundo inteiro ceder
+se amar você é me perder
+eu nasci pra me desfazer
+eu me afogo no que restou
+de tudo que a gente não foi
+salvação soa como você
+mesmo sendo o me destrói
+
+se você ouvir isso…
+eu ainda tô aqui
+em algum lugar
+entre te esquecer…
+e não conseguir
+
+### XIV.6. Critério de aplicação
+
+Em novas demandas, recupere o instrumento integral e determine a letra a partir do conteúdo e da origem próprios daquela demanda. O exemplo acima poderá orientar atmosfera, intimidade, progressão, contrastes, densidade e dinâmica, mas não deve ser convertido em template lexical. Preserve a liberdade de variar vocabulário, imagens, construção sintática, perspectiva narrativa, motivos e estrutura. A referência é um padrão de linguagem e expressão em Dark Romantismo, não um conjunto fixo de letras.
+
+A validação deverá confirmar: (a) integridade do conteúdo anterior; (b) presença da estrutura vocal quando solicitada ou pertinente; (c) progressão emocional entre seções; (d) cantabilidade e clareza; (e) ausência de reprodução automática de versos ou fórmulas distintivas; e (f) correspondência da composição com a origem particular da demanda.
