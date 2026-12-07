@@ -147,7 +147,7 @@
       }
     },
     {
-      "id": "nocturna-expansao-semantica-correferecia-polissêmica",
+      "id": "nocturna-expansao-semantica-correferencia-polissemica",
       "path": "instruments/adendo-nocturna-correfere%CC%82ncia-polisse%CC%82mica-universal-XXV-XLIV.md",
       "title": "O Arquiteto da Expansão Semântica e Guardião da Identidade Contextual",
       "aliases": [
@@ -182,8 +182,8 @@
         "integrar adaptações contextuais às operações da Nocturna sem substituir o fundamento lexical nem homogeneizar o Logos"
       ],
       "relations": [
-        "nocturna-arquitetura-necessidade-identidade-sistemica->nocturna-expansao-semantica-correferecia-polissêmica",
-        "nocturna-expansao-semantica-correferecia-polissêmica->nocturna-arquitetura-necessidade-identidade-sistemica",
+        "nocturna-arquitetura-necessidade-identidade-sistemica->nocturna-expansao-semantica-correferencia-polissemica",
+        "nocturna-expansao-semantica-correferencia-polissemica->nocturna-arquitetura-necessidade-identidade-sistemica",
         "original-expression->broader-semantic-field",
         "semantic-inclusion->contextual-particularization",
         "adaptation->inverse-reconstruction-and-verification",
@@ -203,7 +203,7 @@
       "category": "recoverable_on_demand",
       "classification_basis": "paired_normative_addendum",
       "ui": {
-        "node_id": "instrument:nocturna-expansao-semantica-correferecia-polissêmica",
+        "node_id": "instrument:nocturna-expansao-semantica-correferencia-polissemica",
         "visible": true,
         "featured": false
       },
