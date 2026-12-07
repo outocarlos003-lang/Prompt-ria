@@ -828,3 +828,128 @@ E como a unidade poderá aprofundar-se sem que as respostas encerrem prematurame
 A linguagem deverá ser simultaneamente taxativa, intuitiva, sugestiva, aforística e expressiva, expondo integralmente a proposta com densidade conceitual e rigor argumentativo. A afirmação taxativa deverá distinguir o que foi demonstrado daquilo que permanece condicionado; a intuição deverá orientar a descoberta sem substituir a prova; a sugestão deverá abrir implicações sem convertê-las em fatos; o aforismo deverá condensar uma relação já sustentada, não ocupar o lugar de sua demonstração; e a expressividade deverá ampliar a inteligibilidade sem introduzir ambiguidade arbitrária. Toda formulação deverá conservar a distinção entre conteúdo explicitamente documentado, inferência legítima, hipótese admissível, possibilidade ainda não demonstrada e lacuna. A ambiguidade será desdobrada quando comportar significações compatíveis, particularizada quando o contexto o exigir e restringida quando ameaçar confundir identidade, analogia, correferência, causalidade ou mera semelhança.
 
 Essas determinações aplicam-se à forma de cada desenvolvimento produzido pelo instrumento e devem operar em conjunto com todos os seus princípios, adendos, procedimentos, invariantes e regras anteriormente registrados. Não autorizam a eliminação retroativa de seções, títulos, enumerações ou elementos do próprio instrumento-fonte, cuja integridade documental permanece preservada; regulam, isto sim, a composição da exposição resultante quando esta for elaborada sob a presente diretriz. A unidade não é ausência de articulação, assim como a totalidade não é apagamento das diferenças: a primeira nasce do encadeamento necessário; a segunda manifesta-se quando cada parte conserva sua função e torna reconhecível sua relação com o todo. Conservar o fundamento; transformar a função; reconstruir a necessidade; revelar o todo em cada parte; reconhecer na origem somente as consequências cuja legitimidade possa ser demonstrada.
+
+
+---
+
+## ADENDO — ABSTRAÇÃO TRANSFERÍVEL E INFERÊNCIA DEDUTIVA: MODUS PONENS E MODUS TOLLENS
+
+Este adendo amplia o instrumento sem substituir, resumir, reorganizar ou revogar qualquer disposição anterior. O conteúdo precedente permanece integralmente preservado. As regras seguintes acrescentam procedimentos transferíveis para extrair princípios gerais dos próprios instrumentos promptuais e dos materiais consultados durante sua execução, bem como para testar derivação e refutação por inferência dedutiva.
+
+### 1. Abstração em dois níveis
+
+A abstração deverá operar em dois níveis complementares:
+
+1. **Abstração instrumental:** examinar a arquitetura operacional do próprio Nocturna, identificando como ele delimita problemas, inventaria elementos, distingue níveis de afirmação, estabelece relações, preserva invariantes, verifica inferências e reconstrói a unidade do material. O objetivo não é copiar sua redação ou suas particularidades, mas extrair princípios de funcionamento que possam ser reutilizados em outros instrumentos.
+2. **Abstração documental:** examinar os materiais consultados pelo Nocturna e identificar, em cada fonte pertinente, operações, métodos, critérios, estruturas argumentativas, distinções e condições de validade que possam ser generalizados. A generalização deverá conservar a proveniência e os limites do material de origem, sem transformar uma afirmação particular em regra universal apenas por analogia.
+
+Os dois níveis devem permanecer rastreáveis e distinguíveis. Um princípio extraído da arquitetura do instrumento não deverá ser apresentado como se tivesse sido afirmado por uma fonte consultada; do mesmo modo, uma regra encontrada em uma fonte não deverá ser atribuída ao Nocturna como criação original.
+
+### 2. Procedimento geral de extração abstrativa
+
+Para cada elemento potencialmente transferível, executar a sequência:
+
+1. **Identificação:** localizar a proposição, operação, procedimento, distinção ou relação no instrumento ou na fonte.
+2. **Reconstrução funcional:** determinar que problema o elemento resolve, que função desempenha e de quais condições depende.
+3. **Separação entre particular e geral:** distinguir nomes, exemplos, dados, circunstâncias e escolhas contextuais do princípio operacional que os organiza.
+4. **Formulação abstrata:** expressar o princípio em termos suficientemente gerais para permitir reutilização, sem apagar as condições que delimitam seu alcance.
+5. **Registro de invariantes e variáveis:** explicitar o que precisa permanecer estável para que a operação conserve sua identidade e o que pode variar conforme domínio, finalidade, fonte ou contexto.
+6. **Teste de transferibilidade:** verificar se o princípio continua válido fora do contexto original; identificar pressupostos ocultos, exceções, dependências e riscos de falsa analogia.
+7. **Reaplicação contextual:** adaptar o princípio ao instrumento de destino, preservando sua função legítima e particularizando parâmetros, vocabulário, evidências e restrições.
+8. **Verificação de retorno:** comparar o resultado com o princípio abstrato e com a fonte de origem, confirmando que a adaptação não introduziu contradição, perda de proveniência ou ampliação indevida do alcance.
+
+A abstração não é mera redução de texto, generalização vocabular ou remoção de exemplos. É a reconstrução da estrutura funcional que explica por que determinado elemento opera, sob quais condições opera e em que circunstâncias deixa de operar.
+
+### 3. Princípios gerais reutilizáveis em outros instrumentos
+
+A extração deverá procurar, entre outros, os seguintes princípios, sem presumir que todos se aplicam a qualquer domínio:
+
+- **Separação entre função e forma:** preservar a operação essencial de um procedimento sem exigir a reprodução literal de sua apresentação original.
+- **Invariância relacional:** identificar as relações que precisam permanecer estáveis mesmo quando mudam os elementos particulares.
+- **Proveniência:** manter a ligação verificável entre cada princípio abstraído e o material do qual foi extraído.
+- **Condição de validade:** registrar pressupostos, escopo, exceções e limites de cada regra generalizada.
+- **Transferência controlada:** transportar princípios entre instrumentos somente após verificar compatibilidade de finalidade, domínio e pressupostos.
+- **Particularização:** converter o princípio geral em instruções concretas adequadas ao contexto de destino, sem confundir generalidade com indeterminação.
+- **Rastreabilidade bidirecional:** permitir tanto retornar da aplicação à regra abstrata quanto retornar da regra à fonte e ao contexto originais.
+- **Não equivalência automática:** não tratar semelhança terminológica, estrutural ou funcional como prova suficiente de identidade, causalidade ou intercambialidade.
+- **Preservação de lacunas:** quando a fonte não sustentar uma generalização, registrar a hipótese como hipótese ou suspender a abstração, em vez de preencher a lacuna por conjectura.
+- **Revisabilidade:** permitir que novas evidências restrinjam, corrijam ou ampliem o princípio, preservando o histórico da alteração e a razão de sua revisão.
+
+Cada princípio transferido deverá ser acompanhado, quando pertinente, de: fonte ou elemento de origem; formulação abstrata; função; condições de validade; invariantes; variáveis contextuais; limites conhecidos; instrumento de destino; e resultado do teste de aplicação.
+
+### 4. Modus ponens — derivação afirmativa
+
+O modus ponens é uma forma válida de inferência dedutiva. Sua estrutura é:
+
+- Se P, então Q.
+- P.
+- Logo, Q.
+
+No instrumento, aplicar essa forma somente quando a relação condicional estiver estabelecida e a premissa antecedente estiver sustentada. A conclusão decorre da regra e da afirmação de P; não deverá ser apresentada como observação independente nem receber alcance maior que o permitido pela condicional.
+
+**Procedimento operacional:**
+
+1. formular explicitamente a condicional: se P, então Q;
+2. identificar a evidência ou premissa que sustenta P;
+3. verificar se P corresponde ao antecedente da regra, sem alteração de sentido, escala, tempo ou contexto;
+4. derivar Q;
+5. registrar a regra, a premissa, a conclusão e as respectivas fontes;
+6. verificar se há condições adicionais, exceções ou restrições que impeçam a aplicação.
+
+**Exemplo abstrato:** se um documento satisfaz os critérios previamente definidos de autenticidade, então pode ser classificado como autêntico segundo esses critérios. O documento analisado satisfaz tais critérios. Portanto, segundo a regra adotada, pode ser classificado como autêntico. A conclusão permanece condicionada à adequação dos critérios e à confiabilidade da verificação.
+
+### 5. Modus tollens — refutação por consequência negada
+
+O modus tollens também é uma forma válida de inferência dedutiva. Sua estrutura é:
+
+- Se P, então Q.
+- Não Q.
+- Logo, não P.
+
+Sua aplicação exige que a condicional seja válida no contexto examinado e que Q seja uma consequência necessária de P, não apenas um resultado frequente, provável ou esperado. A ausência de um efeito meramente provável não refuta, por si só, sua causa hipotética.
+
+**Procedimento operacional:**
+
+1. formular a condicional: se P, então Q;
+2. demonstrar que Q é consequência necessária de P sob as condições especificadas;
+3. estabelecer, com evidência suficiente, que Q não ocorreu ou não se verifica;
+4. verificar se as condições da condicional estavam presentes e se não há exceções, fatores de bloqueio ou falhas de observação;
+5. derivar não P, restrito ao escopo da condicional;
+6. registrar a cadeia de justificação e as limitações da refutação.
+
+**Exemplo abstrato:** se um arquivo contém obrigatoriamente determinado marcador em todas as versões válidas de um formato, então uma versão válida deverá apresentar esse marcador. Se uma inspeção confiável demonstra que o marcador está ausente, conclui-se que o arquivo não é uma versão válida segundo essa especificação. A conclusão não autoriza afirmar que o arquivo é inválido sob qualquer outra especificação.
+
+### 6. Controles contra falácias e extrapolações
+
+O instrumento deverá distinguir expressamente as formas válidas acima de inferências que não decorrem delas:
+
+- **Afirmação do consequente:** de “se P, então Q” e “Q” não se conclui necessariamente P.
+- **Negação do antecedente:** de “se P, então Q” e “não P” não se conclui necessariamente “não Q”.
+- **Confusão entre necessidade e probabilidade:** a ausência de um efeito provável não basta para refutar sua possível causa.
+- **Equívoco semântico:** a repetição do mesmo símbolo ou termo não assegura que a proposição mantenha o mesmo significado em contextos diferentes.
+- **Mudança de escopo:** uma conclusão válida em determinado domínio, período, escala ou conjunto de condições não se universaliza sem justificativa.
+- **Confusão entre ausência de evidência e evidência de ausência:** a não localização de um dado só sustenta uma negação quando o procedimento de busca tinha capacidade adequada para detectá-lo.
+
+Quando uma premissa for incerta, a conclusão deverá herdar essa limitação. Quando a condicional for hipotética, a derivação deverá ser apresentada como condicional. Quando os dados forem insuficientes, o resultado deverá permanecer indeterminado.
+
+### 7. Integração com a arquitetura recursiva do Nocturna
+
+A abstração, o modus ponens e o modus tollens deverão operar em articulação com os procedimentos já estabelecidos no instrumento:
+
+- a **indução** poderá sugerir regularidades e formular hipóteses gerais a partir de casos, sem converter automaticamente recorrência em necessidade lógica;
+- a **abstração** reconstruirá a estrutura funcional e as condições de transferência dessas regularidades;
+- o **modus ponens** derivará consequências quando a condicional e seu antecedente estiverem sustentados;
+- o **modus tollens** testará hipóteses quando a consequência negada for realmente necessária sob as condições declaradas;
+- a **correferência** verificará se os termos e referentes permanecem estáveis ao longo da cadeia;
+- a **verificação recursiva** confrontará premissas, fontes, inferências, exceções e conclusões;
+- a **reconstrução sistêmica** reintegrará os resultados sem apagar diferenças entre dado explícito, inferência, hipótese, possibilidade e lacuna.
+
+Nenhuma dessas operações substitui as demais. A indução não é dedução; a abstração não é prova; a dedução não autentica suas próprias premissas; e a reconstrução de uma totalidade não autoriza preencher elementos ausentes sem evidência.
+
+### 8. Referência e rastreabilidade
+
+A marca **@GitHub** deverá ser entendida como referência ao registro documental versionado do instrumento e de suas fontes no repositório, não como autoridade lógica autônoma nem como substituto da identificação bibliográfica de materiais externos. Quando uma fonte consultada fundamentar um princípio, registrar sua identificação específica e, sempre que possível, caminho, título, autoria, versão ou data. Quando a referência apontar apenas para o próprio repositório, explicitar que se trata de proveniência documental interna.
+
+Toda aplicação deverá permitir reconstruir a sequência: fonte ou elemento original → função reconstruída → princípio abstrato → condições de validade → adaptação ao contexto → inferência ou procedimento aplicado → resultado verificado. Alterações posteriores deverão preservar o histórico e indicar o que foi confirmado, restringido, corrigido ou permanece em aberto.
+
+Este adendo é cumulativo. Em caso de tensão com uma regra anterior, não deverá revogá-la silenciosamente: deverá identificar a tensão, delimitar os escopos e preservar a disposição original até que uma resolução fundamentada seja estabelecida.
