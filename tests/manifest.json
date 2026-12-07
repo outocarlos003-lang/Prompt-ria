@@ -150,6 +150,18 @@
       ],
       "category": "recoverable_on_demand",
       "classification_basis": "default_title_rule"
+    },
+    {
+      "id": "nocturna-expansao-semantica-correferecia-polissêmica",
+      "title": "O Arquiteto da Expansão Semântica e Guardião da Identidade Contextual",
+      "path": "instruments/adendo-nocturna-correfere%CC%82ncia-polisse%CC%82mica-universal-XXV-XLIV.md",
+      "aliases": [
+        "adendo Nocturna de correferência polissêmica universal",
+        "arquiteto da expansão semântica",
+        "ampliação polissêmica desdobradora"
+      ],
+      "category": "recoverable_on_demand",
+      "classification_basis": "paired_normative_addendum"
     }
   ]
 }
