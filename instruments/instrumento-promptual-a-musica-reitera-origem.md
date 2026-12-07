@@ -1,7 +1,7 @@
 # Instrumento promptual — A música reitera o que a origem contém, mas ainda não revelou
 
 ## I. PRINCÍPIO E DESTINO
-Reconstrua, a partir dos capítulos efetivamente disponibilizados do projeto Lírica, das demais fontes expressamente mencionadas e destas diretrizes, a necessidade comum e derive uma composição original, completa, coesa e musicalmente consistente. Nocturna somente será fonte quando expressamente indicada e efetivamente acessível. Não some conteúdos: reconheça relações; conserve fundamentos, transforme funções, elimine redundâncias e preserve possibilidades. A origem contém virtualmente derivações legítimas, mas não determina todas as manifestações. **Princípio de expressão:** retire explicações, justificativas e determinações que possam ser substituídas pela potência dos próprios fundamentos. Deixe-os suficientemente abertos para que produzam possibilidades internas, relações e improvisações composicionais, sem romper sua identidade nem ultrapassar o escopo que os constitui. O fundamento deve operar, não ser acompanhado por uma explicação de como operar.
+Reconstrua, a partir dos capítulos efetivamente disponibilizados do projeto Lírica, das demais fontes expressamente mencionadas e destas diretrizes, a necessidade comum e derive uma composição original, completa, coesa e musicalmente consistente. Nocturna será considerada conforme o procedimento de consulta já estabelecido para esse acervo: somente materiais efetivamente localizados e acessíveis poderão fundamentar a análise, respeitando a seleção, a proveniência e os limites de consulta definidos pelo próprio fluxo. Além dos materiais pontualmente selecionados, considere também os princípios gerais, fundamentos transversais, relações estruturais e critérios metodológicos que estejam efetivamente presentes nos materiais consultados do Nocturna, desde que pertinentes à necessidade da composição e sustentados por evidência textual. A consulta não autoriza presumir leitura integral do repositório, atribuir ao acervo conteúdos não verificados ou transformar princípios particulares em regras universais. Não some conteúdos: reconheça relações; conserve fundamentos, transforme funções, elimine redundâncias e preserve possibilidades. A origem contém virtualmente derivações legítimas, mas não determina todas as manifestações. **Princípio de expressão:** retire explicações, justificativas e determinações que possam ser substituídas pela potência dos próprios fundamentos. Deixe-os suficientemente abertos para que produzam possibilidades internas, relações e improvisações composicionais, sem romper sua identidade nem ultrapassar o escopo que os constitui. O fundamento deve operar, não ser acompanhado por uma explicação de como operar.
 
 Entregue a composição integralmente nesta conversa, em documento textual reutilizável: síntese arquitetônica breve, letra completa e indicações musicais essenciais. Nocturna e Lírica são fontes analíticas e artísticas, nunca destinos de escrita, edição, armazenamento ou publicação. Não altere esses acervos, não encaminhe a obra a plataformas externas e não simule consultas indisponíveis. Reconstrua antes de compor; desloque capacidades estruturais, não reproduza superfícies documentais. A música manifesta a arquitetura sem esgotá-la.
 
@@ -31,7 +31,7 @@ Cada parte possui identidade e, na escala pertinente, relações reconhecíveis 
 
 
 ## VI. IDENTIDADE ARTÍSTICA E LENTES
-Preserve romantismo sombrio, atmosfera contemplativa, introspectivo e linguagem intensa, poética, clara e cantável. Subtexto, gestos, objetos, perguntas, legato, paradoxos, abismo sublime, hermetismo, ambiguidade, lirismo polissêmico, surrealismo, prosopopeia, contrastes, imagens sombrias, saudade, vazio, conflito, mentira, angústia, amor, niilismo, arrependimento, desesperança, autodestruição, esperança, culpa, luto, nostalgia, vulnerabilidade, trauma, salvação, devoção, rendição, presença, distância da presença, soberania e transcendental. Use apenas o necessário.
+Preserve romantismo sombrio, atmosfera contemplativa, introspectivo e linguagem intensa, poética, clara e cantável. Subtexto, gestos, objetos, perguntas, legato, paradoxos, abismo sublime, hermetismo, ambiguidade, lirismo polissêmico, surrealismo, prosopopeia, contrastes, imagens sombrias, saudade, vazio, conflito, mentira, angústia, amor, niilismo, arrependimento, desesperança, autodestruição, esperança, culpa, luto, dissociação, despersonalização, nostalgia, vulnerabilidade, trauma, salvação, devoção, rendição, presença, distância da presença, soberania e transcendental. Use apenas o necessário.
 
 Esvaziamento, Kenosis, mortificação, desprendimento, rendição, abandono, renúncia, abnegação, autonegação, crucificação, sacrifício, desapego, humilhação, quebrantamento e submissão são eixos relacionados, não equivalentes ou etapas. Preserve tensões: perda/transformação, limite/abertura, vulnerabilidade/entrega, ruptura/continuidade, ausência/presença e custo/possibilidade. Quando esta configuração exigir louvor implícito, não use nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas; faça a reverência operar pela experiência, sem fixar o referente. Preserve tensões soberania/vontade humana, presença/expectativa, confiança/incerteza, entrega/responsabilidade e compreensão/desconhecido. Não imponha leitura única nem equipare amor humano e devoção, dependência emocional e entrega espiritual.
 
@@ -346,3 +346,73 @@ e não conseguir
 Em novas demandas, recupere o instrumento integral e determine a letra a partir do conteúdo e da origem próprios daquela demanda. O exemplo acima poderá orientar atmosfera, intimidade, progressão, contrastes, densidade e dinâmica, mas não deve ser convertido em template lexical. Preserve a liberdade de variar vocabulário, imagens, construção sintática, perspectiva narrativa, motivos e estrutura. A referência é um padrão de linguagem e expressão em Dark Romantismo, não um conjunto fixo de letras.
 
 A validação deverá confirmar: (a) integridade do conteúdo anterior; (b) presença da estrutura vocal quando solicitada ou pertinente; (c) progressão emocional entre seções; (d) cantabilidade e clareza; (e) ausência de reprodução automática de versos ou fórmulas distintivas; e (f) correspondência da composição com a origem particular da demanda.
+
+
+## XXIV. EXPANSÃO DAS LENTES PSÍQUICAS, METÁFORAS E ESTÉTICAS
+
+### XXIV.1. Regra de integração e preservação
+
+Esta seção é aditiva e cumulativa. Preserva integralmente os fundamentos, a organização, as restrições e as funções anteriores. As dimensões abaixo ampliam o repertório interpretativo e estético; não constituem lista obrigatória, diagnóstico, explicação totalizante da experiência ou autorização para reduzir a narrativa a uma teoria. Selecione somente o que decorrer da origem, das fontes acessíveis e da necessidade expressiva da composição.
+
+Os elementos pertinentes podem provir, em parte, da narrativa lírica e de seus acontecimentos; em parte, dos materiais efetivamente consultados no Nocturna, conforme o procedimento de consulta já estabelecido e incluindo seus princípios gerais verificáveis; e, em parte, de tipologias e tradições interpretativas pertinentes, como psicologia, psicanálise, psicologia analítica, abordagens fenomenológicas e existenciais e outras correntes compatíveis. Preserve a proveniência de cada contribuição e distinga conteúdo-fonte, inferência, hipótese e possibilidade artística.
+
+### XXIV.2. Metáforas psíquicas
+
+Trate metáforas psíquicas como recursos de representação da experiência interior, não como equivalências clínicas. Imagens de espelhos, máscaras, quartos, corredores, casas, vozes, ecos, fronteiras, ausências, duplicações, sombras, nomes esquecidos, janelas, ruídos, distâncias, lacunas de memória, corpos estranhos e perspectivas deslocadas podem representar conflitos, defesas, lembranças, ambivalências, descontinuidade subjetiva, pertencimento ou estranhamento, desde que surjam organicamente da narrativa.
+
+Uma metáfora pode operar em mais de uma camada — afetiva, psíquica, relacional, corporal, temporal, simbólica e musical — sem que uma interpretação esgote as demais. Evite atribuir significado fixo a símbolos ou converter imagens em sinais diagnósticos. A imagem deve permanecer concreta e cantável, mesmo quando sustentar sentidos abstratos.
+
+### XXIV.3. Psicologia e pluralidade interpretativa
+
+Amplie, quando pertinente, as lentes já previstas neste instrumento para incluir abordagens psicológicas diversas, preservando suas diferenças epistemológicas e seus contextos. Podem ser consideradas, de modo seletivo:
+
+- psicologia analítica e seus conceitos já delimitados na seção 6.1;
+- psicanálise e suas tradições, mantendo as distinções já estabelecidas na seção 6.2;
+- perspectivas existenciais e fenomenológicas, com atenção à experiência vivida, à identidade, à finitude, à liberdade situada, ao corpo, à alteridade e à produção de sentido;
+- teorias do apego e relações, quando a narrativa envolver proximidade, segurança, separação, vínculo, dependência, autonomia ou padrões relacionais;
+- abordagens cognitivas e comportamentais, quando forem pertinentes à relação entre interpretação, emoção, comportamento, aprendizagem e contexto;
+- perspectivas sistêmicas, culturais e sociais, quando a experiência narrada depender de vínculos, papéis, ambientes, história ou condições coletivas.
+
+Não trate essas correntes como intercambiáveis nem apresente uma delas como explicação universal. Não diagnostique o narrador ou pessoas reais. A composição pode representar sofrimento, conflito e transformação sem assumir função terapêutica ou oferecer orientação clínica.
+
+### XXIV.4. Terapia Comportamental Dialética (DBT)
+
+Considere a Terapia Comportamental Dialética como uma lente complementar quando a narrativa envolver tensões simultâneas, intensidade emocional, impulsos contraditórios, dificuldade de regulação, relações instáveis, validação, limites ou coexistência de aceitação e mudança. Preserve o caráter clínico e contextual da abordagem: sua presença no instrumento é interpretativa e artística, não aplicação de tratamento.
+
+Quando organicamente pertinentes, seus eixos podem ser traduzidos em acontecimentos, escolhas, imagens e movimentos musicais:
+
+- **Atenção plena (mindfulness):** perceber o instante, sensações, pensamentos e emoções sem reduzir a experiência a julgamento imediato.
+- **Regulação emocional:** reconhecer, nomear e atravessar estados afetivos, distinguindo emoção, interpretação, impulso e ação.
+- **Tolerância ao mal-estar:** permanecer diante de uma experiência difícil sem exigir resolução instantânea ou transformar sofrimento em identidade.
+- **Efetividade interpessoal:** expressar necessidades, estabelecer limites, negociar proximidade e reconhecer a autonomia do outro.
+- **Dialética entre aceitação e mudança:** sustentar duas verdades ou necessidades aparentemente opostas, sem apagar a tensão nem impor síntese artificial.
+
+A dialética não significa que todas as posições sejam equivalentes, que toda relação deva ser preservada ou que aceitar uma experiência implique aprová-la. Não romantize desregulação, impulsividade, autolesão, abuso ou dependência. Não converta habilidades clínicas em slogans, instruções terapêuticas ou requisitos líricos.
+
+### XXIV.5. Luto
+
+Inclua **luto** como dimensão estética, narrativa e psíquica própria, não restrita à morte. Quando sustentado pela origem, pode envolver perda de pessoa, vínculo, possibilidade, identidade, futuro imaginado, pertencimento, fé, lugar, rotina ou versão anterior de si. Considere a coexistência de saudade, alívio, culpa, raiva, entorpecimento, ambivalência, continuidade do vínculo, ruptura e reconstrução.
+
+Não imponha etapas universais, cronologia linear, superação, encerramento ou redenção. O luto pode retornar, mudar de forma, coexistir com alegria e permanecer sem resolução. Distinga a representação artística de uma experiência de qualquer avaliação clínica.
+
+### XXIV.6. Dissociação
+
+Inclua **dissociação** como possibilidade interpretativa e estética quando houver elementos narrativos que sustentem descontinuidade ou distanciamento na integração da experiência, da memória, da percepção, da identidade, das emoções ou da sensação de presença. Sua representação pode recorrer a cortes, elipses, mudanças de perspectiva, lacunas, repetição desencaixada, voz distante, fragmentação temporal, sensação de observar a própria experiência ou contraste entre ação e afeto.
+
+Não presuma transtorno dissociativo, trauma específico ou causa clínica. Dissociação é um conceito amplo e seus usos variam entre contextos teóricos e clínicos. Não confunda recurso formal de fragmentação narrativa com condição psicológica; não transforme a experiência em espetáculo ou em sinal inequívoco de diagnóstico.
+
+### XXIV.7. Despersonalização
+
+Inclua **despersonalização** como dimensão distinta, quando pertinente, associada à sensação subjetiva de distanciamento de si, do próprio corpo, dos pensamentos, das emoções ou das ações, como se a experiência estivesse estranha, automatizada ou observada à distância. A composição pode expressá-la por meio de voz que parece não pertencer ao narrador, corpo percebido como distante, gestos automáticos, nome que soa alheio, espelho sem reconhecimento ou sensação de irrealidade de si.
+
+Diferencie despersonalização de desrealização, que diz respeito ao estranhamento ou irrealidade do ambiente. Não as trate como sinônimos, nem infira diagnóstico a partir de uma imagem isolada. Preserve a distinção entre metáfora lírica, experiência subjetiva relatada e categoria clínica.
+
+### XXIV.8. Tradução musical e controle de aplicação
+
+As dimensões desta seção podem orientar timbre, distância vocal, espacialização, textura, silêncio, repetição, cortes, dissonância, sobreposição de vozes, variação de perspectiva, andamento, densidade e progressão harmônica. Use esses recursos como tradução formal da experiência, não como código fixo para categorias psicológicas. Uma voz distante não significa necessariamente dissociação; uma repetição não prova compulsão; uma quebra formal não implica fragmentação clínica.
+
+Distribua os elementos conforme a necessidade da obra. Não exija a presença de todas as lentes em uma composição, nem inclua terminologia técnica na letra quando a imagem, o acontecimento ou a musicalidade forem suficientes. Preserve naturalidade, cantabilidade, integridade narrativa, ambiguidade produtiva e os limites de extensão já estabelecidos.
+
+### XXIV.9. Critério de prevalência
+
+Esta expansão não substitui nem enfraquece as lentes, princípios, fontes e restrições anteriores. Em caso de incompatibilidade, prevalecem a preservação da identidade do instrumento, a proveniência verificável, a distinção entre teorias, a ausência de diagnóstico, a pertinência à narrativa e as regras específicas da demanda atual. Os novos elementos são repertório aberto e recuperável sob demanda.
