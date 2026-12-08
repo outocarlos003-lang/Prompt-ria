@@ -804,17 +804,17 @@ Reconheça cada possibilidade pertinente como caminho contingente que pode parti
 
 ### 5. A distinção ontológica
 
-Preserve a relação entre fundamento e manifestação, causa e efeito, origem e derivação, sem dissolver suas diferenças. Considere a causalidade uma possível expressão fenomênica de determinações mais profundas, nas quais causa, causa da causa e desdobramentos permaneçam implicados numa totalidade cuja origem pode ocultar-se na própria estrutura de suas saídas. Sugira o labirinto sem centro revelado: a origem sustenta as distinções que tornam possível sua ocultação.
+Preserve a relação entre fundamento e manifestação, causa e efeito, origem e derivação, sem dissolver suas diferenças. Quando o material sustentar essa leitura, investigue se relações causais observáveis podem ser interpretadas à luz de condições mais profundas; apresente essa leitura como hipótese filosófica, não como fato estabelecido por mera recursividade. A imagem do labirinto sem centro revelado é uma metáfora possível para limites de conhecimento da origem, não prova de que exista uma origem oculta ou uma totalidade causal fechada.
 
-### 6. A conclusão necessária
+### 6. Síntese do modelo, condicionada à evidência
 
 A ambiguidade pode concentrar possibilidades; o desdobramento pode multiplicá-las; a bifurcação pode diferenciá-las; a contingência permite particularizações. A multiplicidade pode ser reconstruída a partir de uma unidade de referência quando essa relação for sustentada. Cada possibilidade particularizada pode adquirir autonomia semântica local, mas não se converte, por isso, em verdade independente ou em fato. A ambiguidade é, neste modelo, uma hipótese de origem; a multiplicidade, seu possível desdobramento; as afirmações particulares permanecem sujeitas à verificação.
 
-Preserve essa cadeia como eixo conclusivo: o fundamento reúne aquilo que a manifestação distingue, e cada verdade particular revela, sob forma contingente, uma possibilidade implicada na unidade originária.
+Use essa cadeia como eixo conclusivo apenas quando suas relações forem sustentadas: o fundamento pode reunir aquilo que a manifestação distingue, e cada afirmação particular pode revelar, sob forma contingente, uma possibilidade relacionada à unidade de referência.
 
-### 7. Encadeamento estrutural obrigatório
+### 7. Encadeamento estrutural orientador
 
-**Ambiguidade originária → Desdobramento → Bifurcação multidirecional → Contingência → Particularização → Multiplicidade diferenciada → Verdades particulares → Reconstrução recursiva da origem.**
+**Ambiguidade originária (como hipótese) → Desdobramento → Bifurcação multidirecional → Contingência → Particularização → Multiplicidade diferenciada → Afirmações particulares qualificadas → Reconstrução recursiva da origem.**
 
 Este eixo aditivo não substitui nem reinterpreta retroativamente os invariantes e procedimentos anteriores do instrumento. Ele oferece, como modelo subordinado e condicionado, a investigação da ambiguidade originária, da ramificação múltipla e da autonomia semântica contextual. Sua aplicação depende da pertinência e da sustentação documental ou argumentativa; não constitui autorização para ramificação irrestrita nem para relativizar critérios de verdade.
 
