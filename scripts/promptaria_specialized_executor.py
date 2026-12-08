@@ -483,6 +483,31 @@ def handler_nocturna_architecture(context: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def handler_nocturna_semantic_expansion(context: dict[str, Any]) -> dict[str, Any]:
+    item_id = context["current_instrument_id"]
+    return {
+        "handler": "handler_nocturna_semantic_expansion",
+        "result": "semantic_expansion_plan_prepared",
+        "demand": context["demand"],
+        "source_path": context["catalog"][item_id]["path"],
+        "source_sha256": context["source_hashes"][item_id],
+        "source_integrity": "verified_from_canonical_markdown",
+        "base_instrument_id": "nocturna-arquitetura-necessidade-identidade-sistemica",
+        "application_contract": [
+            "identify_the_original_contextual_sense",
+            "select_a_broader_semantic_field_that_contains_the_original_sense",
+            "distinguish_lexical_inclusion_from_functional_analogy",
+            "preserve_propositional_relations_and_contextual_particularization",
+            "verify_inverse_reconstruction_and_traceability",
+        ],
+        "execution_boundary": {
+            "external_side_effects": False,
+            "automatic_lexical_substitution": False,
+            "unsupported_semantic_equivalence": False,
+        },
+    }
+
+
 def handler_promptual_music_origin(context: dict[str, Any]) -> dict[str, Any]:
     item_id = context["current_instrument_id"]
     source = context["source"]
@@ -673,6 +698,7 @@ HANDLERS = {
     "catalog-sitemap-preconfiguration": handler_catalog_sitemap,
     "promptaria-instrument-template": handler_promptaria_instrument_template,
     "nocturna-arquitetura-necessidade-identidade-sistemica": handler_nocturna_architecture,
+    "nocturna-expansao-semantica-correferencia-polissemica": handler_nocturna_semantic_expansion,
     "instrumento-promptual-musica-reitera-origem": handler_promptual_music_origin,
 }
 
