@@ -265,6 +265,21 @@
       "side_effects_authorized_by_title": false,
       "notes": "Inspeciona o modelo como material preparado; não o ativa por mera existência.",
       "specialized_handler": "handler_promptaria_instrument_template"
+    },
+    {
+      "id": "nocturna-expansao-semantica-correferencia-polissemica",
+      "title": "O Arquiteto da Expansão Semântica e Guardião da Identidade Contextual",
+      "path": "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
+      "resolution_status": "recognized_planning_only",
+      "planning_capabilities": [
+        "match_unambiguous_title",
+        "recover_markdown_source",
+        "emit_traceable_plan"
+      ],
+      "specialized_executor": "scripts/promptaria_specialized_executor.py",
+      "specialized_execution_status": "not_implemented",
+      "side_effects_authorized_by_title": false,
+      "notes": "Adendo normativo da Nocturna, recuperável sob demanda e interpretado em conjunto com o instrumento-base. Não possui executor especializado independente nem autoriza efeitos externos."
     }
   ]
 }
