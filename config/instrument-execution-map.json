@@ -277,9 +277,10 @@
         "emit_traceable_plan"
       ],
       "specialized_executor": "scripts/promptaria_specialized_executor.py",
-      "specialized_execution_status": "not_implemented",
+      "specialized_execution_status": "implemented",
       "side_effects_authorized_by_title": false,
-      "notes": "Adendo normativo da Nocturna, recuperável sob demanda e interpretado em conjunto com o instrumento-base. Não possui executor especializado independente nem autoriza efeitos externos."
+      "notes": "Adendo normativo da Nocturna. O handler recupera a fonte e prepara um plano rastreável de expansão semântica; não realiza substituição lexical automática nem efeitos externos.",
+      "specialized_handler": "handler_nocturna_semantic_expansion"
     }
   ]
 }
