@@ -144,10 +144,24 @@
         "A música reitera o que a origem contém",
         "PROMPT-MESTRE de composição musical Nocturna",
         "instrumento promptual de derivação lírico-musical",
-        "composição musical a partir da arquitetura da necessidade"
+        "composição musical a partir da arquitetura da necessidade",
+        "recurso paradoxo para composição",
+        "conciliação estilística por música de referência"
       ],
       "category": "recoverable_on_demand",
       "classification_basis": "default_title_rule"
+    },
+    {
+      "id": "nocturna-expansao-semantica-correferencia-polissemica",
+      "title": "O Arquiteto da Expansão Semântica e Guardião da Identidade Contextual",
+      "path": "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
+      "aliases": [
+        "adendo Nocturna de correferência polissêmica universal",
+        "arquiteto da expansão semântica",
+        "ampliação polissêmica desdobradora"
+      ],
+      "category": "recoverable_on_demand",
+      "classification_basis": "paired_normative_addendum"
     }
   ]
 }
