@@ -195,10 +195,9 @@ O script `scripts/sync_readme_inventory.py` sincroniza automaticamente as seçõ
 
 ## Inventário versionado — conferido com a árvore de main
 
-### Instrumentos operacionais (14)
+### Instrumentos operacionais (13)
 
 - `instruments/acione-a-promptaria-pelo-github.md`
-- `instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md`
 - `instruments/arquitetura-unificada-acionamento-correferencia-recuperacao-aplicacao-espelho.md`
 - `instruments/arquitetura-unificada-acionamento-correferencia-recuperacao-aplicacao.md`
 - `instruments/github-operational-demand-mirror.md`
