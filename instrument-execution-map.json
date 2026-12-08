@@ -227,22 +227,6 @@
       "side_effects_authorized_by_title": false,
       "notes": "Contraparte independente selecionável exclusivamente sob demanda; recupera fontes, prepara aplicação contextual e valida o resultado. Não autoriza efeitos externos.",
       "specialized_handler": "handler_github_operational_demand"
-    },
-    {
-      "id": "nocturna-expansao-semantica-correferencia-polissemica",
-      "title": "O Arquiteto da Expansão Semântica e Guardião da Identidade Contextual",
-      "path": "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
-      "resolution_status": "recognized_planning_only",
-      "planning_capabilities": [
-        "match_unambiguous_title",
-        "recover_markdown_source",
-        "emit_traceable_plan"
-      ],
-      "specialized_executor": "scripts/promptaria_specialized_executor.py",
-      "specialized_execution_status": "implemented",
-      "side_effects_authorized_by_title": false,
-      "notes": "Adendo normativo da Nocturna. O handler recupera a fonte e prepara um plano rastreável de expansão semântica; não realiza substituição lexical automática nem efeitos externos.",
-      "specialized_handler": "handler_nocturna_semantic_expansion"
     }
   ]
 }
