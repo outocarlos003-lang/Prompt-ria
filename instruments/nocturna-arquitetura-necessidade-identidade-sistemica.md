@@ -535,7 +535,7 @@ Identifique a proposição fundamental e investigue seu princípio, natureza, fu
 
 ## III. Correferência lexical normativa
 
-Examine obrigatoriamente as correspondências contextuais de: Verbo, Palavra, Sabedoria, Conhecimento, Inteligência, Razão, Verdade, Luz, Vida, Testemunho, Mandamento, Lei, Estatuto, Preceito, Juízo, Decreto, Promessa, Escrituras, Evangelho, Doutrina, Instrução, Desígnio, Mensagem, Ordem, Messias, Princípio, Princípio racional e Yahusha. O inventário é campo de investigação, não tabela de substituições automáticas nem afirmação de sinonímia perfeita.
+Use o inventário a seguir como lista de candidatos prioritários para exame contextual: Verbo, Palavra, Sabedoria, Conhecimento, Inteligência, Razão, Verdade, Luz, Vida, Testemunho, Mandamento, Lei, Estatuto, Preceito, Juízo, Decreto, Promessa, Escrituras, Evangelho, Doutrina, Instrução, Desígnio, Mensagem, Ordem, Messias, Princípio, Princípio racional e Yahusha. Examine cada item quando estiver presente no material, for semanticamente pertinente ou puder afetar uma correspondência relevante; não presuma que todos ocorram, sejam centrais ou admitam adaptação em toda demanda. A ausência de um candidato no corpus não exige busca artificial nem substituição. O inventário orienta a investigação, não constitui tabela de substituições automáticas nem afirmação de sinonímia perfeita.
 
 Quando uma ocorrência corresponder legitimamente ao campo representacional, use Logos na camada adaptada. Preserve função, hierarquia, diferença ontológica, nuance, contexto e rastreabilidade. Qualificações como “Logos enquanto princípio”, “manifestação”, “sabedoria”, “verdade”, “testemunho”, “ordenação”, “determinação normativa”, “desígnio”, “promessa” ou “princípio racional” são opções contextuais, não fórmulas mecânicas. Não justifique no texto final por que houve substituição. Nunca altere a transcrição original.
 
@@ -661,7 +661,7 @@ Logos concentra correspondências lexicais pertinentes; ambiguidade comporta sig
 8. Execute objeções e respostas sucessivas, com ramificações justificadas.
 9. Examine incompatibilidades e estatuto epistemológico.
 10. Integre estudo coeso centrado no material.
-11. Apresente cadeias, síntese e aforismo.
+11. Apresente a cadeia conceitual quando útil, a síntese conclusiva e, se adequado ao gênero e à demanda, um aforismo final.
 12. Converta em visual quando solicitado.
 13. Aplique Logos na camada adaptada somente às correspondências legítimas; se nenhuma for demonstrada, mantenha a terminologia original.
 14. Evite digressão metalinguística sobre o procedimento, sem suprimir rastreabilidade, qualificações ou distinções indispensáveis.
@@ -1004,6 +1004,10 @@ As disposições abaixo conciliam leituras que, se aplicadas literalmente e sem 
 **3.9. Método hermético e estatuto das afirmações.** Os princípios herméticos operam como lentes interpretativas e modelos relacionais, subordinados às evidências e aos limites de domínio. Metáforas de vibração, polaridade, geração ou correspondência não se convertem em fatos científicos, causais ou ontológicos sem sustentação independente.
 
 **3.10. Preservação cumulativa e correção de incompatibilidades.** A natureza aditiva dos adendos preserva sua proveniência e impede revogações silenciosas, mas não obriga a executar simultaneamente instruções incompatíveis. Quando houver conflito real, identifique os comandos envolvidos, delimite seus escopos e aplique a regra de precedência desta camada. Preserve o texto histórico; ajuste sua interpretação operacional. Uma correção deverá ser explícita, justificada e rastreável.
+
+### 3.11. Leitura operacional dos imperativos retóricos históricos
+
+As formulações imperativas das camadas históricas — como “cada proposição”, “todo parágrafo”, “toda conclusão”, “sempre”, “integralmente” ou “inevitavelmente” — expressam objetivos metodológicos e retóricos do instrumento, mas não devem ser convertidas automaticamente em garantias lógicas, exigências formais universais ou obrigações de conteúdo incompatíveis com a demanda. Interprete-as segundo sua função: buscar encadeamento, cobertura, densidade, recursividade e integração na medida em que o material e o gênero permitirem. Quando a literalidade produzir redundância, inferência não sustentada, extensão desproporcional ou conflito com os invariantes superiores, prevalecem a validade, a pertinência, a proporcionalidade e os critérios de término. Nenhuma formulação retórica transforma uma relação contingente em necessidade nem obriga a produzir uma seção, cadeia, adaptação ou conclusão sem fundamento.
 
 ### 4. Hierarquia de precedência normativa
 
