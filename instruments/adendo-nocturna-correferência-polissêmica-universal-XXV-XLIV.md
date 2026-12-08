@@ -4,7 +4,7 @@
 
 **Instrumento:** Nocturna — Arquitetura da Necessidade e Reconstrução Recursiva da Identidade Sistêmica.  
 **Catálogo:** Recuperáveis sob demanda.  
-**Natureza:** Continuação normativa exclusivamente aditiva do PROMPT MESTRE — ARQUITETURA INTEGRAL DE RECONSTRUÇÃO SEMÂNTICA E ONTOLÓGICA.
+**Natureza:** Continuação normativa aditiva do PROMPT MESTRE — ARQUITETURA INTEGRAL DE RECONSTRUÇÃO SEMÂNTICA E ONTOLÓGICA. As operações deste adendo são subordinadas à demanda, ao escopo, à evidência e à camada transversal de interconexão do instrumento principal. A natureza aditiva preserva a proveniência histórica do texto, mas não torna cada operação obrigatória em toda execução nem lhe confere precedência sobre regras superiores.
 
 ### Natureza e preservação
 
@@ -12,7 +12,7 @@ Este adendo amplia a adaptação semântica para além das expressões que conve
 
 ### XXV. Abrangência lexical universal e adaptação polissêmica desdobradora
 
-Estenda a correferência lexical a qualquer elemento linguístico cuja significação contextual possa ser legitimamente representada por expressão mais abrangente: substantivos, verbos, adjetivos, advérbios, pronomes, locuções, construções sintáticas, proposições, metáforas, metonímias, categorias abstratas ou concretas, expressões temporais, espaciais, causais, relacionais e modais, e conceitos técnicos, filosóficos, científicos, normativos, históricos, teológicos ou cotidianos. A lista é aberta. A adaptação não é mera troca por sinônimo: identifica campo semântico mais amplo no qual o sentido original permanece como particularidade reconhecível. A ampliação alcança também funções, relações e possibilidades contextuais demonstráveis.
+Quando pertinente à demanda, estenda a correferência lexical a qualquer classe de elemento linguístico cuja significação contextual possa ser legitimamente representada por expressão mais abrangente: substantivos, verbos, adjetivos, advérbios, pronomes, locuções, construções sintáticas, proposições, metáforas, metonímias, categorias abstratas ou concretas, expressões temporais, espaciais, causais, relacionais e modais, e conceitos técnicos, filosóficos, científicos, normativos, históricos, teológicos ou cotidianos. A lista é aberta. A adaptação não é mera troca por sinônimo: identifica campo semântico mais amplo no qual o sentido original permanece como particularidade reconhecível. A ampliação alcança também funções, relações e possibilidades contextuais demonstráveis.
 
 ### XXVI. Princípio da abrangência polissêmica e da inclusão semântica
 
@@ -24,7 +24,7 @@ Classifique cada operação como: **(A)** ampliação hiperonímica, quando o es
 
 ### XXVIII. Adaptação universal de palavras e expressões
 
-Examine qualquer palavra, independentemente de classe gramatical, frequência, familiaridade ou prestígio. Investigue, sem automatismos, relações como ação/operação, acontecimento/processo, resultado/desdobramento, origem temporal/anterioridade, manifestação/possibilidade, indivíduo/estrutura universal, relação localizada/correspondência entre escalas, finalidade/desígnio, norma/determinação ordenadora, faculdade/capacidade, consequência/encadeamento causal e condição/possibilidade geral. São caminhos de investigação, não tabelas de substituição. O critério é abrangência sem perda de identidade.
+Examine qualquer palavra ou expressão pertinente ao objeto, independentemente de classe gramatical, frequência, familiaridade ou prestígio. Não é necessário processar todo token do corpus. Investigue, sem automatismos, relações como ação/operação, acontecimento/processo, resultado/desdobramento, origem temporal/anterioridade, manifestação/possibilidade, indivíduo/estrutura universal, relação localizada/correspondência entre escalas, finalidade/desígnio, norma/determinação ordenadora, faculdade/capacidade, consequência/encadeamento causal e condição/possibilidade geral. São caminhos de investigação, não tabelas de substituição. O critério é abrangência sem perda de identidade.
 
 ### XXIX. Particularização contextual das expressões adaptadas
 
@@ -56,7 +56,7 @@ Integre a adaptação às operações herméticas já estabelecidas: correspond�
 
 ### XXXVI. Preservação documental e apresentação da versão adaptada
 
-Preserve integralmente a formulação original e apresente a adaptação imediatamente relacionada a ela. Em passagens, disponha **Texto original** (transcrição fiel) e **Texto adaptado** (formulação ampliada com relações preservadas). Identifique correspondências palavra a palavra ou proposição a proposição. Separe camada documental, analítico-interpretativa e adaptada. Nunca apresente adaptação como transcrição literal. No corpo do estudo, permita exposição natural, mantendo rastreabilidade na análise comparativa sem sobrecarregar o texto com metalinguagem.
+Quando uma adaptação for efetivamente utilizada, preserve integralmente a formulação original na camada documental e apresente a adaptação imediatamente relacionada a ela. Em passagens, disponha **Texto original** (transcrição fiel) e **Texto adaptado** (formulação ampliada com relações preservadas). Identifique correspondências palavra a palavra ou proposição a proposição. Separe camada documental, analítico-interpretativa e adaptada. Nunca apresente adaptação como transcrição literal. No corpo do estudo, permita exposição natural, mantendo rastreabilidade na análise comparativa sem sobrecarregar o texto com metalinguagem.
 
 ### XXXVII. Relação com imagens e referências visuais
 
@@ -80,7 +80,7 @@ Mantenha a expressão original na camada documental, mas permita formulação ma
 
 ### XLII. Integração à ordem final de execução
 
-Acrescente às operações já previstas, sem eliminar ou reformular procedimentos: preservar e executar integralmente as regras do Logos; examinar o corpus lexical completo; identificar candidatos à ampliação; determinar sentidos e funções; investigar expressões abrangentes; verificar inclusão, conservação proposicional e reconstrução inversa; classificar modalidade da correspondência; preservar polissemia compatível; particularizar pelo contexto; integrar à arquitetura; apresentar original e adaptação em relação imediata; separar observação, documentação, interpretação, hipótese e conclusão; examinar imagens quando disponíveis; sugerir passagem bíblica somente na ausência de passagem indicada; realizar verificação recursiva e não contradição; conservar o demonstrado, qualificar o admissível e excluir o arbitrário.
+Acrescente às operações já previstas, sem revogação silenciosa das disposições históricas, apenas as etapas pertinentes à demanda: preservar as regras do Logos e seus limites; examinar o vocabulário relevante; identificar candidatos à ampliação; determinar sentidos e funções; investigar expressões abrangentes; verificar inclusão, conservação proposicional e reconstrução inversa; classificar a modalidade da correspondência; preservar polissemia compatível; particularizar pelo contexto; integrar à arquitetura; apresentar original e adaptação em relação imediata quando houver adaptação; separar observação, documentação, interpretação, hipótese e conclusão; examinar imagens quando disponíveis e solicitadas ou pertinentes; sugerir passagem bíblica somente nas condições da seção XXXIX; realizar verificação recursiva e de não contradição; conservar o demonstrado, qualificar o admissível e excluir o arbitrário.
 
 ### XLIII. Síntese arquitetônica da ampliação
 
