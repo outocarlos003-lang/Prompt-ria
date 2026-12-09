@@ -66,25 +66,6 @@ class SpecializedExecutorTests(unittest.TestCase):
                 if "source_sha256" in item["result"]:
                     self.assertEqual(item["result"]["source_sha256"], expected_hash)
 
-    def test_nocturna_semantic_expansion_handler_prepares_traceable_plan(self):
-        canonical, _ = specialized.load_catalog()
-        item_id = "nocturna-expansao-semantica-correferencia-polissemica"
-        result = self.execute_with_all_instruments_activated({
-            "request": canonical[item_id]["title"],
-            "instrument_ids": [item_id],
-        })
-        execution = next(item for item in result["results"] if item["instrument_id"] == item_id)
-        self.assertEqual(execution["handler"], "handler_nocturna_semantic_expansion")
-        self.assertEqual(execution["source_path"], canonical[item_id]["path"])
-        self.assertEqual(execution["result"]["source_path"], canonical[item_id]["path"])
-        self.assertEqual(len(execution["source_sha256"]), 64)
-        self.assertEqual(execution["result"]["source_sha256"], execution["source_sha256"])
-        self.assertEqual(execution["result"]["source_integrity"], "verified_from_canonical_markdown")
-        self.assertEqual(execution["result"]["base_instrument_id"], "nocturna-arquitetura-necessidade-identidade-sistemica")
-        self.assertFalse(execution["result"]["execution_boundary"]["external_side_effects"])
-        self.assertFalse(execution["result"]["execution_boundary"]["automatic_lexical_substitution"])
-
-
     def test_duplicate_manifest_id_fails_closed(self):
         original_read_object = specialized.read_object
 

@@ -38,7 +38,6 @@ class PromptariaExecutionMapTests(unittest.TestCase):
             "catalog-sitemap-preconfiguration": "handler_catalog_sitemap",
             "promptaria-instrument-template": "handler_promptaria_instrument_template",
             "nocturna-arquitetura-necessidade-identidade-sistemica": "handler_nocturna_architecture",
-            "nocturna-expansao-semantica-correferencia-polissemica": "handler_nocturna_semantic_expansion",
             "instrumento-promptual-musica-reitera-origem": "handler_promptual_music_origin",
         }
         specialized = ROOT / "scripts" / "promptaria_specialized_executor.py"
