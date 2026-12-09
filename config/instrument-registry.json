@@ -1123,6 +1123,74 @@
       },
       "category": "recoverable_on_demand",
       "classification_basis": "default_title_rule"
+    },
+    {
+      "id": "nocturna-expansao-semantica-correferencia-polissemica",
+      "title": "Adendo normativo — Ampliação da correferência polissêmica universal e da adaptação semântica desdobradora",
+      "path": "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
+      "aliases": [
+        "adendo Nocturna de correferência polissêmica",
+        "ampliação semântica universal",
+        "adaptação semântica desdobradora"
+      ],
+      "keywords": [
+        "Nocturna",
+        "correferência polissêmica",
+        "abrangência lexical",
+        "adaptação semântica",
+        "inclusão semântica",
+        "particularização contextual",
+        "invariância relacional",
+        "reconstrução inversa",
+        "proveniência",
+        "Logos"
+      ],
+      "functions": [
+        "ampliar a correferência lexical para além das expressões convergentes ao Logos",
+        "identificar campos semânticos abrangentes que contenham o sentido contextual original",
+        "distinguir inclusão lexical, polissemia, correspondência funcional e transposição relacional",
+        "preservar a estrutura proposicional e a particularização contextual",
+        "verificar reconstrução inversa, proveniência e limites das adaptações"
+      ],
+      "files": [
+        "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
+        "instruments/nocturna-arquitetura-necessidade-identidade-sistemica.md",
+        "config/instrument-registry.json",
+        "config/instrument-execution-map.json",
+        "tests/manifest.json",
+        "manifest.json",
+        "scripts/promptaria_specialized_executor.py",
+        "tests/test_promptaria_specialized_executor.py"
+      ],
+      "relations": [
+        "nocturna-expansao-semantica-correferencia-polissemica->nocturna-arquitetura-necessidade-identidade-sistemica",
+        "original-sense->broader-semantic-field",
+        "broader-semantic-field->contextual-particularization",
+        "semantic-expansion->inverse-reconstruction",
+        "adaptation->provenance-and-verification"
+      ],
+      "operations": [
+        "identify-contextual-sense",
+        "expand-semantic-field",
+        "verify-inclusion",
+        "preserve-propositional-relations",
+        "particularize-context",
+        "reconstruct-inversely",
+        "trace-provenance",
+        "validate-limits"
+      ],
+      "category": "recoverable_on_demand",
+      "classification_basis": "default_title_rule",
+      "ui": {
+        "node_id": "instrument:nocturna-expansao-semantica-correferencia-polissemica",
+        "visible": true,
+        "featured": false
+      },
+      "activation": {
+        "enabled": true,
+        "status": "active",
+        "mode": "on_demand_title"
+      }
     }
   ],
   "activation_policy": {

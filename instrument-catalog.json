@@ -147,6 +147,64 @@
       }
     },
     {
+      "id": "nocturna-expansao-semantica-correferencia-polissemica",
+      "path": "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
+      "title": "Adendo normativo — Ampliação da correferência polissêmica universal e da adaptação semântica desdobradora",
+      "aliases": [
+        "adendo Nocturna de correferência polissêmica",
+        "ampliação semântica universal",
+        "adaptação semântica desdobradora"
+      ],
+      "keywords": [
+        "Nocturna",
+        "correferência polissêmica",
+        "abrangência lexical",
+        "adaptação semântica",
+        "inclusão semântica",
+        "particularização contextual",
+        "invariância relacional",
+        "reconstrução inversa",
+        "proveniência",
+        "Logos"
+      ],
+      "functions": [
+        "ampliar a correferência lexical para além das expressões convergentes ao Logos",
+        "identificar campos semânticos abrangentes que contenham o sentido contextual original",
+        "distinguir inclusão lexical, polissemia, correspondência funcional e transposição relacional",
+        "preservar a estrutura proposicional e a particularização contextual",
+        "verificar reconstrução inversa, proveniência e limites das adaptações"
+      ],
+      "relations": [
+        "nocturna-expansao-semantica-correferencia-polissemica->nocturna-arquitetura-necessidade-identidade-sistemica",
+        "original-sense->broader-semantic-field",
+        "broader-semantic-field->contextual-particularization",
+        "semantic-expansion->inverse-reconstruction",
+        "adaptation->provenance-and-verification"
+      ],
+      "operations": [
+        "identify-contextual-sense",
+        "expand-semantic-field",
+        "verify-inclusion",
+        "preserve-propositional-relations",
+        "particularize-context",
+        "reconstruct-inversely",
+        "trace-provenance",
+        "validate-limits"
+      ],
+      "category": "recoverable_on_demand",
+      "classification_basis": "default_title_rule",
+      "ui": {
+        "node_id": "instrument:nocturna-expansao-semantica-correferencia-polissemica",
+        "visible": true,
+        "featured": false
+      },
+      "activation": {
+        "enabled": true,
+        "status": "active",
+        "mode": "on_demand_title"
+      }
+    },
+    {
       "id": "functional-correference-architecture-recoverable",
       "path": "instruments/arquitetura-unificada-acionamento-correferencia-recuperacao-aplicacao-espelho.md",
       "title": "ARQUITETURA UNIFICADA DE ACIONAMENTO, CORREFERÊNCIA, RECUPERAÇÃO E APLICAÇÃO DE INSTRUMENTOS PROMPTUAIS: ACIONAMENTO COORDENADO DE INSTRUMENTOS PROMPTUAIS E ARQUITETURA DE ACIONAMENTO, RECUPERAÇÃO E APLICAÇÃO DE INSTRUMENTOS PROMPTUAIS, COM CORREFERÊNCIA FUNCIONAL AUTOMÁTICA POR TÍTULOS DOS INSTRUMENTOS PROMPTUAIS, NA QUAL A MENÇÃO GENÉRICA IDENTIFICA O INSTRUMENTO, PRESERVA SUA FUNÇÃO PRÓPRIA E ACIONA SUA EXECUÇÃO, SALVO ATRIBUIÇÃO ESPECÍFICA E INEQUÍVOCA DE FUNÇÃO DIVERSA, COM RECONHECIMENTO MÚTUO, CUMULATIVO, COORDENADO E SIMULTÂNEO DE MÚLTIPLOS TÍTULOS",
