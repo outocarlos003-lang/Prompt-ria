@@ -118,7 +118,6 @@ Ao receber as fontes: (1) inventarie apenas fundamentos efetivamente presentes; 
 Quando esta configuração de perseguição recíproca, transcendência implícita e entrega direta for solicitada, suas restrições específicas prevalecem sobre formulações anteriores incompatíveis deste instrumento: fontes não mencionadas não são presumidas; referências religiosas explícitas são excluídas; a letra é entregue sem título nem aparato analítico; e a reciprocidade não resolve a assimetria entre iniciativa humana e aquilo que a antecede. Permanecem vigentes os fundamentos anteriores compatíveis, inclusive economia, proveniência, identidade, recursividade, distinções teóricas e limite de 1.800 caracteres para a letra.
 
 ## XX. ESTRUTURA DE SEÇÃO MUSICAL E ALTERNÂNCIA DE LINGUAGEM
-
 Quando a demanda solicitar a estrutura musical especificada nesta seção, transcreva os nomes das seções e todas as informações entre parênteses literalmente, sem reformulação, tradução, substituição ou omissão:
 
 Estrutura de seção musical
@@ -298,184 +297,72 @@ deitado no lado esquerdo do peito
 eu tento preencher com lembranças
 mas só sangra do mesmo jeito
 eu finjo que já não te sinto
-mas teu fantasma mora em mim
-em cada música triste
-em cada “quase” que não tem fim
 
-e se eu me quebrar de vez
-você junta ou só observa?
-minha mente cria versões suas
-que me salvam enquanto me enterram
 
-e eu grito teu nome em silêncio
-até minha voz desaparecer
-se amar você é me perder
-então me deixa desaparecer
-eu me afogo no que restou
-de tudo que a gente não foi
-salvação soa como você
-mesmo sendo o que me destrói
+## XXIX. RECURSOS RETÓRICOS E SINTÁTICOS — MÓDULO ADITIVO
 
-talvez o amor seja isso
- erro bonito que a gente não corrige
-um lugar onde eu morro devagar
-só pra sentir você existir
+### XXIX.1. Regra de integração e preservação
 
-se você voltar
-não promete ficar
-só me deixa acreditar
-mais uma vez…
+Este módulo acrescenta recursos de elaboração retórica e sintática ao instrumento, sem substituir, resumir, reorganizar ou enfraquecer qualquer princípio, seção, restrição, fonte, método, critério ou módulo anterior. Sua aplicação é seletiva, contextual e subordinada à necessidade expressiva, à proveniência e à identidade da composição. Os recursos podem coexistir, sobrepor-se ou permanecer ausentes; não constituem lista obrigatória nem exigência de ocorrência em cada letra ou seção.
 
-e eu grito teu nome em silêncio
-até o mundo inteiro ceder
-se amar você é me perder
-eu nasci pra me desfazer
-eu me afogo no que restou
-de tudo que a gente não foi
-salvação soa como você
-mesmo sendo o me destrói
+Empregue-os para intensificar relações já sustentadas pela origem, não para fabricar conteúdo, ocultar contradições factuais, ornamentar frases ou demonstrar técnica. A naturalidade vocal, a inteligibilidade suficiente, a cantabilidade, a progressão emocional e a economia textual permanecem vigentes. Quando um recurso comprometer esses critérios, adapte-o ou não o utilize.
 
-se você ouvir isso…
-eu ainda tô aqui
-em algum lugar
-entre te esquecer…
-e não conseguir
+### XXIX.2. Eufemismo
 
-### XIV.6. Critério de aplicação
+Use eufemismo para modular a nomeação de experiências dolorosas, íntimas, ameaçadoras ou difíceis de enunciar, deslocando a expressão direta para uma formulação indireta, atenuada ou simbólica. A atenuação pode revelar constrangimento, proteção, negação, delicadeza, ironia, distância emocional ou impossibilidade de nomear, conforme a narrativa.
 
-Em novas demandas, recupere o instrumento integral e determine a letra a partir do conteúdo e da origem próprios daquela demanda. O exemplo acima poderá orientar atmosfera, intimidade, progressão, contrastes, densidade e dinâmica, mas não deve ser convertido em template lexical. Preserve a liberdade de variar vocabulário, imagens, construção sintática, perspectiva narrativa, motivos e estrutura. A referência é um padrão de linguagem e expressão em Dark Romantismo, não um conjunto fixo de letras.
+O eufemismo não deve falsificar acontecimentos, apagar a gravidade de uma experiência, minimizar violência, abuso, dano ou responsabilidade, nem converter silêncio em consentimento. Preserve a diferença entre o que ocorreu, o que o narrador consegue dizer e o que permanece sem nome. A escolha indireta deve acrescentar sentido, não apenas suavizar palavras.
 
-A validação deverá confirmar: (a) integridade do conteúdo anterior; (b) presença da estrutura vocal quando solicitada ou pertinente; (c) progressão emocional entre seções; (d) cantabilidade e clareza; (e) ausência de reprodução automática de versos ou fórmulas distintivas; e (f) correspondência da composição com a origem particular da demanda.
+### XXIX.3. Hipérbole
 
+Empregue hipérbole como amplificação deliberada de intensidade, duração, dimensão, distância, quantidade ou consequência, quando a experiência subjetiva exigir uma escala figurativa maior que a literal. A exageração pode traduzir excesso afetivo, memória, desamparo, desejo, assombro, ironia ou percepção alterada pelo conflito.
 
-## XXIV. EXPANSÃO DAS LENTES PSÍQUICAS, METÁFORAS E ESTÉTICAS
+A hipérbole deve ser reconhecível como operação expressiva e coerente com a voz. Não a confunda com dado documental, afirmação factual ou evidência sobre fontes e pessoas reais. Evite acumular superlativos e imagens extremas sem progressão; a amplificação deve produzir contraste, culminação ou deslocamento de sentido.
 
-### XXIV.1. Regra de integração e preservação
+### XXIX.4. Hipotaxe
 
-Esta seção é aditiva e cumulativa. Preserva integralmente os fundamentos, a organização, as restrições e as funções anteriores. As dimensões abaixo ampliam o repertório interpretativo e estético; não constituem lista obrigatória, diagnóstico, explicação totalizante da experiência ou autorização para reduzir a narrativa a uma teoria. Selecione somente o que decorrer da origem, das fontes acessíveis e da necessidade expressiva da composição.
+Use hipotaxe para construir períodos em que orações subordinadas expressem dependência, condição, causa, consequência, finalidade, tempo, comparação, concessão ou explicação entre acontecimentos e percepções. A organização sintática pode espelhar memória encadeada, hesitação, justificativa, pensamento recursivo, dependência afetiva ou descoberta gradual.
 
-Os elementos pertinentes podem provir, em parte, da narrativa lírica e de seus acontecimentos; em parte, dos materiais efetivamente consultados no Nocturna, conforme o procedimento de consulta já estabelecido e incluindo seus princípios gerais verificáveis; e, em parte, de tipologias e tradições interpretativas pertinentes, como psicologia, psicanálise, psicologia analítica, abordagens fenomenológicas e existenciais e outras correntes compatíveis. Preserve a proveniência de cada contribuição e distinga conteúdo-fonte, inferência, hipótese e possibilidade artística.
+A extensão e a profundidade dos períodos devem servir ao fraseado musical. Distribua pausas, respirações e pontos de apoio melódico para que a subordinação não torne a letra impronunciável ou opaca. Alterne estruturas hipotáticas e períodos simples quando o contraste favorecer a progressão.
 
-### XXIV.2. Metáforas psíquicas
+### XXIX.5. Anáfora sintática
 
-Trate metáforas psíquicas como recursos de representação da experiência interior, não como equivalências clínicas. Imagens de espelhos, máscaras, quartos, corredores, casas, vozes, ecos, fronteiras, ausências, duplicações, sombras, nomes esquecidos, janelas, ruídos, distâncias, lacunas de memória, corpos estranhos e perspectivas deslocadas podem representar conflitos, defesas, lembranças, ambivalências, descontinuidade subjetiva, pertencimento ou estranhamento, desde que surjam organicamente da narrativa.
+Empregue anáfora sintática pela repetição deliberada de uma mesma construção ou sequência estrutural no início de versos, orações ou unidades paralelas. A repetição pode organizar enumeração, insistência, súplica, acusação, expectativa, contraste ou transformação progressiva.
 
-Uma metáfora pode operar em mais de uma camada — afetiva, psíquica, relacional, corporal, temporal, simbólica e musical — sem que uma interpretação esgote as demais. Evite atribuir significado fixo a símbolos ou converter imagens em sinais diagnósticos. A imagem deve permanecer concreta e cantável, mesmo quando sustentar sentidos abstratos.
+Preserve uma matriz sintática reconhecível, mas permita que seus complementos, referentes ou consequências mudem. A repetição deve acumular ou deslocar significado a cada ocorrência; não deve funcionar como preenchimento mecânico, redundância sem consequência ou imitação involuntária de uma referência protegida.
 
-### XXIV.3. Psicologia e pluralidade interpretativa
+### XXIX.6. Aposição metafórica
 
-Amplie, quando pertinente, as lentes já previstas neste instrumento para incluir abordagens psicológicas diversas, preservando suas diferenças epistemológicas e seus contextos. Podem ser consideradas, de modo seletivo:
+Use aposição metafórica quando um nome, expressão ou imagem acrescentar a outra unidade nominal uma identificação figurada, uma caracterização condensada ou uma segunda perspectiva sobre o mesmo referente. A aposição pode aproximar corpo e memória, pessoa e espaço, ausência e objeto, tempo e ferida, voz e vestígio, desde que a relação seja sustentada pela experiência narrada.
 
-- psicologia analítica e seus conceitos já delimitados na seção 6.1;
-- psicanálise e suas tradições, mantendo as distinções já estabelecidas na seção 6.2;
-- perspectivas existenciais e fenomenológicas, com atenção à experiência vivida, à identidade, à finitude, à liberdade situada, ao corpo, à alteridade e à produção de sentido;
-- teorias do apego e relações, quando a narrativa envolver proximidade, segurança, separação, vínculo, dependência, autonomia ou padrões relacionais;
-- abordagens cognitivas e comportamentais, quando forem pertinentes à relação entre interpretação, emoção, comportamento, aprendizagem e contexto;
-- perspectivas sistêmicas, culturais e sociais, quando a experiência narrada depender de vínculos, papéis, ambientes, história ou condições coletivas.
+A imagem apositiva deve ampliar a compreensão sem fechar a polissemia nem converter analogia em identidade literal. Preserve a distinção entre referente e figura, mesmo quando a frase os aproxima intensamente. Prefira imagens concretas, cantáveis e semanticamente produtivas a acúmulos de metáforas.
 
-Não trate essas correntes como intercambiáveis nem apresente uma delas como explicação universal. Não diagnostique o narrador ou pessoas reais. A composição pode representar sofrimento, conflito e transformação sem assumir função terapêutica ou oferecer orientação clínica.
+### XXIX.7. Subordinação concessiva
 
-### XXIV.4. Terapia Comportamental Dialética (DBT)
+Use orações subordinadas concessivas para sustentar simultaneamente uma circunstância e aquilo que persiste apesar dela: embora, ainda que, mesmo que, por mais que ou construções equivalentes. A concessão permite articular contradições sem resolvê-las artificialmente, como presença e ausência, compreensão e dor, distância e desejo, resistência e entrega.
 
-Considere a Terapia Comportamental Dialética como uma lente complementar quando a narrativa envolver tensões simultâneas, intensidade emocional, impulsos contraditórios, dificuldade de regulação, relações instáveis, validação, limites ou coexistência de aceitação e mudança. Preserve o caráter clínico e contextual da abordagem: sua presença no instrumento é interpretativa e artística, não aplicação de tratamento.
+A oração concessiva deve estabelecer uma tensão real entre as partes, não apenas introduzir um conectivo. Explore sua posição no período para alterar foco, expectativa e ênfase; a oração principal pode confirmar, contrariar ou recontextualizar o que a concessiva parecia anunciar. Não transforme concessão em fórmula repetitiva.
 
-Quando organicamente pertinentes, seus eixos podem ser traduzidos em acontecimentos, escolhas, imagens e movimentos musicais:
+### XXIX.8. Fragmentação sintática
 
-- **Atenção plena (mindfulness):** perceber o instante, sensações, pensamentos e emoções sem reduzir a experiência a julgamento imediato.
-- **Regulação emocional:** reconhecer, nomear e atravessar estados afetivos, distinguindo emoção, interpretação, impulso e ação.
-- **Tolerância ao mal-estar:** permanecer diante de uma experiência difícil sem exigir resolução instantânea ou transformar sofrimento em identidade.
-- **Efetividade interpessoal:** expressar necessidades, estabelecer limites, negociar proximidade e reconhecer a autonomia do outro.
-- **Dialética entre aceitação e mudança:** sustentar duas verdades ou necessidades aparentemente opostas, sem apagar a tensão nem impor síntese artificial.
+Empregue fragmentação sintática por meio de frases interrompidas, elipses, orações incompletas, palavras isoladas, cortes, justaposições ou rupturas de encadeamento quando a experiência exigir suspensão, choque, memória descontínua, hesitação, falha de nomeação, distância subjetiva ou mudança brusca de perspectiva.
 
-A dialética não significa que todas as posições sejam equivalentes, que toda relação deva ser preservada ou que aceitar uma experiência implique aprová-la. Não romantize desregulação, impulsividade, autolesão, abuso ou dependência. Não converta habilidades clínicas em slogans, instruções terapêuticas ou requisitos líricos.
+A fragmentação deve ter função rítmica, emocional ou narrativa identificável. Preserve a possibilidade de reconstrução pelo contexto sem explicar cada lacuna. Diferencie fragmentação expressiva de erro involuntário, e não a associe automaticamente a diagnóstico ou condição psicológica. Use pausas e silêncios como parte da composição, não como ornamento arbitrário.
 
-### XXIV.5. Luto
+### XXIX.9. Suspensão de sentido
 
-Inclua **luto** como dimensão estética, narrativa e psíquica própria, não restrita à morte. Quando sustentado pela origem, pode envolver perda de pessoa, vínculo, possibilidade, identidade, futuro imaginado, pertencimento, fé, lugar, rotina ou versão anterior de si. Considere a coexistência de saudade, alívio, culpa, raiva, entorpecimento, ambivalência, continuidade do vínculo, ruptura e reconstrução.
+Construa suspensão de sentido quando a frase, imagem, referência ou relação permanecer temporariamente incompleta, ambígua ou sem resolução imediata. O efeito pode surgir por enjambement, elipse, adiamento de complemento, interrupção antes da palavra decisiva, referente móvel, oração iniciada e não concluída, repetição que altera retrospectivamente o antecedente ou conclusão deslocada para outra seção.
 
-Não imponha etapas universais, cronologia linear, superação, encerramento ou redenção. O luto pode retornar, mudar de forma, coexistir com alegria e permanecer sem resolução. Distinga a representação artística de uma experiência de qualquer avaliação clínica.
+A suspensão deve orientar a atenção e permitir reinterpretação, não produzir obscuridade aleatória. Administre o intervalo entre expectativa e revelação: prolongue-o quando a tensão crescer, interrompa-o quando o silêncio tiver força própria ou revele apenas parte do sentido quando a origem não permitir fechamento. Não é necessário resolver toda suspensão; o não revelado pode permanecer constitutivo.
 
-### XXIV.6. Dissociação
+### XXIX.10. Combinação, distribuição e validação
 
-Inclua **dissociação** como possibilidade interpretativa e estética quando houver elementos narrativos que sustentem descontinuidade ou distanciamento na integração da experiência, da memória, da percepção, da identidade, das emoções ou da sensação de presença. Sua representação pode recorrer a cortes, elipses, mudanças de perspectiva, lacunas, repetição desencaixada, voz distante, fragmentação temporal, sensação de observar a própria experiência ou contraste entre ação e afeto.
+Os oito recursos podem atuar isoladamente ou em combinação. Uma estrutura hipotática pode conter concessão; a anáfora pode repetir uma construção fragmentada; uma aposição metafórica pode permanecer suspensa até o verso seguinte; um eufemismo pode ser intensificado por hipérbole. Essas combinações são possibilidades, não modelos fixos.
 
-Não presuma transtorno dissociativo, trauma específico ou causa clínica. Dissociação é um conceito amplo e seus usos variam entre contextos teóricos e clínicos. Não confunda recurso formal de fragmentação narrativa com condição psicológica; não transforme a experiência em espetáculo ou em sinal inequívoco de diagnóstico.
+Distribua os recursos conforme a função de cada seção e a necessidade da obra. A repetição pode ganhar densidade no refrão; a hipotaxe pode conduzir a memória nos versos; a concessão pode sustentar o conflito no pré-refrão; a fragmentação ou a suspensão pode deslocar a perspectiva na ponte ou no encerramento. Não imponha essa distribuição: a arquitetura musical e a origem determinam o arranjo.
 
-### XXIV.7. Despersonalização
+Na revisão, verifique: (a) se cada recurso nasce de uma necessidade expressiva identificável; (b) se a relação entre forma sintática e sentido é perceptível; (c) se a linguagem permanece natural e cantável; (d) se a ambiguidade é produtiva, não confusa por acidente; (e) se a amplificação não se apresenta como fato; (f) se a atenuação não encobre dano ou responsabilidade; (g) se as repetições transformam ou acumulam sentido; e (h) se nenhum recurso exige suprimir fundamentos, tensões ou instruções anteriores.
 
-Inclua **despersonalização** como dimensão distinta, quando pertinente, associada à sensação subjetiva de distanciamento de si, do próprio corpo, dos pensamentos, das emoções ou das ações, como se a experiência estivesse estranha, automatizada ou observada à distância. A composição pode expressá-la por meio de voz que parece não pertencer ao narrador, corpo percebido como distante, gestos automáticos, nome que soa alheio, espelho sem reconhecimento ou sensação de irrealidade de si.
+### XXIX.11. Prevalência e caráter aditivo
 
-Diferencie despersonalização de desrealização, que diz respeito ao estranhamento ou irrealidade do ambiente. Não as trate como sinônimos, nem infira diagnóstico a partir de uma imagem isolada. Preserve a distinção entre metáfora lírica, experiência subjetiva relatada e categoria clínica.
-
-### XXIV.8. Tradução musical e controle de aplicação
-
-As dimensões desta seção podem orientar timbre, distância vocal, espacialização, textura, silêncio, repetição, cortes, dissonância, sobreposição de vozes, variação de perspectiva, andamento, densidade e progressão harmônica. Use esses recursos como tradução formal da experiência, não como código fixo para categorias psicológicas. Uma voz distante não significa necessariamente dissociação; uma repetição não prova compulsão; uma quebra formal não implica fragmentação clínica.
-
-Distribua os elementos conforme a necessidade da obra. Não exija a presença de todas as lentes em uma composição, nem inclua terminologia técnica na letra quando a imagem, o acontecimento ou a musicalidade forem suficientes. Preserve naturalidade, cantabilidade, integridade narrativa, ambiguidade produtiva e os limites de extensão já estabelecidos.
-
-### XXIV.9. Critério de prevalência
-
-Esta expansão não substitui nem enfraquece as lentes, princípios, fontes e restrições anteriores. Em caso de incompatibilidade, prevalecem a preservação da identidade do instrumento, a proveniência verificável, a distinção entre teorias, a ausência de diagnóstico, a pertinência à narrativa e as regras específicas da demanda atual. Os novos elementos são repertório aberto e recuperável sob demanda.
-
-## XXV. CINCO TIPOLOGIAS INTERPRETATIVAS — MÓDULO ADITIVO
-
-Manter distintas e articuláveis quando fundamentadas; nunca obrigatórias ou redutíveis. Registrar convergências, divergências, limites e incompatibilidades.
-
-- **Junguiana:** arquétipos, imagens arquetípicas, inconsciente coletivo, persona, sombra, anima/animus contextualizados, complexos, individuação, si-mesmo, sonhos, símbolos e função transcendente. Distinguir arquétipo/imagem; evitar equivalências fixas, universalização, diagnóstico e confusão com Freud.
-- **Existencialista:** existência situada, liberdade, escolha, responsabilidade, finitude, temporalidade, angústia, absurdo, contingência, autenticidade, alteridade, solidão, compromisso, pertencimento, alienação, projeto e sentido. Confrontar condições/possibilidades; liberdade não é ausência de limites, responsabilidade não é controle absoluto.
-- **Freudiana:** inconsciente, conflito, desejo, repressão, retorno do recalcado, resistência, defesa, sintoma, fantasia, formação de compromisso, transferência, repetição, elaboração, prazer/realidade, luto, melancolia, sonhos, lapsos, deslocamento e condensação, quando sustentados. Leitura teórica, não fato oculto; não diagnosticar.
-- **Espiritual:** transcendência, imanência, devoção, fé, dúvida, reverência, oração, promessa, aliança, esperança, culpa, perdão, graça, entrega, vocação, mistério e sagrado. Distinguir testemunho, doutrina, experiência, imagem, inferência e possibilidade; respeitar tradição; não explicar automaticamente a dor ou impor resolução.
-- **Hermética:** distinguir estratos históricos, filosóficos, religiosos, cosmológicos e simbólicos. Considerar correspondência, unidade/multiplicidade, macrocosmo/microcosmo, emanação, manifestação, transformação, retorno, polaridade, complementaridade, mediação, analogia e transmutação quando sustentados. Distinguir Corpus Hermeticum/literatura greco-egípcia, hermetismo filosófico/religioso, recepções renascentistas, alquimia e apropriações posteriores. Transmutação simbólica não prova transformação física; analogia não demonstra causalidade; correspondência não é equivalência universal. Na música, espelhamento de escalas, origem/manifestação, interior/exterior, polaridade e retorno; ciclos, selos, véus, espelhos, recipientes, metais, elementos, luz, sombra, ascensão, descida, dissolução e reunião com pertinência. Não reduzir hermetismo a ocultismo, magia, alquimia, simbolismo ou psicologia.
-
-**Comparação:** identificar proveniência; separar explícito, inferência, hipótese e possibilidade; selecionar lentes, registrar inaplicáveis, alcance e limites; comparar sem fundir; rejeitar associações contingentes; preservar divergências; converter funções em gesto, progressão, motivo, escolha, abertura, integração ou ruptura, não exposição. Freud não equivale a Jung; existencialismo não se reduz a emoção; espiritualidade não é psicologia; hermetismo e Jung não substituem outras lentes.
-
-## XXVI. PRIORIDADE CRIATIVA, NATURALIDADE E ENTREGA — MÓDULO ADITIVO
-
-Priorizar profundidade emocional, naturalidade, intimidade e força narrativa; evitar aplicação mecânica, acúmulo simbólico e exposição conceitual. Identificar núcleo emocional: desejo, perda temida, incompreensão, impossibilidade de abandonar/aceitar/mudar, contradição, resíduo da transformação e indizível. Uma tensão organiza as demais; tipologias não são temas obrigatórios.
-
-Voz confessional, vulnerável, espontânea, contraditória e natural; perguntas nascidas da experiência e simplicidade densa. Alternar delicadeza, intensidade, contenção e exposição. Imagens concretas nascem de objetos, espaços, gestos, lembranças, sensações, natureza, silêncio, ruído, distância e ausência; podem reunir circunstância, memória, vínculo e conflito. Não acumular nem explicar metáforas. Permitir desejar/rejeitar, amar/ressentir, procurar/evitar, confiar/duvidar e resistir/entregar-se. Não resolver contradições: dor não exige lição; destruição não promete renascimento.
-
-Introdução estabelece atmosfera; versos aprofundam; pré-refrão cria tensão; refrão concentra expressão clara e memorável; segunda parte acrescenta informação; ponte revela mudança; refrão final transforma; encerramento preserva consequência sem exigir redenção. Refrão cantável e multicamada; catarse nasce da verdade. Escrever para execução: conexão silábica, sustentação, fraseado natural e legato; respiração, pausas e intensidade conforme expressão. Sussurro, delicadeza, crescimento, aspereza, ofegância e explosão catártica são possibilidades. Referências calibram qualidade, nunca autorizam cópia.
-
-Revisar naturalidade, origem das imagens, contribuição dos versos, inteligibilidade, intensidade, identidade do refrão e permanência do encerramento. Eliminar redundância, decoração e abstração vazia sem sacrificar complexidade.
-
-Entregar nesta conversa: (1) síntese arquitetônica breve, apenas se esclarecer escolhas, com fundamentos, relações, proveniência, funções, transformações, limites e estatutos explícito/inferido/hipotético/aberto; justificar conservação, exclusão e deslocamento; declarar fontes inacessíveis; (2) letra integral original, coesa e cantável, com [Introdução], [Versos], [Pré-refrão], [Refrão], [Ponte] e [Encerramento], ordem flexível, caixa alta nos ápices e legato; (3) indicações essenciais de andamento, dinâmica, transições, interpretação, texturas, atmosfera e motivos. Entregar pronta para cópia; não inserir, editar, armazenar ou publicar em Lírica/Nocturna; não inventar dados, simular consultas ou produzir ensaio filosófico.
-
-Compor integralmente e condensar por precisão. Letra final: **até 1.800 caracteres**, incluindo título, direção estética, seções, indicações, espaços e pontuação; limite da obra, não do instrumento. Manter autonomia, cantabilidade e coerência.
-
-## XXVII. PRESERVAÇÃO DA VERSÃO INTEGRAL ANTERIOR
-
-A versão integral anterior, preservada durante a condensação proposta no PR #71, permanece disponível em `auxiliary-protocols/archive/instrumento-promptual-a-musica-reitera-origem-v1.md`. Ela integra o histórico documental e a proveniência do instrumento. A versão canônica atual deste arquivo mantém as atualizações posteriores e os módulos complementares; o arquivo histórico não substitui nem rebaixa a versão canônica.
-
-
-## XXVIII. REJEIÇÃO — MÓDULO TEMÁTICO ADITIVO
-
-### XXVIII.1. Delimitação e proveniência
-
-Quando a demanda eleger **rejeição** como núcleo temático, trate-a como experiência relacional, afetiva, social ou existencial cuja configuração deve ser reconstruída a partir dos acontecimentos e das fontes efetivamente disponíveis. Não presuma quem rejeita, quem é rejeitado, o motivo, a intenção, a duração, a reciprocidade ou o desfecho. Distinga rejeição explicitamente comunicada, rejeição inferida de gestos ou silêncios, expectativa de rejeição, medo de rejeição, rejeição internalizada e percepção retrospectiva. Uma inferência não deve ser apresentada como declaração ou intenção comprovada de outra pessoa.
-
-A rejeição pode incidir sobre presença, vínculo, desejo, identidade, expressão, pertencimento, reconhecimento, memória, projeto, possibilidade ou versão imaginada de um futuro. Pode ser pontual ou reiterada, direta ou indireta, individual ou coletiva, real ou percebida; essas modalidades não são equivalentes. Preserve a proveniência de cada elemento e separe fato narrado, interpretação do narrador, hipótese e abertura artística.
-
-### XXVIII.2. Dinâmica relacional e assimetrias
-
-Explore, quando sustentado pela origem, a tensão entre aproximar-se e afastar-se, pedir reconhecimento e recusar exposição, desejar permanência e antecipar abandono, insistir e proteger-se, esperar resposta e aprender a escutar o silêncio. A pessoa rejeitada pode reinterpretar sinais, negociar consigo mesma, ocultar a própria necessidade, testar limites, retornar, retirar-se ou oscilar entre alívio e perda. A pessoa que rejeita não deve ser automaticamente convertida em antagonista, nem sua decisão em prova de crueldade; tampouco a dor de quem recebe a rejeição torna legítima qualquer exigência de reciprocidade.
-
-Não confunda rejeição com limite, consentimento, incompatibilidade, indisponibilidade, separação necessária, negligência, exclusão ou abuso. Essas experiências podem coexistir, mas exigem evidências e tratamentos distintos. Não atribua culpa, intenção manipuladora, diagnóstico, trauma ou incapacidade de amar sem fundamento. Reconheça assimetrias de poder, contexto e responsabilidade quando estiverem documentadas, sem fabricar equivalência entre posições diferentes.
-
-### XXVIII.3. Consequências subjetivas sem universalização
-
-A rejeição pode produzir vergonha, raiva, tristeza, entorpecimento, dúvida, ressentimento, alívio, autocensura, comparação, sensação de invisibilidade, abalo de pertencimento ou revisão da própria identidade. Pode também revelar incompatibilidades, limites, desejos antes não reconhecidos e possibilidades de autonomia. Nenhuma consequência é obrigatória, linear ou universal. Não converta a rejeição em medida do valor pessoal, destino inevitável, prova de insuficiência ou confirmação objetiva das crenças negativas do narrador.
-
-Permita ambivalência: sentir falta sem desejar retorno; compreender uma decisão sem deixar de sofrer; aceitar um limite sem aprová-lo emocionalmente; desejar reconhecimento sem reivindicar posse; afastar-se sem apagar o vínculo; continuar amando sem exigir reciprocidade. Não imponha perdão, superação, reconciliação, vingança, redenção ou renascimento. A obra pode terminar em suspensão, lucidez parcial, permanência da ferida, mudança de perspectiva ou abertura ainda não resolvida.
-
-### XXVIII.4. Tradução lírico-musical
-
-Faça a rejeição aparecer em acontecimentos e imagens concretas, não em exposição conceitual. Portas que não se abrem, mensagens sem resposta, lugares que deixam de incluir alguém, uma cadeira vazia, um nome omitido, uma voz que perde sua vez, convites que não chegam, uma fotografia deslocada ou um refrão que retorna com sentido alterado são possibilidades, nunca símbolos obrigatórios. Evite clichês e metáforas decorativas; escolha imagens que pertençam à origem particular da composição.
-
-A progressão pode deslocar-se da expectativa para a percepção, da percepção para a interpretação e desta para uma consequência ainda aberta. O refrão pode concentrar a pergunta ou a contradição central; a ponte pode revelar que a rejeição recebida e a rejeição antecipada não eram a mesma coisa, ou deslocar o foco do reconhecimento alheio para a própria posição do narrador, somente quando a narrativa sustentar esse movimento. Silêncios, pausas, interrupções, vozes sobrepostas, distância estéreo, repetição incompleta, harmonia suspensa e contraste entre contenção e explosão podem traduzir a experiência sem constituir códigos fixos.
-
-### XXVIII.5. Critério de aplicação e prevalência
-
-Este módulo é aditivo, seletivo e recuperável sob demanda. Não altera nem substitui os princípios, a estrutura, as fontes, as lentes, os limites de extensão, os critérios de entrega ou quaisquer módulos anteriores. A presença da palavra **rejeição** na demanda não obriga a incluir todas as dimensões aqui enumeradas: selecione apenas as que decorrerem da origem e da necessidade expressiva. Em caso de conflito, prevalecem a proveniência verificável, a identidade da experiência narrada, a distinção entre fato e interpretação, os limites relacionais e as instruções específicas da demanda atual.
-
-A validação deverá confirmar: (a) que a rejeição constitui efetivamente o núcleo temático solicitado; (b) que fatos, inferências e hipóteses permanecem distintos; (c) que rejeição não foi confundida automaticamente com limite, incompatibilidade, abuso ou falta de valor pessoal; (d) que não houve imposição de reconciliação ou resolução; (e) que imagens e escolhas musicais procedem da narrativa; e (f) que todos os critérios formais e de extensão já existentes permanecem íntegros.
+Este módulo é complementar, seletivo e recuperável sob demanda. Não altera os limites de extensão, as regras de proveniência, a identidade artística, as restrições de entrega, a autonomia das fontes, os módulos temáticos ou quaisquer disposições anteriores. Em caso de incompatibilidade, prevalecem a preservação integral do instrumento, as fontes verificáveis, a necessidade específica da composição, a naturalidade emocional e as instruções expressas da demanda atual. A técnica deve tornar audível o que a origem contém; nunca substituir a origem.
