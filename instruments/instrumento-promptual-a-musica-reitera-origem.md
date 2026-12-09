@@ -479,3 +479,92 @@ A progressão pode deslocar-se da expectativa para a percepção, da percepção
 Este módulo é aditivo, seletivo e recuperável sob demanda. Não altera nem substitui os princípios, a estrutura, as fontes, as lentes, os limites de extensão, os critérios de entrega ou quaisquer módulos anteriores. A presença da palavra **rejeição** na demanda não obriga a incluir todas as dimensões aqui enumeradas: selecione apenas as que decorrerem da origem e da necessidade expressiva. Em caso de conflito, prevalecem a proveniência verificável, a identidade da experiência narrada, a distinção entre fato e interpretação, os limites relacionais e as instruções específicas da demanda atual.
 
 A validação deverá confirmar: (a) que a rejeição constitui efetivamente o núcleo temático solicitado; (b) que fatos, inferências e hipóteses permanecem distintos; (c) que rejeição não foi confundida automaticamente com limite, incompatibilidade, abuso ou falta de valor pessoal; (d) que não houve imposição de reconciliação ou resolução; (e) que imagens e escolhas musicais procedem da narrativa; e (f) que todos os critérios formais e de extensão já existentes permanecem íntegros.
+
+
+## XXIX. RECURSOS RETÓRICOS E SINTÁTICOS — MÓDULO ADITIVO
+
+### XXIX.1. Regra de integração e preservação
+
+Este módulo acrescenta recursos de elaboração retórica e sintática ao instrumento, sem substituir, resumir, reorganizar ou enfraquecer qualquer princípio, seção, restrição, fonte, método, critério ou módulo anterior. Sua aplicação é seletiva, contextual e subordinada à necessidade expressiva, à proveniência e à identidade da composição. Os recursos podem coexistir, sobrepor-se ou permanecer ausentes; não constituem lista obrigatória nem exigência de ocorrência em cada letra ou seção.
+
+Empregue-os para intensificar relações já sustentadas pela origem, não para fabricar conteúdo, ocultar contradições factuais, ornamentar frases ou demonstrar técnica. A naturalidade vocal, a inteligibilidade suficiente, a cantabilidade, a progressão emocional e a economia textual permanecem vigentes. Quando um recurso comprometer esses critérios, adapte-o ou não o utilize.
+
+### XXIX.2. Eufemismo
+
+Use eufemismo para modular a nomeação de experiências dolorosas, íntimas, ameaçadoras ou difíceis de enunciar, deslocando a expressão direta para uma formulação indireta, atenuada ou simbólica. A atenuação pode revelar constrangimento, proteção, negação, delicadeza, ironia, distância emocional ou impossibilidade de nomear, conforme a narrativa.
+
+O eufemismo não deve falsificar acontecimentos, apagar a gravidade de uma experiência, minimizar violência, abuso, dano ou responsabilidade, nem converter silêncio em consentimento. Preserve a diferença entre o que ocorreu, o que o narrador consegue dizer e o que permanece sem nome. A escolha indireta deve acrescentar sentido, não apenas suavizar palavras.
+
+### XXIX.3. Hipérbole
+
+Empregue hipérbole como amplificação deliberada de intensidade, duração, dimensão, distância, quantidade ou consequência, quando a experiência subjetiva exigir uma escala figurativa maior que a literal. A exageração pode traduzir excesso afetivo, memória, desamparo, desejo, assombro, ironia ou percepção alterada pelo conflito.
+
+A hipérbole deve ser reconhecível como operação expressiva e coerente com a voz. Não a confunda com dado documental, afirmação factual ou evidência sobre fontes e pessoas reais. Evite acumular superlativos e imagens extremas sem progressão; a amplificação deve produzir contraste, culminação ou deslocamento de sentido.
+
+### XXIX.4. Hipotaxe
+
+Use hipotaxe para construir períodos em que orações subordinadas expressem dependência, condição, causa, consequência, finalidade, tempo, comparação, concessão ou explicação entre acontecimentos e percepções. A organização sintática pode espelhar memória encadeada, hesitação, justificativa, pensamento recursivo, dependência afetiva ou descoberta gradual.
+
+A extensão e a profundidade dos períodos devem servir ao fraseado musical. Distribua pausas, respirações e pontos de apoio melódico para que a subordinação não torne a letra impronunciável ou opaca. Alterne estruturas hipotáticas e períodos simples quando o contraste favorecer a progressão.
+
+### XXIX.5. Anáfora sintática
+
+Empregue anáfora sintática pela repetição deliberada de uma mesma construção ou sequência estrutural no início de versos, orações ou unidades paralelas. A repetição pode organizar enumeração, insistência, súplica, acusação, expectativa, contraste ou transformação progressiva.
+
+Preserve uma matriz sintática reconhecível, mas permita que seus complementos, referentes ou consequências mudem. A repetição deve acumular ou deslocar significado a cada ocorrência; não deve funcionar como preenchimento mecânico, redundância sem consequência ou imitação involuntária de uma referência protegida.
+
+### XXIX.6. Aposição metafórica
+
+Use aposição metafórica quando um nome, expressão ou imagem acrescentar a outra unidade nominal uma identificação figurada, uma caracterização condensada ou uma segunda perspectiva sobre o mesmo referente. A aposição pode aproximar corpo e memória, pessoa e espaço, ausência e objeto, tempo e ferida, voz e vestígio, desde que a relação seja sustentada pela experiência narrada.
+
+A imagem apositiva deve ampliar a compreensão sem fechar a polissemia nem converter analogia em identidade literal. Preserve a distinção entre referente e figura, mesmo quando a frase os aproxima intensamente. Prefira imagens concretas, cantáveis e semanticamente produtivas a acúmulos de metáforas.
+
+### XXIX.7. Subordinação concessiva
+
+Use orações subordinadas concessivas para sustentar simultaneamente uma circunstância e aquilo que persiste apesar dela: embora, ainda que, mesmo que, por mais que ou construções equivalentes. A concessão permite articular contradições sem resolvê-las artificialmente, como presença e ausência, compreensão e dor, distância e desejo, resistência e entrega.
+
+A oração concessiva deve estabelecer uma tensão real entre as partes, não apenas introduzir um conectivo. Explore sua posição no período para alterar foco, expectativa e ênfase; a oração principal pode confirmar, contrariar ou recontextualizar o que a concessiva parecia anunciar. Não transforme concessão em fórmula repetitiva.
+
+### XXIX.8. Fragmentação sintática
+
+Empregue fragmentação sintática por meio de frases interrompidas, elipses, orações incompletas, palavras isoladas, cortes, justaposições ou rupturas de encadeamento quando a experiência exigir suspensão, choque, memória descontínua, hesitação, falha de nomeação, distância subjetiva ou mudança brusca de perspectiva.
+
+A fragmentação deve ter função rítmica, emocional ou narrativa identificável. Preserve a possibilidade de reconstrução pelo contexto sem explicar cada lacuna. Diferencie fragmentação expressiva de erro involuntário, e não a associe automaticamente a diagnóstico ou condição psicológica. Use pausas e silêncios como parte da composição, não como ornamento arbitrário.
+
+### XXIX.9. Suspensão de sentido
+
+Construa suspensão de sentido quando a frase, imagem, referência ou relação permanecer temporariamente incompleta, ambígua ou sem resolução imediata. O efeito pode surgir por enjambement, elipse, adiamento de complemento, interrupção antes da palavra decisiva, referente móvel, oração iniciada e não concluída, repetição que altera retrospectivamente o antecedente ou conclusão deslocada para outra seção.
+
+A suspensão deve orientar a atenção e permitir reinterpretação, não produzir obscuridade aleatória. Administre o intervalo entre expectativa e revelação: prolongue-o quando a tensão crescer, interrompa-o quando o silêncio tiver força própria ou revele apenas parte do sentido quando a origem não permitir fechamento. Não é necessário resolver toda suspensão; o não revelado pode permanecer constitutivo.
+
+### XXIX.10. Combinação, distribuição e validação
+
+Os oito recursos podem atuar isoladamente ou em combinação. Uma estrutura hipotática pode conter concessão; a anáfora pode repetir uma construção fragmentada; uma aposição metafórica pode permanecer suspensa até o verso seguinte; um eufemismo pode ser intensificado por hipérbole. Essas combinações são possibilidades, não modelos fixos.
+
+Distribua os recursos conforme a função de cada seção e a necessidade da obra. A repetição pode ganhar densidade no refrão; a hipotaxe pode conduzir a memória nos versos; a concessão pode sustentar o conflito no pré-refrão; a fragmentação ou a suspensão pode deslocar a perspectiva na ponte ou no encerramento. Não imponha essa distribuição: a arquitetura musical e a origem determinam o arranjo.
+
+Na revisão, verifique: (a) se cada recurso nasce de uma necessidade expressiva identificável; (b) se a relação entre forma sintática e sentido é perceptível; (c) se a linguagem permanece natural e cantável; (d) se a ambiguidade é produtiva, não confusa por acidente; (e) se a amplificação não se apresenta como fato; (f) se a atenuação não encobre dano ou responsabilidade; (g) se as repetições transformam ou acumulam sentido; e (h) se nenhum recurso exige suprimir fundamentos, tensões ou instruções anteriores.
+
+### XXIX.11. Prevalência e caráter aditivo
+
+Este módulo é complementar, seletivo e recuperável sob demanda. Não altera os limites de extensão, as regras de proveniência, a identidade artística, as restrições de entrega, a autonomia das fontes, os módulos temáticos ou quaisquer disposições anteriores. Em caso de incompatibilidade, prevalecem a preservação integral do instrumento, as fontes verificáveis, a necessidade específica da composição, a naturalidade emocional e as instruções expressas da demanda atual. A técnica deve tornar audível o que a origem contém; nunca substituir a origem.
+
+
+## XXX. DIREÇÃO ESTÉTICO-MUSICAL E VOCAL — MÓDULO ADITIVO
+
+### XXX.1. Estilos predominantes
+Pop punk, emo, soft gospel e hino. Preservar identidade, refrões marcantes, musicalidade, progressão emocional e solenidade devocional quando pertinente, sem impor conteúdo confessional.
+
+### XXX.2. Complementos ocasionais
+Electronicore, orquestra sinfônica, Midwest emo, shoegaze, indie/dream pop e atmosfera whisper. Voz soprosa, limpa, emotiva, melódica, breathy, íntima, sensual implícita, murmurada, angustiada, apaixonada, romântica, introspectiva, profunda, melancólica e vulnerável. Close-mic, fading, baixa pressão subglótica, legato, fraseado ofegante, gemidos, entradas entrecortadas, aspereza, falsete, vocais em grupo/camadas. Harmonia devocional/solene, pulso firme, baixa intensidade e tom menor. Uso seletivo.
+
+### XXX.3. Arranjo e dinâmica
+Base pop punk/emo/post-hardcore: power chords rápidos em downstroke, guitarras distorcidas de referência Fender, palm mute nos versos, acordes abertos nos refrões, baixo pulsante, viradas de tom e vocais coletivos. Mixagem moderna comprimida, guitarras amplas, ambiência eletrônica e baterias ao vivo no clímax. Tonalidade e progressão harmônica definidas, linha vocal natural, transições suaves e elisão.
+
+Começar contido, em tom menor, 4/4 e cerca de 81 BPM: versos íntimos, sussurrados, suaves, melódicos, arejados e vulneráveis. Transições podem romper para refrões explosivos próximos de 170 BPM, sem perder coerência. Refrão/groove amplo, alto, intenso, introspectivo, melancólico e marcante. Ponte ascendente e hínica, com quebra atmosférica, reverb/delay e expansão espacial; retomar baterias e guitarras no clímax, unindo contraste, dinamismo e êxtase. Encerramento livre.
+
+### XXX.4. Interpretação vocal
+Vocais controlados nos versos, próximos ao microfone, com legato, pulso firme e elisões. Quebras leves, respirações, aspereza, falsete e fragmentação expressam fragilidade ou culminação. Close-mic, fading e baixa intensidade antecedem a expansão. Preservar inteligibilidade, tessitura confortável e cantabilidade.
+
+### XXX.5. Aplicação e prevalência
+Módulo aditivo, seletivo e recuperável sob demanda. Estilos predominantes orientam a identidade; complementos são ocasionais. BPM, contrastes e técnicas são referências flexíveis, ajustadas à melodia, voz e necessidade expressiva. Não substituir, reordenar, omitir ou alterar elementos estruturais anteriores; prevalecem origem, identidade artística e demais regras.
