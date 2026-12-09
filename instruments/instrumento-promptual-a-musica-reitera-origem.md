@@ -548,3 +548,23 @@ Na revisão, verifique: (a) se cada recurso nasce de uma necessidade expressiva 
 ### XXIX.11. Prevalência e caráter aditivo
 
 Este módulo é complementar, seletivo e recuperável sob demanda. Não altera os limites de extensão, as regras de proveniência, a identidade artística, as restrições de entrega, a autonomia das fontes, os módulos temáticos ou quaisquer disposições anteriores. Em caso de incompatibilidade, prevalecem a preservação integral do instrumento, as fontes verificáveis, a necessidade específica da composição, a naturalidade emocional e as instruções expressas da demanda atual. A técnica deve tornar audível o que a origem contém; nunca substituir a origem.
+
+
+## XXX. DIREÇÃO ESTÉTICO-MUSICAL E VOCAL — MÓDULO ADITIVO
+
+### XXX.1. Estilos predominantes
+Pop punk, emo, soft gospel e hino. Preservar identidade, refrões marcantes, musicalidade, progressão emocional e solenidade devocional quando pertinente, sem impor conteúdo confessional.
+
+### XXX.2. Complementos ocasionais
+Electronicore, orquestra sinfônica, Midwest emo, shoegaze, indie/dream pop e atmosfera whisper. Voz soprosa, limpa, emotiva, melódica, breathy, íntima, sensual implícita, murmurada, angustiada, apaixonada, romântica, introspectiva, profunda, melancólica e vulnerável. Close-mic, fading, baixa pressão subglótica, legato, fraseado ofegante, gemidos, entradas entrecortadas, aspereza, falsete, vocais em grupo/camadas. Harmonia devocional/solene, pulso firme, baixa intensidade e tom menor. Uso seletivo.
+
+### XXX.3. Arranjo e dinâmica
+Base pop punk/emo/post-hardcore: power chords rápidos em downstroke, guitarras distorcidas de referência Fender, palm mute nos versos, acordes abertos nos refrões, baixo pulsante, viradas de tom e vocais coletivos. Mixagem moderna comprimida, guitarras amplas, ambiência eletrônica e baterias ao vivo no clímax. Tonalidade e progressão harmônica definidas, linha vocal natural, transições suaves e elisão.
+
+Começar contido, em tom menor, 4/4 e cerca de 81 BPM: versos íntimos, sussurrados, suaves, melódicos, arejados e vulneráveis. Transições podem romper para refrões explosivos próximos de 170 BPM, sem perder coerência. Refrão/groove amplo, alto, intenso, introspectivo, melancólico e marcante. Ponte ascendente e hínica, com quebra atmosférica, reverb/delay e expansão espacial; retomar baterias e guitarras no clímax, unindo contraste, dinamismo e êxtase. Encerramento livre.
+
+### XXX.4. Interpretação vocal
+Vocais controlados nos versos, próximos ao microfone, com legato, pulso firme e elisões. Quebras leves, respirações, aspereza, falsete e fragmentação expressam fragilidade ou culminação. Close-mic, fading e baixa intensidade antecedem a expansão. Preservar inteligibilidade, tessitura confortável e cantabilidade.
+
+### XXX.5. Aplicação e prevalência
+Módulo aditivo, seletivo e recuperável sob demanda. Estilos predominantes orientam a identidade; complementos são ocasionais. BPM, contrastes e técnicas são referências flexíveis, ajustadas à melodia, voz e necessidade expressiva. Não substituir, reordenar, omitir ou alterar elementos estruturais anteriores; prevalecem origem, identidade artística e demais regras.
