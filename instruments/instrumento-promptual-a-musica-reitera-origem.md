@@ -446,3 +446,36 @@ Compor integralmente e condensar por precisão. Letra final: **até 1.800 caract
 ## XXVII. PRESERVAÇÃO DA VERSÃO INTEGRAL ANTERIOR
 
 A versão integral anterior, preservada durante a condensação proposta no PR #71, permanece disponível em `auxiliary-protocols/archive/instrumento-promptual-a-musica-reitera-origem-v1.md`. Ela integra o histórico documental e a proveniência do instrumento. A versão canônica atual deste arquivo mantém as atualizações posteriores e os módulos complementares; o arquivo histórico não substitui nem rebaixa a versão canônica.
+
+
+## XXVIII. REJEIÇÃO — MÓDULO TEMÁTICO ADITIVO
+
+### XXVIII.1. Delimitação e proveniência
+
+Quando a demanda eleger **rejeição** como núcleo temático, trate-a como experiência relacional, afetiva, social ou existencial cuja configuração deve ser reconstruída a partir dos acontecimentos e das fontes efetivamente disponíveis. Não presuma quem rejeita, quem é rejeitado, o motivo, a intenção, a duração, a reciprocidade ou o desfecho. Distinga rejeição explicitamente comunicada, rejeição inferida de gestos ou silêncios, expectativa de rejeição, medo de rejeição, rejeição internalizada e percepção retrospectiva. Uma inferência não deve ser apresentada como declaração ou intenção comprovada de outra pessoa.
+
+A rejeição pode incidir sobre presença, vínculo, desejo, identidade, expressão, pertencimento, reconhecimento, memória, projeto, possibilidade ou versão imaginada de um futuro. Pode ser pontual ou reiterada, direta ou indireta, individual ou coletiva, real ou percebida; essas modalidades não são equivalentes. Preserve a proveniência de cada elemento e separe fato narrado, interpretação do narrador, hipótese e abertura artística.
+
+### XXVIII.2. Dinâmica relacional e assimetrias
+
+Explore, quando sustentado pela origem, a tensão entre aproximar-se e afastar-se, pedir reconhecimento e recusar exposição, desejar permanência e antecipar abandono, insistir e proteger-se, esperar resposta e aprender a escutar o silêncio. A pessoa rejeitada pode reinterpretar sinais, negociar consigo mesma, ocultar a própria necessidade, testar limites, retornar, retirar-se ou oscilar entre alívio e perda. A pessoa que rejeita não deve ser automaticamente convertida em antagonista, nem sua decisão em prova de crueldade; tampouco a dor de quem recebe a rejeição torna legítima qualquer exigência de reciprocidade.
+
+Não confunda rejeição com limite, consentimento, incompatibilidade, indisponibilidade, separação necessária, negligência, exclusão ou abuso. Essas experiências podem coexistir, mas exigem evidências e tratamentos distintos. Não atribua culpa, intenção manipuladora, diagnóstico, trauma ou incapacidade de amar sem fundamento. Reconheça assimetrias de poder, contexto e responsabilidade quando estiverem documentadas, sem fabricar equivalência entre posições diferentes.
+
+### XXVIII.3. Consequências subjetivas sem universalização
+
+A rejeição pode produzir vergonha, raiva, tristeza, entorpecimento, dúvida, ressentimento, alívio, autocensura, comparação, sensação de invisibilidade, abalo de pertencimento ou revisão da própria identidade. Pode também revelar incompatibilidades, limites, desejos antes não reconhecidos e possibilidades de autonomia. Nenhuma consequência é obrigatória, linear ou universal. Não converta a rejeição em medida do valor pessoal, destino inevitável, prova de insuficiência ou confirmação objetiva das crenças negativas do narrador.
+
+Permita ambivalência: sentir falta sem desejar retorno; compreender uma decisão sem deixar de sofrer; aceitar um limite sem aprová-lo emocionalmente; desejar reconhecimento sem reivindicar posse; afastar-se sem apagar o vínculo; continuar amando sem exigir reciprocidade. Não imponha perdão, superação, reconciliação, vingança, redenção ou renascimento. A obra pode terminar em suspensão, lucidez parcial, permanência da ferida, mudança de perspectiva ou abertura ainda não resolvida.
+
+### XXVIII.4. Tradução lírico-musical
+
+Faça a rejeição aparecer em acontecimentos e imagens concretas, não em exposição conceitual. Portas que não se abrem, mensagens sem resposta, lugares que deixam de incluir alguém, uma cadeira vazia, um nome omitido, uma voz que perde sua vez, convites que não chegam, uma fotografia deslocada ou um refrão que retorna com sentido alterado são possibilidades, nunca símbolos obrigatórios. Evite clichês e metáforas decorativas; escolha imagens que pertençam à origem particular da composição.
+
+A progressão pode deslocar-se da expectativa para a percepção, da percepção para a interpretação e desta para uma consequência ainda aberta. O refrão pode concentrar a pergunta ou a contradição central; a ponte pode revelar que a rejeição recebida e a rejeição antecipada não eram a mesma coisa, ou deslocar o foco do reconhecimento alheio para a própria posição do narrador, somente quando a narrativa sustentar esse movimento. Silêncios, pausas, interrupções, vozes sobrepostas, distância estéreo, repetição incompleta, harmonia suspensa e contraste entre contenção e explosão podem traduzir a experiência sem constituir códigos fixos.
+
+### XXVIII.5. Critério de aplicação e prevalência
+
+Este módulo é aditivo, seletivo e recuperável sob demanda. Não altera nem substitui os princípios, a estrutura, as fontes, as lentes, os limites de extensão, os critérios de entrega ou quaisquer módulos anteriores. A presença da palavra **rejeição** na demanda não obriga a incluir todas as dimensões aqui enumeradas: selecione apenas as que decorrerem da origem e da necessidade expressiva. Em caso de conflito, prevalecem a proveniência verificável, a identidade da experiência narrada, a distinção entre fato e interpretação, os limites relacionais e as instruções específicas da demanda atual.
+
+A validação deverá confirmar: (a) que a rejeição constitui efetivamente o núcleo temático solicitado; (b) que fatos, inferências e hipóteses permanecem distintos; (c) que rejeição não foi confundida automaticamente com limite, incompatibilidade, abuso ou falta de valor pessoal; (d) que não houve imposição de reconciliação ou resolução; (e) que imagens e escolhas musicais procedem da narrativa; e (f) que todos os critérios formais e de extensão já existentes permanecem íntegros.
