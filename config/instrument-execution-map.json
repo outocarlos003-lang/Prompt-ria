@@ -265,22 +265,6 @@
       "side_effects_authorized_by_title": false,
       "notes": "Inspeciona o modelo como material preparado; não o ativa por mera existência.",
       "specialized_handler": "handler_promptaria_instrument_template"
-    },
-    {
-      "id": "nocturna-expansao-semantica-correferencia-polissemica",
-      "title": "Adendo normativo — Ampliação da correferência polissêmica universal e da adaptação semântica desdobradora",
-      "path": "instruments/adendo-nocturna-correferência-polissêmica-universal-XXV-XLIV.md",
-      "resolution_status": "resolved_by_canonical_identity",
-      "planning_capabilities": [
-        "match_unambiguous_title",
-        "recover_markdown_source",
-        "emit_traceable_semantic_expansion_plan"
-      ],
-      "specialized_executor": "scripts/promptaria_specialized_executor.py",
-      "specialized_execution_status": "implemented",
-      "side_effects_authorized_by_title": false,
-      "notes": "Handler dedicado prepara plano rastreável de ampliação semântica, preserva a origem e os limites da adaptação; não executa substituições lexicais automáticas nem efeitos externos.",
-      "specialized_handler": "handler_nocturna_semantic_expansion"
     }
   ]
 }
