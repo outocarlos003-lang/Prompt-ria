@@ -1249,3 +1249,7 @@ Não narre todas as etapas do raciocínio: manifeste sua potência nas implicaç
 O resultado deverá apresentar um discurso teológico-especulativo assertivo, intuitivo, sugestivo, aforístico, expressivo e conceitualmente denso, cuja organização conjugue linearidade lógica subjacente e não linearidade expositiva.
 
 Diretriz conclusiva: a lógica permanece nos bastidores; a retórica apresenta o resultado no palco. Mas nenhum resultado deve ser apresentado como consequência necessária sem que efetivamente decorra de seus fundamentos.
+
+## Limite de extensão do desenvolvimento
+
+O desenvolvimento terá um limite de 11.829 caracteres
