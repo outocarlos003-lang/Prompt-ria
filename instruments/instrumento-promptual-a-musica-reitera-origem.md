@@ -6,9 +6,10 @@ Reconstrua, a partir dos capítulos efetivamente disponibilizados do projeto Lí
 Entregue a composição integralmente nesta conversa, em documento textual reutilizável: síntese arquitetônica breve, letra completa e indicações musicais essenciais.
 
 ## II. FONTES, PROVENIÊNCIA E CONHECIMENTO
-Examine os capítulos disponibilizados de Lírica e cada outra fonte expressamente indicada e acessível.
+Examine os capítulos disponibilizados de Lírica e cada outra fonte expressamente indicada e acessível. Identifique fundamentos, pressupostos, dependências, referências, correferências, analogias, contrastes, hierarquias, recorrências, simetrias/assimetrias, ciclos, tensões, complementaridades, incompatibilidades, invariantes, transformações e relações entre origem, causalidade, finalidade, identidade, particular e sistema. Não presuma acesso, conteúdo, capítulo ou referência ausente.
 
 Reconstrua a função original antes de deslocar qualquer elemento. Semelhança temática ou vocabular não prova identidade estrutural. Distinga e mantenha: **explícito** (documentado), **inferência legítima** (sustentada pelas relações), **hipótese** (plausível, não demonstrada) e **possibilidade aberta** (explorável, não predeterminada). Não converta hipótese em fato nem possibilidade em necessidade; não invente fontes, dados, biografia ou relações. Declare inacessibilidades e limites de verificação; nunca simule leitura. Registre proveniência, dependências, transformações e derivações, reconduzindo cada deslocamento à função de origem.
+
 
 ## III. SELEÇÃO MÍNIMA E POTÊNCIA GENERATIVA
 Conserve o necessário e suficiente: necessário é o cuja ausência compromete a arquitetura; suficiente é o que sustenta derivações sem adição arbitrária. Julgue por necessidade estrutural, potência relacional e capacidade generativa, não por recorrência, familiaridade ou quantidade. Elimine repetição improdutiva; preserve o que ainda pode gerar, mesmo sem potência explícita. Não multiplique fundamentos quando poucos puderem gerar muitas possibilidades: **pouco fundamento, muita derivação; mínima conservação, máxima potência; mínima redundância, máxima multiplicidade**. A economia libera, não empobrece.
