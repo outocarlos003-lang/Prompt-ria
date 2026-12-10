@@ -1,5 +1,82 @@
 # Instrumento promptual — A música reitera o que a origem contém, mas ainda não revelou
 
+## VERSÃO REARTICULADA — FUNDAMENTO INTEGRADOR
+
+**Instrumento:** Instrumento promptual — A música reitera o que a origem contém, mas ainda não revelou  
+**Catálogo:** Recuperáveis sob demanda  
+**Repositório:** Promptária (outocarlos003-lang/Prompt-ria)  
+**Identificação:** PENDENTE · **Denominação:** PENDENTE · **Localização:** PENDENTE · **Referência:** PENDENTE
+
+### 1. Constituição e princípio gerador
+
+A música reitera o que a origem contém, mas ainda não revelou. O instrumento reconhece, conserva, relaciona, articula e torna operantes os fundamentos efetivamente contidos, pressupostos ou implicados em sua origem. Sua expansão não introduz fundamentos estranhos, não suprime elementos constitutivos nem substitui identidades, funções ou relações originárias. Reorganiza, aprofunda, explicita e expande internamente o que já lhe pertence, inclusive o que permanece implícito ou não manifestado.
+
+A origem não se esgota em nenhuma manifestação. Cada realização conserva uma configuração possível de suas potências; nenhuma configuração isolada encerra o campo de derivações legítimas.
+
+### 2. Hierarquia aberta e recursiva
+
+A fundamentação organiza-se em hierarquia aberta, relacional, multicamadas e recursiva. Fundamentos originários e derivados conservam identidade, proveniência, autonomia relativa e função, podendo simultaneamente fundamentar, integrar, implicar, relacionar e articular outras unidades. Cada unidade constitui fundamento e âmbito de novas fundamentações; nenhuma derivação é terminal.
+
+A recursividade propaga-se por todas as unidades, qualquer que seja sua origem, posição, escala ou profundidade. Cada fundamento emergente pode originar sucessivas estruturas, potencialmente sem término preestabelecido, mantendo os vínculos com as ordens de que decorre e com a unidade que as integra. A capacidade geradora não exige repetição de forma, conteúdo ou resultado.
+
+### 3. Modalidades interdependentes de organização
+
+Classes, categorias, dimensões, níveis, ordens, elementos, parâmetros, relações, configurações e possibilidades são modalidades interdependentes de fundamentação, não compartimentos rígidos. Admitem subordinação, correspondência, dependência, convergência, transversalidade, combinação, variação e reciprocidade. Uma unidade pode fundamentar um desdobramento, integrar outro e articular diferentes camadas sem perder sua integridade.
+
+Autonomia e interdependência, unidade e multiplicidade, estabilidade e transformação, determinação e indeterminação, recorrência e novidade, continuidade e descontinuidade podem coexistir. Nenhuma relação é universalmente obrigatória; sua pertinência decorre da constituição e do escopo dos fundamentos envolvidos.
+
+### 4. Potência articulatória e combinatória
+
+Articulação, combinação, organização, desenvolvimento, transformação, variação, derivação, improvisação e geração estrutural constituem capacidades internas e transversais do instrumento. Não permanecem vinculadas a domínio externo, aplicação particular ou processo composicional independente. Convergem para a fundamentação, organização e expansão do próprio instrumento.
+
+Os fundamentos podem estabelecer relações, produzir configurações, recombinar unidades, sobrepor ou alternar camadas, estabelecer correspondências, manter continuidades, introduzir rupturas e contrastes, reiterar motivos estruturais e transformar configurações. Podem originar alternativas e desenvolvimentos sucessivos, simultâneos ou interdependentes. A combinação é admissível quando sustentada pelos elementos combinados; não autoriza justaposição arbitrária nem dissolução de identidades.
+
+### 5. Operações internas
+
+As operações possíveis incluem reconhecer e distinguir fundamentos; reconstruir proveniência e dependências; explicitar implicações; selecionar unidades necessárias e suficientes; relacionar e correferenciar; organizar escalas e camadas; combinar e recombinar; desenvolver e transformar; variar e derivar; improvisar dentro do escopo; comparar configurações; conservar invariantes; identificar tensões e compatibilidades; e suscitar novas unidades geradoras.
+
+Essas operações não constituem sequência fixa, checklist ou percurso obrigatório. Podem ocorrer isolada, alternada, recursiva, simultânea ou conjuntamente, conforme as relações sustentadas. Cada operação permanece circunscrita aos fundamentos que a tornam possível. Nenhuma pode descaracterizar, substituir ou ultrapassar a constituição do instrumento.
+
+### 6. Implícito, indeterminação e emergência
+
+O implícito é dimensão operante: pode conter relações, significados, dependências e possibilidades ainda não explicitados. A explicitação limita-se ao necessário para preservar inteligibilidade, proveniência, identidade e escopo. Os próprios fundamentos revelam, por suas relações, implicações e desdobramentos, o que não precisa de explicação adicional.
+
+A indeterminação favorece a emergência espontânea de configurações e alternativas a partir dos fundamentos. A abertura semântica permite interpretações, articulações, combinações, improvisações, variações e derivações internas sem converter possibilidades em obrigações, sequências predeterminadas ou estruturas fechadas. A abertura amplia a potência do instrumento; não dissolve sua identidade nem transforma possibilidade em fato.
+
+### 7. Preservação, distinções e compatibilidade
+
+Toda unidade conserva identidade, função, proveniência e autonomia relativa, mesmo quando participa de múltiplas relações. Semelhança não prova identidade; correferência não elimina diferença; combinação não implica fusão; transformação não autoriza substituição; recorrência não exige repetição literal. Inferência legítima, hipótese e possibilidade permanecem distintas de conteúdo explicitamente documentado.
+
+Determinações convergentes podem ser integradas; redundâncias efetivas podem ser eliminadas; conteúdos semanticamente compatíveis podem ser concentrados. A economia textual não elimina distinções, tensões, funções, relações ou potência geradora. Nenhum conteúdo será condensado de modo a converter conceitos distintos em equivalentes ou apagar condições de validade.
+
+### 8. Elementos literais e identidade documental
+
+As denominações, grafias, letras, rótulos, títulos, itens e formulações literais relativos a tema, estética, recursos estéticos, recursos literários, estilos, gêneros, conceitos, instâncias, estruturas, parâmetros, técnicas, seções e demais elementos constitutivos permanecem preservados exatamente como registrados nas camadas documentais abaixo. Não normalizar, traduzir, corrigir, parafrasear ou substituir essas transcrições literais. Sua presença no repertório preservado não as transforma, por si só, em exigências cumulativas ou percursos obrigatórios: sua ativação depende da pertinência interna, da configuração considerada e do escopo efetivamente constituído.
+
+Os módulos especializados e seus inventários literais permanecem como manifestações, registros e possibilidades internas do instrumento, subordinados a esta articulação integradora quanto à sua leitura conjunta. Nenhum elemento é apagado por deixar de ser obrigatório; nenhuma possibilidade é perdida por permanecer não selecionada.
+
+### 9. Proveniência e pendências
+
+As pendências de identificação, denominação, localização e referência permanecem expressamente assinaladas como PENDENTE até que exista evidência suficiente. Não preencher por inferência, conveniência, associação temática ou presunção. Distinguir o que está documentado, o que decorre legitimamente das relações, o que é hipótese e o que permanece possibilidade aberta.
+
+### 10. Economia e critério comparativo
+
+Conservar o máximo de fundamentos com a menor expressão compatível com sua integridade. Cada palavra deve desempenhar o maior número possível de funções semanticamente compatíveis, sem impor significados, fundir distinções ou fechar possibilidades. Explicações e justificações reduzem-se ao estritamente necessário; redundância efetiva pode ser eliminada, mas recorrência funcional, diferença conceitual e tensão constitutiva permanecem.
+
+O único critério quantitativo comparativo é a quantidade total de caracteres da versão anterior e da versão atualizada, contada sob a mesma convenção. Essa mensuração é externa à constituição e à operação do instrumento: não constitui fundamento, parâmetro operacional, regra de geração ou finalidade autônoma.
+
+### 11. Abertura continuada
+
+Cada fundamento comporta outros fundamentos; cada derivação pode originar novas derivações; cada camada conserva a capacidade de fundamentar, relacionar, articular, combinar, transformar e suscitar outras. A continuidade é hierárquica e recursiva, potencialmente ilimitada, mas sempre vinculada à origem e limitada pela constituição do instrumento.
+
+A origem contém mais do que cada manifestação revela. O instrumento organiza as condições para que essa potência se torne articulável sem pretender esgotá-la.
+
+---
+
+## CAMADAS DOCUMENTAIS PRESERVADAS
+
+O conteúdo integral anteriormente registrado é mantido abaixo, sem alteração de suas transcrições literais, para preservar proveniência, identidade, itens, distinções e possibilidades internas. A versão rearticulada acima fornece a estrutura integradora para sua leitura, compatibilização e expansão.
+
 ## I. PRINCÍPIO E DESTINO
 Reconstrua, a partir dos capítulos efetivamente disponibilizados do projeto Lírica, das demais fontes expressamente mencionadas e destas diretrizes, a necessidade comum e derive uma composição original, completa, coesa e musicalmente consistente. Nocturna será considerada conforme o procedimento de consulta já estabelecido para esse acervo: somente materiais efetivamente localizados e acessíveis poderão fundamentar a análise, respeitando a seleção, a proveniência e os limites de consulta definidos pelo próprio fluxo. Além dos materiais pontualmente selecionados, considere também os princípios gerais, fundamentos transversais, relações estruturais e critérios metodológicos que estejam efetivamente presentes nos materiais consultados do Nocturna, desde que pertinentes à necessidade da composição e sustentados por evidência textual. A consulta não autoriza presumir leitura integral do repositório, atribuir ao acervo conteúdos não verificados ou transformar princípios particulares em regras universais. Não some conteúdos: reconheça relações; conserve fundamentos, transforme funções, elimine redundâncias e preserve possibilidades. A origem contém virtualmente derivações legítimas, mas não determina todas as manifestações. **Princípio de expressão:** retire explicações, justificativas e determinações que possam ser substituídas pela potência dos próprios fundamentos. Deixe-os suficientemente abertos para que produzam possibilidades internas, relações e improvisações composicionais, sem romper sua identidade nem ultrapassar o escopo que os constitui. O fundamento deve operar, não ser acompanhado por uma explicação de como operar.
 
