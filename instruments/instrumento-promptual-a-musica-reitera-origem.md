@@ -568,3 +568,549 @@ Vocais controlados nos versos, próximos ao microfone, com legato, pulso firme e
 
 ### XXX.5. Aplicação e prevalência
 Módulo aditivo, seletivo e recuperável sob demanda. Estilos predominantes orientam a identidade; complementos são ocasionais. BPM, contrastes e técnicas são referências flexíveis, ajustadas à melodia, voz e necessidade expressiva. Não substituir, reordenar, omitir ou alterar elementos estruturais anteriores; prevalecem origem, identidade artística e demais regras.
+
+## XXXI. COMPOSIÇÃO LITERÁRIA, NARRATIVA E ESTÉTICO-MUSICAL — MÓDULO ADITIVO
+
+### XXXI.1. Diretriz central
+
+Crie uma composição musical original, literariamente sofisticada, emocionalmente visceral e esteticamente coesa. Construa uma experiência sonora e narrativa na qual sentimentos abstratos adquiram existência física, espacial, sensorial e simbólica.
+
+Não descreva simplesmente alguém sofrendo por amor. Transforme a ausência em presença, a memória em matéria, o silêncio em linguagem, a saudade em espaço habitável e a dor emocional em uma experiência quase cinematográfica.
+
+Combine poesia contemporânea, escrita confessional, metáforas emocionais, simbolismo sombrio, surrealismo onírico, melancolia existencialista e intensidade dramática.
+
+Faça cada recurso literário, estético, narrativo e musical participar de uma mesma arquitetura expressiva. Cada verso deve possuir função emocional, imagética e narrativa. Cada escolha de interpretação e instrumentação deve aprofundar o significado daquilo que está sendo cantado.
+
+Não componha apenas uma música triste. Construa um universo emocional no qual a ausência adquira corpo, voz, espaço e vontade própria.
+
+### XXXI.2. Recursos literários
+
+Empregue obrigatoriamente todos os recursos literários abaixo. Distribua-os organicamente pela composição, permitindo que se complementem, se sobreponham e intensifiquem mutuamente seus efeitos.
+
+#### XXXI.2.1. Metáfora
+
+Transforme sentimentos abstratos em imagens físicas, concretas e sensoriais. Substitua explicações emocionais por representações poéticas capazes de materializar estados psicológicos.
+
+Construa associações como:
+
+- "Tua ausência tem forma de abraço."
+- "Tem um vazio com teu formato."
+- "Minha fé virou ruído branco."
+- "Salvação soa como você, mesmo sendo o que me destrói."
+
+Faça a ausência adquirir forma. Faça a fé adquirir textura sonora. Faça a salvação assumir uma identidade contraditória.
+
+Não explique o sentimento quando puder materializá-lo em uma imagem.
+
+#### XXXI.2.2. Antítese
+
+Estabeleça conflitos entre ideias opostas para criar tensão emocional permanente.
+
+Explore contrastes como:
+
+- Salvação e destruição.
+- Presença e ausência.
+- Amor e sofrimento.
+- Esperança e desesperança.
+- Permanência e desaparecimento.
+- Esquecimento e lembrança.
+- Proximidade e abandono.
+
+Utilize construções como:
+
+- "Salvação [...] mesmo sendo o que me destrói."
+- "Me salvam enquanto me enterram."
+- "Entre te esquecer e não conseguir."
+- "Um erro bonito que a gente não corrige."
+
+Faça as contradições traduzirem a ambivalência do eu lírico: reconhecer a origem da própria dor e, simultaneamente, continuar emocionalmente ligado a ela.
+
+#### XXXI.2.3. Paradoxo
+
+Empregue contradições aparentemente impossíveis que revelem verdades emocionais profundas.
+
+Explore construções como:
+
+- "Eu grito teu nome em silêncio."
+- "Tua ausência tem forma de abraço."
+- "Um lugar onde eu morro devagar só pra sentir você existir."
+
+Faça os paradoxos expressarem aquilo que a linguagem literal não consegue comunicar.
+
+Combine silêncio e expressão, presença e inexistência, destruição e salvação, morte simbólica e permanência afetiva.
+
+Não utilize a contradição apenas como ornamento. Faça dela um dos fundamentos conceituais da composição.
+
+#### XXXI.2.4. Personificação (prosopopeia)
+
+Atribua características humanas, ações e vontades a elementos abstratos, ambientes e fenômenos emocionais.
+
+Utilize possibilidades como:
+
+- "O silêncio respira entre nós."
+- "Um segredo que não quer morrer."
+- "Cada noite te recria em nada."
+- "Minha mente cria versões suas."
+
+Faça o silêncio respirar, a memória perseguir, a noite recriar, a ausência ocupar espaços e os sentimentos demonstrarem vontade própria.
+
+Transforme o ambiente psicológico em um personagem ativo da narrativa.
+
+#### XXXI.2.5. Hipérbole
+
+Intensifique determinadas experiências emocionais por meio de exageros expressivos e proporções quase existenciais.
+
+Explore construções como:
+
+- "Até minha voz desaparecer."
+- "Até o mundo inteiro ceder."
+- "Eu nasci pra me desfazer."
+
+Amplifique a dimensão subjetiva do sofrimento sem perder a coerência poética.
+
+Faça a dor ultrapassar a dimensão de um relacionamento e atingir a identidade, a percepção de existência e a relação do narrador consigo mesmo.
+
+#### XXXI.2.6. Anáfora
+
+Utilize repetições intencionais de palavras, expressões e estruturas no início de versos para produzir cadência, insistência psicológica e continuidade emocional.
+
+Explore estruturas como:
+
+"Cada estrela apaga um pouco de mim
+Cada noite te recria em nada"
+
+E:
+
+"Em cada música triste
+Em cada 'quase' que não tem fim"
+
+Faça a repetição reproduzir a persistência da lembrança e o desgaste progressivo do eu lírico.
+
+Utilize a anáfora como recurso poético, rítmico e narrativo.
+
+#### XXXI.2.7. Perguntas retóricas
+
+Insira questionamentos que não dependam de respostas. Faça-os expressar insegurança, abandono, conflito interno, expectativa e necessidade contraditória de proximidade.
+
+Explore construções como:
+
+- "Você volta ou só ecoa?"
+- "Você junta ou só observa?"
+- "Se você voltar, não promete ficar."
+
+Distribua essas perguntas em momentos de instabilidade emocional, especialmente nos pré-refrões e nas transições narrativas.
+
+Faça cada pergunta ampliar o conflito em vez de resolvê-lo.
+
+#### XXXI.2.8. Simbolismo
+
+Construa um sistema simbólico consistente. Faça elementos concretos representarem estados psicológicos e afetivos.
+
+Utilize os seguintes significados como referências obrigatórias:
+
+| Elemento simbólico | Significado emocional |
+|---|---|
+| Silêncio | Sentimentos reprimidos |
+| Constelações quebradas | Esperanças destruídas |
+| Ruído branco | Confusão e perda de identidade |
+| Fantasma | Memória persistente |
+| Lado esquerdo do peito | Afeto e vulnerabilidade |
+| Voz desaparecendo | Incapacidade de expressar a dor |
+| Mensagens não enviadas | Sentimentos não resolvidos |
+
+Não introduza esses símbolos como uma lista decorativa. Faça-os reaparecer, transformar-se e adquirir novos sentidos ao longo da composição.
+
+Crie uma identidade visual e psicológica reconhecível por meio da recorrência simbólica.
+
+#### XXXI.2.9. Sinestesia
+
+Combine sensações pertencentes a diferentes domínios sensoriais.
+
+Explore associações entre som, imagem, tato, percepção e sentimento.
+
+Utilize como referência:
+
+- "Meu nome na tua boca soa como algo que você esqueceu de sentir."
+- "Salvação soa como você."
+
+Faça conceitos abstratos adquirirem características sonoras, visuais e táteis.
+
+Associe a memória a uma textura, o silêncio a uma sensação física, a saudade a uma paisagem e o afeto a uma percepção sensorial.
+
+Crie imagens que possam ser simultaneamente ouvidas, imaginadas e sentidas.
+
+#### XXXI.2.10. Alusão e intertextualidade simbólica
+
+Utilize um repertório simbólico compartilhado pela poesia gótica, romântica e contemporânea.
+
+Explore imagens de:
+
+- Estrelas.
+- Fantasmas.
+- Abismos emocionais.
+- Ruídos.
+- Desaparecimento.
+- Escuridão.
+- Memória.
+- Fragmentação.
+- Transcendência.
+- Beleza trágica.
+
+Não dependa de citações ou referências diretas a obras existentes. Trabalhe com alusões simbólicas indiretas, criando um imaginário próprio.
+
+Faça os elementos dialogarem entre si e produzirem uma atmosfera reconhecível, sem transformar a composição em uma coleção de referências desconectadas.
+
+### XXXI.3. Recursos estéticos e estilísticos
+
+Construa a identidade estética da música pela integração das seguintes sensibilidades.
+
+#### XXXI.3.1. Estética intimista e confessional
+
+Adote a primeira pessoa como centro da experiência narrativa.
+
+Utilize confissões, pensamentos privados, vulnerabilidade, sussurros e declarações emocionalmente expostas.
+
+Crie a sensação de que o ouvinte está acessando pensamentos que originalmente não deveriam ser compartilhados.
+
+Faça a interpretação parecer uma conversa consigo mesmo, uma confissão interrompida ou uma mensagem que nunca chegou ao destinatário.
+
+#### XXXI.3.2. Estética onírica e surrealista
+
+Crie uma atmosfera de sonho, memória fragmentada e distorção psicológica.
+
+Utilize imagens como:
+
+- Constelações quebradas.
+- Fantasmas emocionais.
+- Silêncios que respiram.
+- Noites que recriam pessoas em nada.
+- Espaços que parecem existir entre a lembrança e a realidade.
+
+Trabalhe com imagens mentais de cenários em ruínas, luas melancólicas, despertares repetidos e atmosferas de suspensão.
+
+Faça a realidade parecer progressivamente menos estável à medida que a narrativa avança.
+
+Não explique todas as imagens. Preserve ambiguidades, associações inesperadas e espaços interpretativos.
+
+#### XXXI.3.3. Estética melancólica e existencialista
+
+Ultrapasse a representação convencional da perda amorosa.
+
+Faça o sofrimento interferir na identidade, na percepção de si mesmo, na relação com o mundo e no próprio significado da existência.
+
+Não restrinja o conflito à saudade de outra pessoa.
+
+Explore a sensação de deixar de se reconhecer, de perder referências internas e de continuar existindo em um estado de fragmentação emocional.
+
+#### XXXI.3.4. Estética gótica contemporânea
+
+Combine destruição, fantasmas, desaparecimento, escuridão, vulnerabilidade e beleza trágica.
+
+Construa uma sensibilidade gótica moderna, emocionalmente sofisticada e não caricatural.
+
+Integre o sombrio ao íntimo, o belo ao destrutivo e o delicado ao devastador.
+
+Faça a beleza surgir da tensão entre aquilo que permanece e aquilo que já desapareceu.
+
+### XXXI.4. Recursos narrativos
+
+Estruture a música como uma narrativa emocional progressiva. Não permita que a composição permaneça estaticamente triste.
+
+Implemente obrigatoriamente a seguinte arquitetura:
+
+| Seção | Função narrativa e estado emocional |
+|---|---|
+| Intro | Intimidade e confissão |
+| Verso 1 | Saudade e isolamento |
+| Pré-refrão 1 | Dúvida e esperança |
+| Refrão | Explosão emocional |
+| Verso 2 | Persistência da memória |
+| Pré-refrão 2 | Instabilidade psicológica |
+| Refrão 2 | Intensificação da dor |
+| Ponte | Idealização e dependência emocional |
+| Refrão final | Rendição emocional |
+| Outro | Vulnerabilidade e suspensão |
+
+#### XXXI.4.1. Crescendo dramático
+
+Organize a narrativa em um crescendo emocional contínuo.
+
+Comece com uma expressão quase inaudível e avance gradualmente para uma manifestação emocional intensa.
+
+Faça a música começar tentando conter aquilo que sente e terminar revelando a impossibilidade de continuar contendo.
+
+A intensidade sonora deve acompanhar a intensificação psicológica.
+
+#### XXXI.4.2. Repetição com variação
+
+Repita as estruturas centrais para consolidar a identidade melódica e emocional da composição.
+
+Entretanto, introduza modificações significativas em momentos estratégicos.
+
+Utilize como referência a transformação:
+
+- Antes: "Então me deixa desaparecer."
+- Depois: "Eu nasci pra me desfazer."
+
+Faça a alteração modificar o significado narrativo.
+
+Transforme uma possibilidade em uma condição existencial. Faça o refrão final revelar uma mudança de percepção, mesmo que não represente superação.
+
+#### XXXI.4.3. Desfecho circular e irresoluto
+
+Não construa uma conclusão artificialmente libertadora.
+
+Mantenha o eu lírico preso ao conflito entre esquecer e continuar sentindo.
+
+Utilize como referência expressiva:
+
+"Eu ainda tô aqui
+Em algum lugar
+Entre te esquecer…
+E não conseguir."
+
+Produza um final que deixe a sensação de que a música terminou, mas a experiência emocional continua.
+
+O desfecho deve preservar vulnerabilidade, suspensão e ambiguidade.
+
+### XXXI.5. Recursos musicais que complementam a literatura
+
+A música deve traduzir sonoramente aquilo que a letra representa. Faça instrumentação, arranjo, interpretação vocal, dinâmica e ambiência participarem da narrativa.
+
+Implemente os seguintes recursos:
+
+#### XXXI.5.1. Sussurro
+
+Utilize uma voz próxima, íntima e vulnerável.
+
+Crie sensação de proximidade física com o ouvinte. Faça a voz parecer uma confissão privada.
+
+Reserve esse recurso especialmente para a introdução, passagens delicadas e determinados momentos dos versos.
+
+#### XXXI.5.2. Guitarra limpa com palm mute
+
+Utilize guitarra limpa, com execução contida e palm mute, para estabelecer tensão rítmica.
+
+Crie uma base instrumental econômica, intimista e progressivamente inquietante.
+
+Faça a contenção instrumental refletir a tentativa do narrador de controlar seus sentimentos.
+
+#### XXXI.5.3. Crescimento gradual
+
+Desenvolva o arranjo progressivamente.
+
+Acrescente camadas instrumentais, densidade, intensidade e amplitude sonora conforme a narrativa se aprofunda.
+
+Não introduza o clímax prematuramente.
+
+Faça cada seção preparar emocionalmente a seguinte.
+
+#### XXXI.5.4. Explosão no refrão
+
+Transforme o refrão em uma ruptura da contenção construída nos versos.
+
+Amplie a instrumentação, a intensidade vocal e a energia rítmica.
+
+Faça a explosão sonora representar aquilo que o narrador já não consegue reprimir.
+
+Preserve a clareza melódica e a força das palavras.
+
+#### XXXI.5.5. Falsete etéreo
+
+Utilize falsete em momentos de fragilidade, distanciamento emocional e suspensão.
+
+Faça a voz parecer distante, quase incorpórea.
+
+Explore o contraste entre a intensidade dos registros vocais e a delicadeza do falsete.
+
+#### XXXI.5.6. Ambiência eletrônica
+
+Adicione elementos eletrônicos atmosféricos que ampliem a sensação de vazio, suspensão temporal e distorção psicológica.
+
+Utilize texturas ambientais, camadas sutis, reverberações e elementos sonoros que complementem o universo simbólico da composição.
+
+Faça a ambiência parecer uma extensão do estado mental do eu lírico.
+
+#### XXXI.5.7. Refrão final catártico
+
+Construa o último refrão como o clímax emocional da música.
+
+Concentre nele a intensidade vocal, instrumental, melódica e narrativa.
+
+Faça o resultado soar como uma rendição emocional, e não como uma vitória convencional.
+
+Depois do clímax, permita que a música retorne à vulnerabilidade e à suspensão.
+
+### XXXI.6. Características mais marcantes da escrita
+
+Faça os cinco elementos abaixo constituírem a identidade fundamental da composição.
+
+#### XXXI.6.1. Metáforas emocionais | Muito presentes
+
+Transforme sentimentos abstratos em imagens físicas e sensoriais.
+
+Não declare simplesmente o que o personagem sente. Mostre como esse sentimento modifica o espaço, o corpo, a memória e a percepção.
+
+#### XXXI.6.2. Paradoxos afetivos | Muito presentes
+
+Faça amor e destruição, presença e ausência, salvação e sofrimento coexistirem.
+
+Explore a impossibilidade de abandonar emocionalmente aquilo que causa sofrimento.
+
+Utilize as contradições como fundamento da personalidade do eu lírico.
+
+#### XXXI.6.3. Simbolismo sombrio | Muito presente
+
+Construa o imaginário central da música a partir de fantasmas, silêncio, estrelas apagadas, ruído, escuridão e desaparecimento.
+
+Faça esses símbolos participarem da narrativa e criarem unidade entre os versos.
+
+#### XXXI.6.4. Linguagem confessional | Presente
+
+Utilize primeira pessoa, pensamentos íntimos, vulnerabilidade e exposição emocional.
+
+Aproxime o ouvinte da experiência psicológica do narrador.
+
+Preserve a naturalidade da expressão e a credibilidade da voz narrativa.
+
+#### XXXI.6.5. Contraste entre contenção e catarse | Presente
+
+Faça a interpretação vocal e a dinâmica instrumental acompanharem a transformação emocional da narrativa.
+
+Comece com contenção, fragilidade e proximidade.
+
+Avance para tensão, instabilidade e ruptura.
+
+Encerre com catarse, rendição e vulnerabilidade residual.
+
+### XXXI.7. Diretrizes críticas e princípios de execução
+
+#### XXXI.7.1. A ausência como personagem principal
+
+Faça da ausência o verdadeiro centro narrativo da composição.
+
+A pessoa amada não precisa possuir ações concretas, identidade definida ou uma história detalhada.
+
+Não esclareça necessariamente quem ela é, o que aconteceu entre as pessoas envolvidas ou por que a relação terminou.
+
+Concentre-se no que sua ausência provoca.
+
+Faça-a adquirir forma, ocupar espaço, respirar, ecoar, assombrar e interferir na identidade do narrador.
+
+Transforme a ausência em personagem sem precisar nomeá-la explicitamente.
+
+#### XXXI.7.2. Projeção emocional do ouvinte
+
+Preserve a universalidade da experiência.
+
+Evite explicações biográficas excessivas ou acontecimentos demasiadamente específicos que restrinjam as possibilidades interpretativas.
+
+Permita que o ouvinte projete suas próprias experiências na composição.
+
+Faça a música ser pessoal na expressão e universal na identificação.
+
+#### XXXI.7.3. Ausência de superação convencional
+
+Não estabeleça a superação como objetivo narrativo obrigatório.
+
+Não resolva artificialmente o sofrimento.
+
+Mantenha o personagem dividido entre esquecer e continuar sentindo.
+
+Faça a ausência permanecer como uma realidade psicológica mesmo depois de todos os acontecimentos sonoros e narrativos.
+
+#### XXXI.7.4. Originalidade das imagens poéticas
+
+Evite depender exclusivamente de imagens recorrentes na música melancólica contemporânea, como vazio no peito, fantasma interior e desaparecimento.
+
+Não descarte esses elementos quando forem pertinentes, mas transforme-os por meio de associações originais.
+
+Priorize combinações expressivas como:
+
+- "Eu grito teu nome em silêncio."
+- "Tua ausência tem forma de abraço."
+
+Busque imagens que pareçam inevitáveis emocionalmente, mas inesperadas linguisticamente.
+
+Evite clichês, rimas previsíveis, frases genéricas e metáforas utilizadas apenas para preencher espaços melódicos.
+
+#### XXXI.7.5. Identidade musical e gênero
+
+Desenvolva uma identidade que dialogue com:
+
+- Rock alternativo.
+- Emo.
+- Post-hardcore atmosférico.
+- Dark pop.
+
+Combine a intensidade emocional do rock alternativo e do emo com a dramaticidade do post-hardcore atmosférico e a dimensão melódica e ambiental do dark pop.
+
+Não transforme a composição em uma imitação genérica de qualquer gênero.
+
+Faça a identidade sonora servir à proposta literária.
+
+#### XXXI.7.6. Integração absoluta entre literatura, narrativa e música
+
+Não trate os recursos apresentados como elementos independentes.
+
+Faça a metáfora dialogar com o simbolismo.
+
+Faça o paradoxo reforçar a antítese.
+
+Faça a personificação ampliar a atmosfera surrealista.
+
+Faça a sinestesia intensificar a experiência sensorial.
+
+Faça a anáfora reforçar a progressão emocional.
+
+Faça as perguntas retóricas aprofundarem os conflitos narrativos.
+
+Faça o crescendo instrumental acompanhar a deterioração da contenção vocal.
+
+Faça o refrão transformar em explosão aquilo que os versos tentaram manter reprimido.
+
+Faça a ponte aprofundar a idealização e a dependência emocional.
+
+Faça o refrão final concentrar toda a carga dramática acumulada.
+
+Faça o outro devolver a composição à sua essência confessional.
+
+Cada elemento deve justificar sua existência dentro do conjunto.
+
+### XXXI.8. Comando final de execução
+
+Componha e produza uma música original seguindo integralmente todas as diretrizes estabelecidas neste documento.
+
+Não omita nenhum dos dez recursos literários, nenhuma das quatro orientações estéticas, nenhuma das etapas narrativas, nenhum dos sete recursos musicais e nenhuma das cinco características centrais da escrita.
+
+Integre todos os elementos de maneira orgânica, interdependente e progressiva.
+
+Entregue uma composição com:
+
+1. **Letra integral:** organizada em Intro, Verso 1, Pré-refrão 1, Refrão, Verso 2, Pré-refrão 2, Refrão 2, Ponte, Refrão final e Outro.
+2. **Direção interpretativa:** indique onde utilizar sussurros, voz íntima, falsete, intensificação vocal, explosão emocional e vulnerabilidade residual.
+3. **Direção instrumental:** determine a evolução da guitarra limpa com palm mute, das camadas instrumentais, das texturas eletrônicas, da densidade sonora e do clímax final.
+4. **Direção dinâmica:** estabeleça a progressão entre intimidade, contenção, tensão, ruptura, catarse e suspensão.
+5. **Coerência literária:** preserve a unidade simbólica, a originalidade metafórica, a força dos paradoxos e a progressão dos conflitos emocionais.
+6. **Coerência estética:** mantenha a integração entre as sensibilidades confessional, onírica, surrealista, melancólica, existencialista e gótica contemporânea.
+7. **Identidade narrativa:** faça a ausência funcionar como personagem central, sem depender de explicações concretas sobre a pessoa ausente ou sobre os acontecimentos que originaram a perda.
+8. **Desfecho:** encerre sem resolução emocional convencional. Preserve a sensação de permanência, fragilidade e conflito irresoluto.
+
+**PRINCÍPIO INEGOCIÁVEL:** não produza uma simples coleção de frases tristes, metáforas bonitas ou efeitos instrumentais. Produza uma obra na qual literatura, emoção, narrativa, interpretação e sonoridade constituam uma única linguagem artística.
+
+Faça o ouvinte não apenas compreender a ausência, mas senti-la como algo que ocupa espaço, respira entre as palavras e modifica tudo aquilo que toca.
+
+Não explique a dor. Dê-lhe forma.
+
+Não narre apenas a perda. Faça-a existir.
+
+Não ofereça necessariamente salvação. Faça até a salvação soar como aquilo que destrói.
+
+### XXXI.9. Caráter aditivo, escopo e compatibilização
+
+Este módulo reproduz o complemento solicitado como unidade aditiva e recuperável sob demanda. Não substitui, apaga, resume ou reordena qualquer conteúdo anterior. As formulações prescritivas deste módulo aplicam-se quando esta configuração composicional for expressamente selecionada ou solicitada; não convertem seus recursos específicos em exigências universais para demandas que acionem outros módulos.
+
+A arquitetura de dez seções, a presença obrigatória dos recursos literários aqui enumerados e a entrega de letra integral acompanhada de direção interpretativa, instrumental e dinâmica são requisitos desta configuração. Permanecem preservadas as regras gerais anteriores quando compatíveis. Em particular, o limite de extensão e as regras gerais de formato e entrega anteriormente estabelecidos continuam registrados no instrumento; quando a configuração presente exigir materiais adicionais ou extensão incompatível, a demanda atual deverá explicitar a prioridade operacional antes da composição, sem que este módulo silenciosamente revogue ou apague a regra anterior.
+
+A aplicação deve preservar a proveniência, a naturalidade, a cantabilidade, a originalidade, a coerência narrativa e a integração entre letra, interpretação, arranjo e dinâmica. Os exemplos entre aspas são referências expressivas fornecidas pelo solicitante, não trechos a reproduzir obrigatoriamente nem modelos exclusivos. A seleção e a realização musical devem respeitar a identidade particular de cada composição.
+
