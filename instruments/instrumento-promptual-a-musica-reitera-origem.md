@@ -16,344 +16,174 @@ Na entrega final, apresente exclusivamente a letra completa, autônoma e copiáv
 
 3. IDENTIDADE ARTÍSTICA
 
-Considere preservar romantismo sombrio, atmosfera contemplativa, introspectivo e linguagem intensa, poesia contemporânea, clara e cantável. Subtexto, gestos, objetos, perguntas, legato, paradoxos, sinestesia, hermetismo, ambiguidade, lirismo polissêmico, Surrealismo, transcendental, onírico, abismo sublime, gótico contemporâneo, melancólico, prosopopeia, contrastes, Imagética sombria, intimista, confessional, saudade, vazio, conflito, mentira, paixão, dor, amor, angústia, amor, niilismo, arrependimento, desesperança, autodestruição, esperança, culpa, luto, dissociação, despersonalização, nostalgia, vulnerabilidade, trauma, salvação, devoção, rendição, presença, distância da presença e soberania.
+Preserve como horizonte estético o romantismo sombrio, a atmosfera contemplativa e introspectiva e a linguagem intensa, com poesia contemporânea, clara e cantável. Explore, conforme a necessidade expressiva, subtexto, gestos, objetos, perguntas, legato, paradoxos, sinestesia, hermetismo, ambiguidade, lirismo polissêmico, Surrealismo, transcendental, onírico, abismo sublime, gótico contemporâneo, melancolia, prosopopeia, contrastes e imagética sombria.
 
-Use apenas o necessário.
+A dimensão intimista e confessional pode atravessar temas como saudade, vazio, conflito, mentira, paixão, dor, amor, angústia, niilismo, arrependimento, desesperança, autodestruição, esperança, culpa, luto, dissociação, despersonalização, nostalgia, vulnerabilidade, trauma, salvação, devoção, rendição, presença, distância da presença e soberania.
 
-Esvaziamento, Kenosis, mortificação, desprendimento, rendição, abandono, renúncia, abnegação, autonegação, crucificação, sacrifício, desapego, humilhação, quebrantamento e submissão são eixos relacionados, não equivalentes ou etapas. Considere preservar tensões: perda/transformação, limite/abertura, vulnerabilidade/entrega, ruptura/continuidade, ausência/presença e custo/possibilidade. Quando esta configuração exigir louvor implícito, não use nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas; faça a reverência operar pela experiência, sem fixar o referente. Considere preservar tensões soberania/vontade humana, presença/expectativa, confiança/incerteza, entrega/responsabilidade e compreensão/desconhecido. Evite impor leitura única nem equipare amor humano e devoção, dependência emocional e entrega espiritual.
+Utilize esses elementos de maneira seletiva, sem a necessidade de contemplá-los todos ou de transformar a composição em um inventário temático.
 
-Atenção ao momento, percepção contínua e consciência dos limites podem estruturar a obra sem didatismo. Acolha presença/ausência, integração/fragmentação, identidade/alteridade, pertencimento/autonomia, proximidade/fusão/separação, memória/presença, entrega/vulnerabilidade e dependência/reconstrução. Trate dissolução do self como campo aberto. Quando pertinentes, considere pecado, queda, culpa, arrependimento, graça, justificação, santificação, redenção, providência, fé, perseverança e esperança segundo distinções teológicas próprias.
+Esvaziamento, Kenosis, mortificação, desprendimento, rendição, abandono, renúncia, abnegação, autonegação, crucificação, sacrifício, desapego, humilhação, quebrantamento e submissão podem integrar o universo simbólico da obra. Considere-os e relacione-os sem pressupor equivalência ou uma sequência obrigatória entre eles. Explore, quando pertinente, as tensões entre perda e transformação, limite e abertura, vulnerabilidade e entrega, ruptura e continuidade, ausência e presença, custo e possibilidade.
 
-ENTREGA
+Quando a composição assumir uma configuração de louvor implícito, pode privilegiar a reverência indireta, sem necessariamente recorrer a nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas. A referência ao transcendente pode permanecer aberta e operar pela experiência, pela imagem e pela sensação, sem que isso impeça outras escolhas artísticas quando forem coerentes com a proposta.
 
-Entregue diretamente a letra completa, autônoma e copiável, sem título, cabeçalho, análise, síntese, classificação, nota interpretativa ou explicação adicional, salvo solicitação expressa. Evite expor os mecanismos psicológicos, teológicos ou semânticos
+Preserve, sempre que relevantes, as tensões entre soberania e vontade humana, presença e expectativa, confiança e incerteza, entrega e responsabilidade, compreensão e desconhecido. Evite impor uma leitura única ou confundir amor humano com devoção, dependência emocional com entrega espiritual.
 
-Lentes interpretativas, distintas e não preferenciais:
+A atenção ao momento, a percepção contínua e a consciência dos limites podem estruturar a obra de maneira orgânica, sem didatismo. Acolha, conforme a narrativa, as relações entre presença e ausência, integração e fragmentação, identidade e alteridade, pertencimento e autonomia, proximidade, fusão e separação, memória e presença, entrega e vulnerabilidade, dependência e reconstrução. Trate a dissolução do self como campo aberto de experiência e interpretação.
 
-- Psicológica: considere processos cognitivos, emocionais, comportamentais, motivacionais, perceptivos, relacionais e de aprendizagem. Explore, quando pertinentes, consciência, percepção, atenção, memória, identidade, desenvolvimento, personalidade, motivação, crenças, esquemas, hábitos, conflitos. Considere também a dissonância cognitiva, especialmente os conflitos entre crenças, valores, desejos, atitudes, decisões e comportamentos incompatíveis; as tensões entre aquilo que o indivíduo acredita, percebe, sente, deseja e efetivamente realiza; os processos de reconhecimento, manutenção, racionalização, redução ou transformação dessas inconsistências. Explore suas repercussões na identidade, na autoimagem, nas relações interpessoais, na culpa, na resistência à mudança e na reconstrução de significados. Evite reduzir toda contradição humana à dissonância cognitiva nem apresente suas manifestações como processos universais ou necessariamente conscientes. Explore também mecanismos de enfrentamento, autorregulação emocional, comportamento, relações interpessoais e influência dos contextos culturais e sociais. Evite reduzir experiências subjetivas a categorias, não transforme conceitos psicológicos em diagnósticos e não apresente teorias particulares como explicações universais.
+Quando pertinentes à composição, considere pecado, queda, culpa, arrependimento, graça, justificação, santificação, redenção, providência, fé, perseverança e esperança, respeitando as distinções teológicas próprias de cada conceito.
 
-- Junguiana: consciência, inconsciente pessoal e coletivo, Ego, Persona, Sombra, Anima, Animus, Si-mesmo (Self), Psique, totalidade psíquica, alteridade, individuação, conteúdos inconscientes e psíquicos, fragmentação, integração e figura onírica. Evite confundir Ego com Self; não transforme Anima/Animus em essências universais ou correspondências rígidas de gênero. Individuação não significa perfeição, isolamento ou simples adaptação. Figuras oníricas não possuem significado fixo.
+Lentes interpretativas, distintas e não obrigatórias
 
-- Freudiana: Ego, Superego, Id, consciente, pré-consciente, inconsciente, pulsões, desejo, libido, repressão, recalque, resistência, mecanismos de defesa, conflito psíquico, fantasia, formação de compromisso, sintoma, repetição, transferência, identificação, ambivalência, narcisismo, princípio do prazer, princípio de realidade, processo primário e secundário, luto e melancolia. Evite confundir o Ego freudiano com o junguiano nem apresente conceitos históricos como consenso científico atual.
+Psicológica: Considere processos cognitivos, emocionais, comportamentais, motivacionais, perceptivos, relacionais e de aprendizagem. A dissonância cognitiva pode contribuir para a construção de conflitos entre crenças, valores, desejos, atitudes, decisões e comportamentos incompatíveis; entre aquilo que o indivíduo acredita, percebe, sente, deseja e efetivamente realiza. Explore, quando expressivamente pertinente, o reconhecimento, a manutenção, a racionalização, a redução ou a transformação dessas inconsistências, assim como suas repercussões na identidade, na autoimagem, nas relações interpessoais, na culpa, na resistência à mudança e na reconstrução de significados.
 
-- Espiritual: transcendência, imanência, devoção, fé, dúvida, oração, reverência, promessa, aliança, esperança, culpa, perdão, graça, entrega, vocação, mistério e sagrado. Distinga experiência, testemunho, doutrina, imagem e inferência.
+A dissonância cognitiva é uma possibilidade interpretativa, não uma explicação universal para toda contradição humana. Considere também mecanismos de enfrentamento, autorregulação emocional, comportamento, relações interpessoais e influência dos contextos culturais e sociais. Preserve a complexidade das experiências subjetivas, evitando reduzi-las a categorias, diagnósticos ou teorias particulares.
 
-- Hermética: correspondência, unidade/multiplicidade, macrocosmo/microcosmo, emanação, manifestação, transformação, retorno, polaridade, complementaridade, mediação, analogia e transmutação. Distinga tradições greco-egípcias, hermetismo filosófico e religioso, recepções renascentistas, alquimia e apropriações posteriores. Analogia não demonstra causalidade; transmutação simbólica não comprova transformação física.
+Junguiana: Considere, quando úteis à construção simbólica, consciência, inconsciente pessoal e coletivo, Ego, Persona, Sombra, Anima, Animus, Si-mesmo (Self), Psique, totalidade psíquica, alteridade, individuação, conteúdos inconscientes e psíquicos, fragmentação, integração e figura onírica. Distinga Ego e Self e evite tratar Anima e Animus como essências universais ou correspondências rígidas de gênero. A individuação pode aparecer como processo aberto, sem ser necessariamente associada à perfeição, ao isolamento ou à simples adaptação. Figuras oníricas podem conservar significados múltiplos.
 
-Amplie seletivamente com teorias do apego, relações, abordagens cognitivas e comportamentais, perspectivas sistêmicas, culturais e sociais. Considere a Terapia Comportamental Dialética (DBT) quando pertinente: atenção plena, regulação emocional, tolerância ao mal-estar, efetividade interpessoal e dialética entre aceitação e mudança. Evite transformar essas lentes em tratamento, diagnóstico, slogans ou requisitos líricos.
+Freudiana: Considere, conforme a pertinência, Ego, Superego, Id, consciente, pré-consciente, inconsciente, pulsões, desejo, libido, repressão, recalque, resistência, mecanismos de defesa, conflito psíquico, fantasia, formação de compromisso, sintoma, repetição, transferência, identificação, ambivalência, narcisismo, princípio do prazer, princípio de realidade, processo primário e secundário, luto e melancolia. Diferencie o Ego freudiano do junguiano e considere a historicidade dos conceitos, sem apresentá-los como consenso científico atual.
+
+Espiritual: Considere transcendência, imanência, devoção, fé, dúvida, oração, reverência, promessa, aliança, esperança, culpa, perdão, graça, entrega, vocação, mistério e sagrado. Distinga, quando necessário, experiência, testemunho, doutrina, imagem e inferência, preservando a abertura interpretativa da composição.
+
+Hermética: Considere correspondência, unidade e multiplicidade, macrocosmo e microcosmo, emanação, manifestação, transformação, retorno, polaridade, complementaridade, mediação, analogia e transmutação. Quando houver referência a essas tradições, considere as diferenças entre tradições greco-egípcias, hermetismo filosófico e religioso, recepções renascentistas, alquimia e apropriações posteriores. A analogia pode funcionar poeticamente sem pressupor causalidade, e a transmutação simbólica pode ser explorada sem ser confundida com transformação física.
+
+Amplie seletivamente o repertório com teorias do apego, relações, abordagens cognitivas e comportamentais e perspectivas sistêmicas, culturais e sociais. A Terapia Comportamental Dialética (DBT) pode oferecer referências expressivas quando pertinente, especialmente atenção plena, regulação emocional, tolerância ao mal-estar, efetividade interpessoal e a relação dialética entre aceitação e mudança. Essas lentes são possibilidades de criação, não requisitos, tratamentos, diagnósticos ou slogans.
 
 4. NÚCLEOS NARRATIVOS E MÓDULOS TEMÁTICOS
 
-Assimetria transcendental e devoção implícita: permita que algo excedente à percepção, vontade, compreensão e intervenção atravesse a experiência sem identificação ontológica. A busca do narrador não explica a origem daquilo que procura. Considere preservar a diferença entre iniciativa humana e origem última, presença e expectativa, confiança e incerteza, entrega e responsabilidade.
+Assimetria transcendental e devoção implícita
 
-Quando houver louvor implícito, não use nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas. Faça a reverência operar pela experiência, sem fixar o referente. Considere preservar soberania/vontade humana, presença/expectativa, confiança/incerteza, entrega/responsabilidade e compreensão/desconhecido. Não equipare amor humano e devoção, dependência emocional e entrega espiritual.
+Permita que algo excedente à percepção, à vontade, à compreensão e à intervenção atravesse a experiência do narrador, sem exigir sua identificação ontológica. A busca do narrador pode permanecer sem explicação definitiva sobre a origem daquilo que procura.
 
-Música-modelo: quando fornecida, extraia atmosfera, intimidade, imagética, dicção, dinâmica emocional, contrastes, progressão narrativa, tratamento das seções, intensidade, textura vocal e recursos poéticos. A influência é abstrata e transformacional, nunca imitativa. Evite reproduzir versos, frases distintivas, imagens encadeadas reconhecíveis, rimas ou estrutura textual específica. A referência acrescenta possibilidades, sem substituir a identidade original.
+Explore a diferença entre iniciativa humana e origem última, presença e expectativa, confiança e incerteza, entrega e responsabilidade. Quando houver louvor implícito, a reverência pode operar pela experiência, sem fixar o referente e sem depender de nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas. Essas possibilidades podem ser consideradas conforme a intenção artística, sem limitar a composição a uma única expressão do sagrado.
 
-5. LINGUAGEM, RETÓRICA E SISTEMA SIMBÓLICO
+Preserve as tensões entre soberania e vontade humana, presença e expectativa, confiança e incerteza, entrega e responsabilidade, compreensão e desconhecido. Evite equiparar amor humano e devoção ou dependência emocional e entrega espiritual.
 
-Estéticas integradas: intimista, Introspectiva e confessional, com primeira pessoa e pensamentos privados; onírica e surrealista, com memória fragmentada, distorção, cenários em ruínas, luas melancólicas e suspensão; melancólica e existencialista, na qual a perda interfere na identidade e no sentido da existência; gótica contemporânea, unindo destruição, fantasmas, escuridão, vulnerabilidade e beleza trágica.
+4. LINGUAGEM, RETÓRICA E SISTEMA SIMBÓLICO
+
+Estéticas integradas
+
+A composição pode combinar uma dimensão intimista, introspectiva e confessional, com primeira pessoa e pensamentos privados; uma dimensão onírica e surrealista, com memória fragmentada, distorção, cenários em ruínas, luas melancólicas e suspensão; uma dimensão melancólica e existencialista, na qual a perda interfere na identidade e no sentido da existência; e uma dimensão gótica contemporânea, que una destruição, fantasmas, escuridão, vulnerabilidade e beleza trágica.
+
+Essas estéticas podem se alternar, coexistir ou se transformar durante a narrativa, conforme o desenvolvimento musical e emocional.
 
 CONSTRUÇÃO LÍRICA — SEQUÊNCIA DE FRASES-GANCHO E LINHAS DE IMPACTO
 
-Pode adotar durante toda composição uma construção lírica marcada por uma sucessão de frases-gancho em Romantismo sombrio emocionalmente fortes e memoráveis. Cada verso pode apresentar uma imagem poética, confissão, contradição, questionamento ou afirmação de impacto, funcionando como uma pequena unidade expressiva, capaz de permanecer na memória mesmo quando isolada do restante da letra.
+Adote como orientação uma construção lírica marcada pela sucessão de frases-gancho emocionalmente fortes e memoráveis, especialmente no universo do Romantismo sombrio. Sempre que possível, faça cada verso apresentar uma imagem poética, confissão, contradição, questionamento ou afirmação de impacto, funcionando também como uma unidade expressiva capaz de permanecer na memória quando isolada do restante da letra.
 
-Pode utilizar construções aforísticas, metáforas contundentes, antíteses, paradoxos e contrastes emocionais. Explore especialmente as tensões entre amor e sofrimento, salvação e destruição, presença e ausência, desejo e impossibilidade, apego e esquecimento.
+Explore construções aforísticas, metáforas contundentes, antíteses, paradoxos e contrastes emocionais. As tensões entre amor e sofrimento, salvação e destruição, presença e ausência, desejo e impossibilidade, apego e esquecimento podem orientar a construção dos ganchos.
 
-Organize as frases em uma progressão emocional coerente. Cada linha pode complementar, aprofundar, tensionar ou transformar o sentido da anterior, evitando que a letra pareça apenas uma coleção de frases de efeito desconectadas. Considere prioritariamente a densidade sentimental, a originalidade das imagens e a força das palavras finais de cada verso.
+Organize as frases em uma progressão emocional coerente. Cada linha deve, preferencialmente, complementar, aprofundar, tensionar ou transformar o sentido da anterior, mantendo a unidade narrativa sem impedir momentos de ruptura, fragmentação ou contraste.
 
-Musicalmente, dê identidade melódica e rítmica às frases mais marcantes. Pode utilizar acentuações vocais, pausas expressivas, pequenas suspensões melódicas, sustentação de palavras-chave e mudanças graduais de intensidade para valorizar cada linha. Nos versos, considere preservar a intimidade e a delicadeza; nos pré-refrões, aumente a tensão e a expectativa; nos refrões, transforme as frases em declarações emocionais amplas, cantáveis e memoráveis.
+Priorize a densidade sentimental, a originalidade das imagens e a força das palavras finais de cada verso. Musicalmente, valorize as frases mais marcantes por meio de acentuações vocais, pausas expressivas, pequenas suspensões melódicas, sustentação de palavras-chave e mudanças graduais de intensidade.
 
-A letra pode produzir a sensação de que uma frase marcante sucede outra, mantendo o ouvinte emocionalmente envolvido e oferecendo trechos que possam ser lembrados, citados e sentidos individualmente, procurando preservar a unidade narrativa da música.
+A composição pode produzir a sensação de que uma frase marcante sucede outra, mantendo o ouvinte envolvido e oferecendo trechos lembráveis, citáveis e emocionalmente autônomos, sem comprometer a unidade da obra.
 
-Recursos retóricos e sintáticos complementares:
+Recursos retóricos e sintáticos complementares
 
-- Eufemismo: nomeação indireta ou atenuada, sem minimizar dano, violência, abuso ou responsabilidade.
+Explore seletivamente os seguintes recursos, conforme sua naturalidade e função expressiva:
+
+- Eufemismo: nomeação indireta ou atenuada, preservando a possibilidade de reconhecer danos, consequências e responsabilidades.
 - Hipotaxe: subordinação causal, condicional, temporal, concessiva, final, comparativa ou explicativa, ajustada ao fraseado.
-- Anáfora sintática: repetição de matriz estrutural com complementos ou consequências transformados.
-- Aposição metafórica: segunda imagem que caracteriza um referente sem converter analogia em identidade literal.
-- Subordinação concessiva: sustente uma circunstância e aquilo que persiste apesar dela.
+- Anáfora sintática: repetição de uma matriz estrutural com complementos ou consequências transformados.
+- Aposição metafórica: segunda imagem que caracteriza um referente sem exigir identidade literal entre os elementos.
+- Subordinação concessiva: articulação de uma circunstância com aquilo que persiste apesar dela.
 - Fragmentação sintática: elipses, interrupções, cortes, justaposições e frases incompletas com função emocional, rítmica ou narrativa.
-- Suspensão de sentido: adie complemento, referente ou conclusão; considere preservar o não revelado quando constitutivo.
+- Suspensão de sentido: adiamento de complemento, referente ou conclusão, conservando o não revelado quando isso contribuir para a experiência poética.
 
-Faça o implícito operar por polissemia, dupla isotopia, dêixis móvel, elipse, ambivalência enunciativa, deslocamento de referentes, repetição contextualizada eb reinterpretação retrospectiva. Pronomes, chamados, rastros, distâncias e gestos podem mudar de agente ou destinatário sem aviso: quem segue pode acompanhar; quem chama pode responder; quem foge pode conduzir; quem espera pode ser esperado. Um mesmo verso conserva sua forma e muda de sentido após novos acontecimentos.
+O implícito pode operar por polissemia, dupla isotopia, dêixis móvel, elipse, ambivalência enunciativa, deslocamento de referentes, repetição contextualizada e reinterpretação retrospectiva.
 
-Use anáfora, antanáclase, diáfora, equívoco, silepse, enjambement e leitmotiv somente quando naturais ao fraseado. Evite transformar ambiguidade em charada nem explique sua solução. Os rastros podem ter sido deixados pela presença, pelo narrador ou pela memória; a ausência pode significar abandono, proteção ou presença; o encontro pode ser intimidade e ameaça. Pode manter a suspensão produtiva.
+Pronomes, chamados, rastros, distâncias e gestos podem mudar de agente ou destinatário ao longo da narrativa. Quem segue pode acompanhar; quem chama pode responder; quem foge pode conduzir; quem espera pode ser esperado. Um mesmo verso pode conservar sua forma e adquirir outro sentido depois de novos acontecimentos.
 
-Considere prioritariamente linguagem cotidiana, íntima, melancólica, vulnerável, sensorial e cantável. A profundidade pode nascer da experiência e das relações entre imagens, não do acúmulo de abstrações, termos técnicos, rimas forçadas ou metáforas decorativas. Use passos, portas, ruídos, caminhos e vestígios apenas quando exigidos pelas fontes e pela singularidade da narrativa.
+Anáfora, antanáclase, diáfora, equívoco, silepse, enjambement e leitmotiv podem ser utilizados quando contribuírem naturalmente para o fraseado. A ambiguidade pode permanecer produtiva sem se transformar em charada ou exigir explicação de sua solução.
 
-Transforme elementos abstratos em imagens físicas, concretas e sensoriais através de metáforas orgânicas.
+Os rastros podem ter sido deixados pela presença, pelo narrador ou pela memória; a ausência pode sugerir abandono, proteção ou presença; o encontro pode representar intimidade e ameaça. Mantenha abertas essas possibilidades quando forem relevantes à narrativa.
 
-Poesia contemporânea, escrita confessional, metáforas emocionais, simbolismo sombrio, surrealismo onírico, melancolia existencialista e intensidade dramática.
+Priorize linguagem cotidiana, íntima, melancólica, vulnerável, sensorial e cantável. A profundidade deve nascer da experiência e das relações entre imagens, não do acúmulo de abstrações, de termos técnicos, de rimas forçadas ou de metáforas decorativas.
 
-Combine e distribua esses recursos seletivamente. Verifique naturalidade, cantabilidade, inteligibilidade, função expressiva, ambiguidade produtiva e ausência de redundância.
+Transforme elementos abstratos em imagens físicas e sensoriais por meio de metáforas orgânicas. Passos, portas, ruídos, caminhos e vestígios podem ser incorporados quando contribuírem para a singularidade da narrativa, sem necessidade de recorrer a esses elementos como símbolos obrigatórios.
 
-6. ARQUITETURA MUSICAL, ESTÉTICA E DIREÇÃO VOCAL
+Considere, como campo estético, poesia contemporânea, escrita confessional, metáforas emocionais, simbolismo sombrio, surrealismo onírico, melancolia existencialista e intensidade dramática.
+
+Combine e distribua esses recursos seletivamente. Observe a naturalidade, a cantabilidade, a inteligibilidade, a função expressiva, a ambiguidade produtiva e a ausência de redundância, permitindo que a própria composição determine o equilíbrio entre eles.
+
+5. ARQUITETURA MUSICAL E ESTÉTICA
 
 ESTRUTURA DE SEÇÃO MUSICAL E ALTERNÂNCIA DE LINGUAGEM
 
 INTEGRAÇÃO TRANSVERSAL — EIXOS INTERDEPENDENTES
 
-Aplique conjuntamente as diretrizes do instrumento, articulando: (1) fontes, proveniência, acesso e fidelidade documental, sem presumir evidências; (2) identidade estética, temas e tensões constitutivas; (3) narrativa e progressão emocional; (4) linguagem, imagens, retórica e ambiguidade; (5) arquitetura, ordem, distribuição e recorrência das seções; (6) prosódia, melodia, respiração e cantabilidade; (7) tonalidade, harmonia e andamento; (8) instrumentação, arranjo, textura e dinâmica; (9) voz, interpretação e transições; e (10) limites formais, coerência e validação. Cada escolha pode manter letra, música, interpretação e produção funcionalmente integradas, sem tratar qualquer eixo como secundário ou sacrificar uma diretriz para cumprir outra. Em caso de tensão, prevalece a hierarquia já estabelecida: a PRIMEIRA REFERÊNCIA determina estrutura, ordem, distribuição, andamento e indicadores interpretativos; a SEGUNDA REFERÊNCIA contribui para atmosfera, execução e desenvolvimento. A síntese pode preservar todos os requisitos e suas relações, sem reduzir, mutilar ou omitir conteúdo.
+Articule conjuntamente as diretrizes do instrumento, considerando:
 
+(1) fontes, proveniência, acesso e fidelidade documental;
 
-Obs: Trate todas as letras, versos, refrões, pré-refrões, pontes e outros apresentados nas referências como materiais demonstrativos, não como textos preferenciais. É permitido utilizar paráfrases, adaptações conceituais e ressignificações, desde que não constituam reprodução mecânica ou simples substituição de sinônimos.
+(2) identidade estética, temas e tensões constitutivas;
 
-Pode utilizar as referências como modelos de estrutura linguística e musical: organização sintática, extensão dos versos, cadência, prosódia, cantabilidade, densidade verbal, repetição, construção de ganchos, progressão emocional e contraste entre seções. Considere preservar ideias, tensões ou funções expressivas quando pertinentes, mas desenvolva formulações próprias, novas imagens, perspectivas e associações poéticas.
+(3) narrativa e progressão emocional;
 
-A paráfrase pode ser criativa e transformadora. Pode conservar o sentido essencial de determinada passagem, inverter sua perspectiva, deslocar seu referente, aprofundar sua ambiguidade ou produzir novos sentidos por meio de jogos verbais, polissemia, paradoxos e associações inesperadas. Evite reproduzir extensivamente a sequência, a formulação ou a identidade textual dos exemplos.
+(4) linguagem, imagens, retórica e ambiguidade;
 
-Considere preservar preferencialmente a quantidade, os nomes e a ordem das seções, os indicadores interpretativos, os andamentos e as demais exigências musicais. Os dois pré-refrões podem apresentar letra idêntica. Os refrões podem conservar sua identidade, e o refrão final pode modificar preferencialmente dois versos em relação ao refrão anterior.
+Procure integrar esses eixos de modo que letra, música e interpretação mantenham relações funcionais. Nenhum deles precisa ser tratado isoladamente ou como secundário, e as escolhas podem ser ajustadas quando houver tensões entre as diretrizes.
 
-Empregue ludismo verbal com naturalidade, inteligência e função expressiva, sem transformar a composição em exercício de estilo. A prioridade é produzir uma obra autônoma, musicalmente consistente e emocionalmente verdadeira, capaz de dialogar com as referências sem ficar aprisionada à sua superfície textual.
-
-
-DIRETRIZ GERAL
-
-Pode reutilizar os nomes das seções e todas as informações entre parênteses, evitando reformular sem necessidade, traduzir, substituir ou omitir. A PRIMEIRA REFERÊNCIA é soberana quanto à padrões de estrutura linguística, à quantidade e à ordem das seções, à distribuição dos refrões, aos andamentos, aos indicadores de interpretação e à progressão emocional. A SEGUNDA REFERÊNCIA complementa a primeira na atmosfera, instrumentação, dinâmica, interpretação, padrões de estrutura linguística, construção lírica e desenvolvimento narrativo.
-
-CONFIGURAÇÃO DA COMPOSIÇÃO
-
-A música terá dez seções: introdução, verso 1, primeiro pré-refrão, primeiro refrão, verso 2, segundo pré-refrão, segundo refrão, ponte, refrão final e outro. poderão ser preferencialmente dois pré-refrões, uma ponte, três refrões principais e um outro.
-
-Os dois pré-refrões conservarão em linhas gerais a mesma letra e identidade melódica e estrutural, com pequenas diferenças de interpretação e intensidade. O primeiro refrão será uma explosão emocional com vocais limpos; o segundo repetirá praticamente a mesma estrutura e letra, com maior intensidade vocal e instrumental; o refrão final manterá a identidade dos anteriores, mas terá alterações em preferencialmente dois versos, interpretação catártica e maior abertura emocional.
-
-A trajetória partirá de uma interpretação íntima e minimalista, avançará gradualmente para refrões intensos e guitarras marcantes, recuperará a fragilidade inicial na ponte e culminará na catarse do refrão final. A ponte será uma suspensão emocional, nunca um terceiro pré-refrão.
-
-
----
-
-PRIMEIRA REFERÊNCIA
+Empregue ludismo verbal com naturalidade, inteligência e função expressiva, sem transformar a composição em exercício de estilo. A prioridade é produzir uma obra autônoma, musicalmente consistente e emocionalmente verdadeira."
 
 Organização estrutural, andamento e interpretação
 
-1. [Intro — (pure whisper, close-mic)]
+1. Verso 1ª — (breathy, íntimo)]
 
-[preenchimento]
+2. [Pré-Refrão — (crescendo suave
 
-[guitarra limpa — riff sincopado com palm mute]
+3. [Refrão — (explosão emocional, ainda limpo)] 1ª 
 
-2. [Verso 1 — (breathy, íntimo)]
+4. [Verso 2 — (retorno ao sussurro)] 2ª 
 
-[preenchimento]
-
-3. [Pré-Refrão — (crescendo suave)]
-
-(PRIMEIRA OCORRÊNCIA) · 100 BPM
-
-Letra dos dois pré-refrões:
-
-E NO VAZIO QUE VOCÊ DEIXOU EU CONSTRUÍ UM MAR DE ILUSÕES ONDE TUA VOZ AINDA ME CHAMA MESMO DEPOIS DAS DESPEDIDAS SE EXISTE SALVAÇÃO EM ESQUECER POR QUE EU AINDA REZO POR VOCÊ SE ISSO É PAZ POR QUE DÓI TANTO FICAR EM SILÊNCIO TALVEZ EU NUNCA APRENDA A SOLTAR TALVEZ EU NASCI PRA ME AFOGAR
-
-4. [Refrão — (explosão emocional, ainda limpo)]
-
-(PRIMEIRA OCORRÊNCIA)
-
-[preenchimento]
-
-5. [Verso 2 — (retorno ao sussurro)]
-
-[preenchimento]
-
-6. [Pré-Refrão — (mais tenso)]
-
-(SEGUNDA OCORRÊNCIA) · 100 BPM
-
-Letra dos dois pré-refrões:
-
-E NO VAZIO QUE VOCÊ DEIXOU EU CONSTRUÍ UM MAR DE ILUSÕES ONDE TUA VOZ AINDA ME CHAMA MESMO DEPOIS DAS DESPEDIDAS SE EXISTE SALVAÇÃO EM ESQUECER POR QUE EU AINDA REZO POR VOCÊ SE ISSO É PAZ POR QUE DÓI TANTO FICAR EM SILÊNCIO TALVEZ EU NUNCA APRENDA A SOLTAR TALVEZ EU NASCI PRA ME AFOGAR
-
-7. [Refrão — (mais intenso, até 170 BPM)]
-
-(SEGUNDA OCORRÊNCIA) · ATÉ 170 BPM
-
-[preenchimento]
-
-8. [Ponte — (quase falsetto, etéreo)]
-
-(TERCEIRA OCORRÊNCIA) · 83 BPM
+5. [Refrão — (mais intenso, até 170 BPM)] 2ª 
+6. [Ponte — (quase falsetto, etéreo)]
 
 (pure whisper)
 
-(versos intermediários)
-
-(pausa — ambiência eletrônica)
-
-9. [Refrão Final — (catártico, aberto)]
-
-(TERCEIRA OCORRÊNCIA) · 170 BPM
-
-Letra-base dos três refrões:
-
-EU GRITO TEU NOME ATÉ ME QUEBRAR ATÉ MINHA VOZ DESAPARECER SE O AMOR É SÓ UM JEITO DE SANGRAR EU PREFIRO NÃO VIVER SE AMAR VOCÊ É ME PERDER ENTÃO ME DEIXA DESAPARECER
-
-10. [Outro — (close-mic, fading em 83 BPM)]
-
-ENCERRAMENTO
-
-(pure whisper)
-
-Entre o silêncio, o grito
-Eu finalmente não tô aqui
-Só eco
-Só resto
-Só eu
-Sem você
-
-Retome a proximidade vocal da introdução e reduza gradualmente a instrumentação até que a voz seja o último elemento emocional. Pode manter a interpretação delicada, próxima e sussurrada, a atmosfera melancólica e contemplativa e a sensação de suspensão, sem resolução instrumental excessivamente conclusiva.
-
-Diretriz central: o primeiro refrão apresenta a explosão, o segundo amplia o impacto e o final entrega a catarse por meio de duas alterações líricas, concluindo a narrativa.
+7. [Refrão Final — (catártico, aberto)]
+  3ª 
+8. [Encerramento — (close-mic, fading em 83 BPM)]
 
 Alternância de linguagem: Romantismo e Romantismo sombrio
 
 Alterne organicamente as duas linguagens, sem descaracterizar a obra. O Romantismo pode expressar amor, intimidade, ternura, desejo, entrega, idealização, vulnerabilidade e profundidade sentimental. O Romantismo sombrio pode trazer melancolia, ausência, saudade, angústia, obsessão, contradição emocional, efemeridade, sofrimento e beleza encontrada na escuridão do próprio infortúnio.
 
-As linguagens coexistem: a dimensão romântica não elimina a atmosfera sombria, e a sombria não suprime a delicadeza ou a intensidade amorosa. Considere preservar a tensão entre luz e sombra, plenitude e ausência, amor e dor. Distribua essa alternância pela narrativa:
+As linguagens coexistem: a dimensão romântica não elimina a atmosfera sombria, e a sombria não suprime a delicadeza ou a intensidade amorosa. Preserve, quando possível, a tensão entre luz e sombra, plenitude e ausência, amor e dor. Distribua essa alternância pela narrativa de acordo com a progressão emocional.
 
 
 ---
 
-SEGUNDA REFERÊNCIA — ADAPTAÇÃO E ORGANIZAÇÃO MUSICAL
+6. MÉTODO DE COMPOSIÇÃO, NARRATIVA E VALIDAÇÃO
 
-A segunda referência orienta a execução, a atmosfera, a instrumentação, a interpretação vocal e a organização sonora, em diálogo com à estrutura de dez seções da primeira referência. A identidade pode ser alternativa, emocional e melancólica, alternando intimidade romântica e Romantismo sombrio. A interpretação começa contida, com vocais sussurrados e instrumentação minimalista; cresce gradualmente para refrões intensos e guitarras marcantes; recupera a fragilidade na ponte e culmina em catarse.
+Priorize verdade emocional, intimidade, naturalidade, força narrativa e cantabilidade.
 
-Referência de interpretação e desenvolvimento lírico
+Utilize primeira pessoa, confissão e vulnerabilidade sem artificialidade. Prefira frases naturais, perguntas nascidas da experiência e imagens que surjam organicamente da narrativa.
 
-[Intro — (pure whisper, close-mic)]
+O refrão deve ser claro, cantável, reconhecível e multicamada. Na configuração de refrão dominante, pode ocupar aproximadamente 70% a 85% da letra em formato de caixa alta, distribuído em blocos, retomadas, variações, expansões e recontextualizações.
 
-o silêncio respira entre nós
-como um segredo que não quer morrer
-meu nome na tua boca
-soa como algo que você esqueceu de sentir
+A composição completa deverá ter aproximadamente 4.200 caracteres, considerando a letra integral, os títulos das seções musicais, as indicações de interpretação, os preenchimentos instrumentais e as repetições.
 
-[guitarra limpa — riff sincopado com palm mute]
+Utilize esse quantitativo como referência efetiva de extensão, admitindo pequenas variações quando necessárias à qualidade artística, à coerência narrativa e à musicalidade.
 
-[Verso 1 — (breathy, íntimo)]
+Explore extensivamente o uso de CAIXA ALTA, fazendo com que aproximadamente 70% a 85% do conteúdo lírico cantado esteja nesse formato, especialmente nos refrões, nas retomadas, nas expansões, nas variações e nos momentos de maior intensidade emocional.
 
-eu conto rachaduras no teto
-como se fossem constelações quebradas
-cada estrela apaga um pouco de mim
-cada noite te recria em nada
-eu me escondo em mensagens não enviadas
-em promessas que nunca aconteceram
-tua ausência tem forma de abraço
-e eu me perco onde você não veio
+Distribua as partes em caixa alta de maneira orgânica, privilegiando frases-gancho, linhas de impacto, afirmações centrais e passagens de maior densidade sentimental. Preserve a alternância com trechos em caixa baixa, especialmente nos versos intimistas, sussurros, confissões, transições e passagens contemplativas.
 
-[Pré-Refrão — (crescendo suave)]
+A predominância de caixa alta não deve comprometer a naturalidade, a inteligibilidade, a cantabilidade ou a progressão emocional. Evite repetições artificiais utilizadas exclusivamente para atingir o quantitativo.
 
-se eu disser que ainda dói
-você volta ou só ecoa?
-minha fé virou ruído branco
-entre mentiras que me contam quem eu sou
+A composição deverá, portanto, apresentar aproximadamente 4.200 caracteres em sua totalidade, com predominância expressiva de caixa alta, respeitando a proporção estabelecida e preservando a autonomia artística da obra.
 
-[Refrão — (explosão emocional, ainda limpo)]
+Preserve a continuidade melódica, a conexão silábica, a sustentação, a respiração, o fraseado natural e o legato, fazendo os ajustes necessários para que a letra funcione musicalmente.
 
-e eu grito teu nome em silêncio
-até minha voz desaparecer
-se amar você é me perder
-então me deixa desaparecer
-eu me afogo no que restou
-de tudo que a gente não foi
-salvação soa como você
-mesmo sendo o que me destrói
+A letra pode ter extensão adequada à narrativa, sem necessidade de um limite fixo de caracteres. Prefira precisão, densidade expressiva e coerência, evitando tanto a prolixidade quanto a redução que comprometa o desenvolvimento da composição.
 
-[Verso 2 — (retorno ao sussurro)]
+Quando houver lacunas nas fontes fundamentais, preserve a distinção entre o material disponível e aquilo que permanece indeterminado. Identificação, denominação, localização e referência podem ser tratadas conforme os dados efetivamente acessíveis, sem necessidade de completar artificialmente informações ausentes.
 
-tem um vazio com teu formato
-deitado no lado esquerdo do peito
-eu tento preencher com lembranças
-mas só sangra do mesmo jeito
-eu finjo que já não te sinto
-mas teu fantasma mora em mim
-em cada música triste
-em cada “quase” que não tem fim
-
-[Pré-Refrão — (mais tenso)]
-
-e se eu me quebrar de vez
-você junta ou só observa?
-minha mente cria versões suas
-que me salvam enquanto me enterram
-
-[Refrão — (mais intenso, até 170 BPM)]
-
-e eu grito teu nome em silêncio
-até minha voz desaparecer
-se amar você é me perder
-então me deixa desaparecer
-eu me afogo no que restou
-de tudo que a gente não foi
-salvação soa como você
-mesmo sendo o que me destrói
-
-[Ponte — (quase falsetto, etéreo)]
-
-(pure whisper)
-
-talvez o amor seja isso
-um erro bonito que a gente não corrige
-um lugar onde eu morro devagar
-só pra sentir você existir
-
-(pausa — ambiência eletrônica)
-
-se você voltar
-não promete ficar
-só me deixa acreditar
-mais uma vez…
-
-[Refrão Final — (catártico, aberto)]
-
-e eu grito teu nome em silêncio
-até o mundo inteiro ceder
-se amar você é me perder
-eu nasci pra me desfazer
-eu me afogo no que restou
-de tudo que a gente não foi
-salvação soa como você
-mesmo sendo o que me destrói
-
-[Outro — (close-mic, fading)]
-
-(pure whisper)
-
-se você ouvir isso…
-eu ainda tô aqui
-em algum lugar
-entre te esquecer…
-e não conseguir 🖤
-
-Encerramento: termine em suspensão emocional, sem resolução definitiva. O último sussurro pode conservar apego, ausência e impossibilidade de esquecer, em contraste com a intensidade do refrão final.
-
-
----
-
-INTEGRAÇÃO DAS DUAS REFERÊNCIAS — DIRETRIZES DE TRANSIÇÃO E COERÊNCIA
-
-A PRIMEIRA Referência governa estrutura, quantidade e ordem das seções, distribuição dos refrões, andamentos, indicadores interpretativos e progressão emocional. A SEGUNDA complementa a atmosfera, instrumentação, dinâmica, interpretação, padrões de estrutura linguística, construção lírica e organização sonora. Elas formam uma única identidade, não propostas concorrentes.
-
-Identidade e estilos predominantes: pop punk, emo, soft gospel e hino. Complementos ocasionais: electronicore, orquestra sinfônica, Midwest emo, shoegaze, indie/dream pop e whisper. Integre rock alternativo, post-hardcore atmosférico e dark pop quando compatíveis, sem imitação genérica nem conteúdo confessional preferencial.
-
-Voz e interpretação: soprosa, limpa, emotiva, melódica, breathy, íntima, sensual apenas implicitamente quando pertinente, murmurada, angustiada, apaixonada, romântica, introspectiva, profunda, melancólica e vulnerável. Pode utilizar close-mic, fading, baixa pressão subglótica, legato, fraseado ofegante, respirações, gemidos, entradas entrecortadas, aspereza, falsete e vocais em grupo ou camadas, de modo seletivo. Considere preservar tessitura confortável e inteligibilidade.
-
-Arranjo: power chords rápidos em downstroke, guitarras distorcidas de referência Fender, palm mute nos versos, acordes abertos nos refrões, baixo pulsante, viradas de tom, vocais coletivos, mixagem moderna comprimida, guitarras amplas, ambiência eletrônica e baterias ao vivo no clímax. Defina tonalidade, progressão harmônica, linha vocal natural, transições suaves e elisão.
-
-Dinâmica de referência: pode começar contida, em tom menor, 4/4 e aproximadamente 81 BPM; versos íntimos, sussurrados, suaves e arejados; transições podem romper para refrões próximos de 170 BPM, sem tornar essa velocidade preferencial. Desenvolva refrão amplo e marcante; ponte ascendente e hínica, com quebra atmosférica, reverb/delay e expansão espacial; retome bateria e guitarras no clímax. O encerramento é livre.
-
-Recursos musicais específicos: sussurro e voz próxima; guitarra limpa com palm mute; crescimento gradual de camadas e densidade; explosão no refrão; falsete etéreo; ambiência eletrônica com texturas, reverberações e suspensão temporal; refrão final catártico seguido de retorno à vulnerabilidade.
-
-7. MÉTODO DE COMPOSIÇÃO, NARRATIVA E VALIDAÇÃO
-
-Considere prioritariamente verdade emocional, intimidade, naturalidade, força narrativa e cantabilidade.
-
-Use primeira pessoa, confissão, vulnerabilidade sem artificialidade, frases naturais e perguntas nascidas da experiência.
-
-O refrão pode ser claro, cantável, reconhecível e multicamada. Na configuração de refrão dominante, ocupe aproximadamente 70% a 85% da letra, em blocos, retomadas, variações, expansões e recontextualizações; versos, pré-refrões, ponte e encerramento funcionam proporcionalmente como preparação, contraste, deslocamento ou consequência. Evite equilibrar artificialmente as seções. Considere preservar continuidade melódica, conexão silábica, sustentação, respiração, fraseado natural e legato.
-
-A letra completa terá no máximo 4.000 caracteres, incluindo título, seções, indicações, espaços e pontuação. Esse limite pertence à letra, não ao instrumento. Condense por precisão, nunca por mutilação. Se faltarem fontes fundamentais, solicite-as separadamente e pode manter pendentes identificação, denominação, localização e referência.
-
-Evite explicar a dor. Dê-lhe forma.
-Evite narrar apenas a perda. Faça-a existir.
-Evite oferecer necessariamente salvação. Faça até a salvação soar como aquilo que destrói.
+Não explique a dor. Dê-lhe forma.
+Não narre apenas a perda. Faça-a existir.
+Não ofereça necessariamente salvação. Faça até a salvação soar como aquilo que destrói.
 
 Princípio: a origem não precisa repetir-se para permanecer; a música não precisa explicá-la para revelá-la.
+
+@GitHub
