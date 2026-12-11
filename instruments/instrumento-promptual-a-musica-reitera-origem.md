@@ -92,6 +92,11 @@ Combine e distribua esses recursos seletivamente. Verifique naturalidade, cantab
 
 ESTRUTURA DE SEÇÃO MUSICAL E ALTERNÂNCIA DE LINGUAGEM
 
+INTEGRAÇÃO TRANSVERSAL — EIXOS INTERDEPENDENTES
+
+Aplique conjuntamente as diretrizes do instrumento, articulando: (1) fontes, proveniência, acesso e fidelidade documental, sem presumir evidências; (2) identidade estética, temas e tensões constitutivas; (3) narrativa e progressão emocional; (4) linguagem, imagens, retórica e ambiguidade; (5) arquitetura, ordem, distribuição e recorrência das seções; (6) prosódia, melodia, respiração e cantabilidade; (7) tonalidade, harmonia e andamento; (8) instrumentação, arranjo, textura e dinâmica; (9) voz, interpretação e transições; e (10) limites formais, coerência e validação. Cada escolha deve manter letra, música, interpretação e produção funcionalmente integradas, sem tratar qualquer eixo como secundário ou sacrificar uma diretriz para cumprir outra. Em caso de tensão, prevalece a hierarquia já estabelecida: a PRIMEIRA REFERÊNCIA determina estrutura, ordem, distribuição, andamento e indicadores interpretativos; a SEGUNDA REFERÊNCIA contribui para atmosfera, execução e desenvolvimento. A síntese deve preservar todos os requisitos e suas relações, sem reduzir, mutilar ou omitir conteúdo.
+
+
 Obs: Trate todas as letras, versos, refrões, pré-refrões, pontes e outros apresentados nas referências como materiais demonstrativos, não como textos obrigatórios. É permitido utilizar paráfrases, adaptações conceituais e ressignificações, desde que não constituam reprodução mecânica ou simples substituição de sinônimos.
 
 Utilize as referências como modelos de estrutura linguística e musical: organização sintática, extensão dos versos, cadência, prosódia, cantabilidade, densidade verbal, repetição, construção de ganchos, progressão emocional e contraste entre seções. Preserve ideias, tensões ou funções expressivas quando pertinentes, mas desenvolva formulações próprias, novas imagens, perspectivas e associações poéticas.
@@ -134,7 +139,7 @@ Organização estrutural, andamento e interpretação
 
 3. [Pré-Refrão — (crescendo suave)]
 
-PRIMEIRA OCORRÊNCIA · 100 BPM
+(PRIMEIRA OCORRÊNCIA) · 100 BPM
 
 Letra dos dois pré-refrões:
 
@@ -142,7 +147,7 @@ E NO VAZIO QUE VOCÊ DEIXOU EU CONSTRUÍ UM MAR DE ILUSÕES ONDE TUA VOZ AINDA M
 
 4. [Refrão — (explosão emocional, ainda limpo)]
 
-PRIMEIRA OCORRÊNCIA
+(PRIMEIRA OCORRÊNCIA)
 
 [preenchimento]
 
@@ -152,7 +157,7 @@ PRIMEIRA OCORRÊNCIA
 
 6. [Pré-Refrão — (mais tenso)]
 
-SEGUNDA OCORRÊNCIA · 100 BPM
+(SEGUNDA OCORRÊNCIA) · 100 BPM
 
 Letra dos dois pré-refrões:
 
@@ -160,13 +165,13 @@ E NO VAZIO QUE VOCÊ DEIXOU EU CONSTRUÍ UM MAR DE ILUSÕES ONDE TUA VOZ AINDA M
 
 7. [Refrão — (mais intenso, até 170 BPM)]
 
-SEGUNDA OCORRÊNCIA · ATÉ 170 BPM
+(SEGUNDA OCORRÊNCIA) · ATÉ 170 BPM
 
 [preenchimento]
 
 8. [Ponte — (quase falsetto, etéreo)]
 
-TERCEIRA OCORRÊNCIA · 83 BPM
+(TERCEIRA OCORRÊNCIA) · 83 BPM
 
 (pure whisper)
 
@@ -176,7 +181,7 @@ TERCEIRA OCORRÊNCIA · 83 BPM
 
 9. [Refrão Final — (catártico, aberto)]
 
-TERCEIRA OCORRÊNCIA · 170 BPM
+(TERCEIRA OCORRÊNCIA) · 170 BPM
 
 Letra-base dos três refrões:
 
