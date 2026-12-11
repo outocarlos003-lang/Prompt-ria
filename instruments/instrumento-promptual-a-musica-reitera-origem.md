@@ -92,6 +92,17 @@ Combine e distribua esses recursos seletivamente. Verifique naturalidade, cantab
 
 ESTRUTURA DE SEÇÃO MUSICAL E ALTERNÂNCIA DE LINGUAGEM
 
+Obs: Trate todas as letras, versos, refrões, pré-refrões, pontes e outros apresentados nas referências como materiais demonstrativos, não como textos obrigatórios. É permitido utilizar paráfrases, adaptações conceituais e ressignificações, desde que não constituam reprodução mecânica ou simples substituição de sinônimos.
+
+Utilize as referências como modelos de estrutura linguística e musical: organização sintática, extensão dos versos, cadência, prosódia, cantabilidade, densidade verbal, repetição, construção de ganchos, progressão emocional e contraste entre seções. Preserve ideias, tensões ou funções expressivas quando pertinentes, mas desenvolva formulações próprias, novas imagens, perspectivas e associações poéticas.
+
+A paráfrase deve ser criativa e transformadora. Pode conservar o sentido essencial de determinada passagem, inverter sua perspectiva, deslocar seu referente, aprofundar sua ambiguidade ou produzir novos sentidos por meio de jogos verbais, polissemia, paradoxos e associações inesperadas. Evite reproduzir extensivamente a sequência, a formulação ou a identidade textual dos exemplos.
+
+Preserve rigorosamente a quantidade, os nomes e a ordem das seções, os indicadores interpretativos, os andamentos e as demais exigências musicais. Os dois pré-refrões devem apresentar letra idêntica. Os refrões devem conservar sua identidade, e o refrão final deve modificar exatamente dois versos em relação ao refrão anterior.
+
+Empregue ludismo verbal com naturalidade, inteligência e função expressiva, sem transformar a composição em exercício de estilo. A prioridade é produzir uma obra autônoma, musicalmente consistente e emocionalmente verdadeira, capaz de dialogar com as referências sem ficar aprisionada à sua superfície textual.
+
+
 DIRETRIZ GERAL
 
 Reutilize os nomes das seções e todas as informações entre parênteses, sem reformular, traduzir, substituir ou omitir. A PRIMEIRA REFERÊNCIA é soberana quanto à padrões de estrutura linguística, à quantidade e à ordem das seções, à distribuição dos refrões, aos andamentos, aos indicadores de interpretação e à progressão emocional. A SEGUNDA REFERÊNCIA complementa a primeira na atmosfera, instrumentação, dinâmica, interpretação, padrões de estrutura linguística, construção lírica e desenvolvimento narrativo.
