@@ -215,7 +215,27 @@
         "luto",
         "dissociação",
         "despersonalização",
-        "terapia comportamental dialética"
+        "terapia comportamental dialética",
+        "Sensual",
+        "Medo",
+        "ambiguidade polissêmica",
+        "correferência simultânea",
+        "paradoxos expressivos",
+        "teologia reformada",
+        "matriz reformada",
+        "transmutação metafórica orgânica",
+        "expressão poética implícita",
+        "soberania divina",
+        "iniciativa divina",
+        "eleição",
+        "chamado eficaz",
+        "justificação",
+        "santificação",
+        "perseverança dos santos",
+        "circularidade hermenêutica",
+        "elipse inferencial",
+        "argumentação entimemática",
+        "antecipação proléptica"
       ],
       "functions": [
         "reconstruir a necessidade que vincula as fontes documentais indicadas na demanda",
@@ -236,7 +256,14 @@
         "aplicar traços estilísticos gerais da referência sem copiar versos, frases, imagens distintivas ou narrativa",
         "usar paradoxo como recurso opcional para expressar contradições simultâneas emocionais, narrativas e imagéticas",
         "articular cinco tipologias interpretativas distintas e comparáveis sem reduzi-las umas às outras",
-        "priorizar naturalidade emocional, profundidade lírica e progressão narrativa sem aplicação mecânica das tipologias"
+        "priorizar naturalidade emocional, profundidade lírica e progressão narrativa sem aplicação mecânica das tipologias",
+        "integrar aditivamente sensualidade e medo à identidade artística preexistente",
+        "compor com ambiguidade polissêmica e correferência poética simultânea",
+        "empregar paradoxos expressivos sem resolução obrigatória e preservar inteligibilidade emocional",
+        "integrar a matriz reformada como fundamento silencioso, sem exposição doutrinária na letra",
+        "transfigurar pressupostos teológicos em imagens orgânicas, sensoriais, naturais e existenciais",
+        "preservar distinções entre graça e mérito, justificação e santificação, soberania e responsabilidade",
+        "construir circularidade hermenêutica e progressão narrativa por elipse inferencial"
       ],
       "relations": [
         "demand->instrumento-promptual-musica-reitera-origem",
@@ -256,7 +283,13 @@
         "existing-instrument->preserved-with-additive-style-reconciliation",
         "paradox->simultaneous-contradiction->emotional-narrative-revelation",
         "interpretive-typologies->plural-comparison-without-reduction",
-        "emotional-core->natural-lyrical-expression"
+        "emotional-core->natural-lyrical-expression",
+        "artistic-identity->sensual-and-fear",
+        "polysemy<->simultaneous-correference",
+        "simultaneous-paradox->emotional-poetic-revelation",
+        "reformed-matrix->organic-metaphorical-transmutation",
+        "silent-theological-architecture->implicit-lyrical-expression",
+        "initial-image->retrospective-reconfiguration"
       ],
       "operations": [
         "resolve-title",
@@ -280,7 +313,13 @@
         "apply-reference-aesthetic-without-copying",
         "compose-using-paradox",
         "compare-interpretive-typologies",
-        "prioritize-natural-emotional-expression"
+        "prioritize-natural-emotional-expression",
+        "compose-with-polysemy",
+        "apply-simultaneous-correference",
+        "integrate-expressive-paradox",
+        "derive-lyrics-from-reformed-matrix",
+        "transmute-theological-premises-organically",
+        "build-hermeneutic-circularity"
       ],
       "category": "recoverable_on_demand",
       "classification_basis": "default_title_rule",
