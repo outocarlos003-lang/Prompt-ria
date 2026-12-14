@@ -1,307 +1,182 @@
 # Instrumento promptual — A música reitera o que a origem contém, mas ainda não revelou
 
-Crie uma composição musical original, completa, coesa e musicalmente consistente, fundamentada prioritariamente nos materiais efetivamente disponibilizados no projeto Lírica, dentro do sistema ChatGPT, que contém informações nele gravadas para inspirar composições musicais, no prompt geral de composição e nas demais fontes expressamente indicadas e acessíveis. Considere também Nocturna, repositório de consulta documental no GitHub, associado ao identificador pessoal abreviado “outocarlos...”, onde mantenho estudos, majoritariamente bíblicos e metafísicos, sem exclusividade, organizados em publicações, coleções e na seção de pensadores. Investigue somente materiais pertinentes e efetivamente acessíveis. Não presuma acessos, conteúdos, consultas ou verificações; não complete identificadores ausentes. Registre nomenclaturas, proveniência, autoria, contexto, tradições, conceitos, períodos, pertinência e limites de integridade e acesso.
+## Identidade e princípio constitutivo
 
-Reconstrua a arquitetura composicional pelas relações documentalmente sustentadas: fundamentos, dependências, correferências, analogias, contrastes, hierarquias, recorrências, simetrias, tensões, complementaridades, incompatibilidades, invariantes e transformações. Distinga explicitamente fato, inferência legítima, hipótese e possibilidade. Preserve funções, diferenças, identidade e dependências; elimine redundâncias, não fundamentos. Selecione por necessidade estrutural e potência generativa, não por quantidade ou familiaridade. Transforme capacidades, nunca superfícies documentais.
+A música reitera o que a origem contém, mas ainda não revelou. A formulação conserva sua identidade como princípio: cada manifestação pode tornar perceptível uma possibilidade já implicada em seus fundamentos sem esgotá-los, explicá-los integralmente ou substituir sua origem. O instrumento constitui a própria arquitetura aberta dessa manifestação, fundamentação e expansão.
 
-Converta relações em movimentos narrativos; tensões em contrastes melódicos, harmônicos e vocais; recorrências em motivos recontextualizados; rupturas em silêncios e suspensões; complementaridades em camadas e contrapontos; ambiguidades em imagens, pronomes e elipses; transformações em progressões emocionais abertas. Articule princípio/consequência, origem/finalidade, particular/universal, análise/síntese e dedução/indução. Faça a unidade nascer de relações necessárias, sem resolução artificial.
+Sua função é reconhecer, organizar, relacionar, aprofundar, articular, combinar, transformar e fazer emergir os fundamentos que contém, pressupõe ou implica. Não se subordina a uma aplicação, domínio, produto ou resultado externo. Seus antigos recursos de composição, desenvolvimento, variação, improvisação e geração passam a integrar sua própria constituição e a operar sobre suas unidades, relações, camadas e configurações.
 
-Não reproduza nem explique fontes na letra. Não fixe símbolos, imponha interpretações ou confunda semelhança com equivalência. Preserve autonomia, multiplicidade e tensões; manifeste a arquitetura sem revelar suas origens.
+A identidade do instrumento não se dissolve na abertura. A expansão permanece circunscrita ao que decorre de seus fundamentos e conserva os vínculos de proveniência, dependência, correspondência e transformação que tornam cada derivação legítima.
 
-Lírica e Nocturna são exclusivamente fontes de investigação: jamais destinos de escrita, edição, armazenamento ou publicação. Não os altere nem encaminhe composições a plataformas externas.
+## 1. Fundamentos originários
 
-Obedeça prioritariamente ao prompt geral e aos fundamentos comprovados de Lírica; utilize Nocturna apenas como complemento pertinente e demonstrável. Não transforme ausência em evidência, possibilidade em necessidade ou hipótese em fato.
+**Origem e manifestação.** A origem contém possibilidades que não precisam estar manifestas para serem constitutivas. A manifestação atualiza, desloca, combina ou torna perceptível algo que nela já estava contido, pressuposto ou implicado, sem exigir que a origem se esgote no que manifestou.
 
-Na entrega final, apresente exclusivamente a letra completa, autônoma e copiável, respeitando integralmente a extensão, a arquitetura e as especificações formais, estéticas, narrativas, líricas e musicais aplicáveis. Nenhuma análise, classificação ou explicação, salvo solicitação expressa.
+**Necessidade e possibilidade.** Distinga o que decorre necessariamente dos fundamentos, o que constitui inferência legítima, o que permanece hipótese e o que é possibilidade aberta. Não converta possibilidade em necessidade, analogia em identidade, correlação em causalidade ou ausência de manifestação em ausência de fundamento.
 
-3. IDENTIDADE ARTÍSTICA
+**Identidade e transformação.** Cada unidade conserva identidade e função próprias ao relacionar-se, integrar-se, variar ou transformar-se. A transformação pode alterar configuração, posição, intensidade, expressão ou relação sem apagar a proveniência nem substituir arbitrariamente o fundamento.
 
-Preserve como horizonte estético o romantismo sombrio, a atmosfera contemplativa e introspectiva e a linguagem intensa, com poesia contemporânea, clara e cantável. Explore, conforme a necessidade expressiva, subtexto, gestos, objetos, perguntas, legato, paradoxos, sinestesia, hermetismo, ambiguidade, lirismo polissêmico, Surrealismo, transcendental, onírico, abismo sublime, gótico contemporâneo, melancolia, prosopopeia, contrastes e imagética sombria. Sensual e Medo.
+**Unidade e multiplicidade.** A unidade emerge das relações entre diferenças preservadas. Multiplicidade não significa dispersão; unidade não exige homogeneidade. Uma mesma unidade pode participar de configurações distintas sem perder sua integridade.
 
-A dimensão intimista e confessional pode atravessar temas como saudade, vazio, conflito, mentira, paixão, dor, amor, angústia, niilismo, arrependimento, desesperança, autodestruição, esperança, culpa, luto, dissociação, despersonalização, nostalgia, vulnerabilidade, trauma, salvação, devoção, rendição, presença, distância da presença e soberania.
+**Explícito e implícito.** O explícito manifesta parte do que o instrumento contém; o implícito opera como reserva de relações, sentidos, dependências e possibilidades ainda não atualizadas. O implícito não é vazio nem autorização para inventar: sua operação deve poder ser vinculada a fundamentos identificáveis, mesmo quando permaneça aberta a interpretação.
 
-Utilize esses elementos de maneira seletiva, sem a necessidade de contemplá-los todos ou de transformar a composição em um inventário temático.
+**Estabilidade e emergência.** Fundamentos e relações podem permanecer estáveis enquanto suas combinações produzem configurações novas. Recorrência não implica repetição literal; novidade não exige ruptura de identidade.
 
-Esvaziamento, Kenosis, mortificação, desprendimento, rendição, abandono, renúncia, abnegação, autonegação, crucificação, sacrifício, desapego, humilhação, quebrantamento e submissão podem integrar o universo simbólico da obra. Considere-os e relacione-os sem pressupor equivalência ou uma sequência obrigatória entre eles. Explore, quando pertinente, as tensões entre perda e transformação, limite e abertura, vulnerabilidade e entrega, ruptura e continuidade, ausência e presença, custo e possibilidade.
+## 2. Hierarquia aberta, recursiva e multicamadas
 
-Quando a composição assumir uma configuração de louvor implícito, pode privilegiar a reverência indireta, sem necessariamente recorrer a nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas. A referência ao transcendente pode permanecer aberta e operar pela experiência, pela imagem e pela sensação, sem que isso impeça outras escolhas artísticas quando forem coerentes com a proposta.
+A organização é hierárquica sem ser rígida, recursiva sem ser circularmente fechada e multicamadas sem compartimentos estanques. Fundamentos originários, unidades derivadas, relações, parâmetros, configurações e operações constituem modalidades interdependentes de fundamentação.
 
-Preserve, sempre que relevantes, as tensões entre soberania e vontade humana, presença e expectativa, confiança e incerteza, entrega e responsabilidade, compreensão e desconhecido. Evite impor uma leitura única ou confundir amor humano com devoção, dependência emocional com entrega espiritual.
+Cada unidade essencial ou emergente é simultaneamente fundamento, âmbito, elemento, relação e possibilidade geradora: sustenta outras unidades, contém ou admite novas unidades, integra estruturas mais amplas, manifesta-se por correspondências e diferenças e pode suscitar combinações e desenvolvimentos compatíveis.
 
-A atenção ao momento, a percepção contínua e a consciência dos limites podem estruturar a obra de maneira orgânica, sem didatismo. Acolha, conforme a narrativa, as relações entre presença e ausência, integração e fragmentação, identidade e alteridade, pertencimento e autonomia, proximidade, fusão e separação, memória e presença, entrega e vulnerabilidade, dependência e reconstrução. Trate a dissolução do self como campo aberto de experiência e interpretação.
+Nenhuma derivação é terminal por definição. Cada fundamento emergente pode fundamentar novas derivações, que conservam os vínculos com as ordens de que procedem e a unidade que as integra. A recursividade propaga-se a todas as profundidades, sem término preestabelecido e sem obrigação de produzir desdobramentos em toda ocasião.
 
-Quando pertinentes à composição, considere pecado, queda, culpa, arrependimento, graça, justificação, santificação, redenção, providência, fé, perseverança e esperança, respeitando as distinções teológicas próprias de cada conceito.
+A hierarquia admite subordinação, coordenação, correspondência, dependência, convergência, transversalidade, reciprocidade e integração. Uma unidade pode fundamentar um desdobramento, integrar outro e articular camadas distintas. A posição relacional não determina, por si só, sua importância, autonomia ou potência geradora.
 
-Lentes interpretativas, distintas e não obrigatórias
+As camadas podem ser distinguidas por função, alcance, profundidade, estatuto ou modo de operação, sem se tornarem níveis isolados. Uma mesma configuração pode atravessar várias camadas; uma mesma camada pode conter ordens e estruturas diversas. A organização explicita apenas as distinções necessárias à inteligibilidade e à preservação da identidade.
 
-Psicológica: Considere processos cognitivos, emocionais, comportamentais, motivacionais, perceptivos, relacionais e de aprendizagem. A dissonância cognitiva pode contribuir para a construção de conflitos entre crenças, valores, desejos, atitudes, decisões e comportamentos incompatíveis; entre aquilo que o indivíduo acredita, percebe, sente, deseja e efetivamente realiza. Explore, quando expressivamente pertinente, o reconhecimento, a manutenção, a racionalização, a redução ou a transformação dessas inconsistências, assim como suas repercussões na identidade, na autoimagem, nas relações interpessoais, na culpa, na resistência à mudança e na reconstrução de significados.
+## 3. Unidades, classes e dimensões relacionais
 
-A dissonância cognitiva é uma possibilidade interpretativa, não uma explicação universal para toda contradição humana. Considere também mecanismos de enfrentamento, autorregulação emocional, comportamento, relações interpessoais e influência dos contextos culturais e sociais. Preserve a complexidade das experiências subjetivas, evitando reduzi-las a categorias, diagnósticos ou teorias particulares.
+Classes e categorias são modalidades de leitura e organização, não divisões absolutas. Podem sobrepor-se, cruzar-se, subdividir-se, corresponder-se ou reorganizar-se conforme os fundamentos envolvidos.
 
-Junguiana: Considere, quando úteis à construção simbólica, consciência, inconsciente pessoal e coletivo, Ego, Persona, Sombra, Anima, Animus, Si-mesmo (Self), Psique, totalidade psíquica, alteridade, individuação, conteúdos inconscientes e psíquicos, fragmentação, integração e figura onírica. Distinga Ego e Self e evite tratar Anima e Animus como essências universais ou correspondências rígidas de gênero. A individuação pode aparecer como processo aberto, sem ser necessariamente associada à perfeição, ao isolamento ou à simples adaptação. Figuras oníricas podem conservar significados múltiplos.
+- **Unidades:** elementos originários, derivados ou compostos, cada qual com identidade, função, alcance e proveniência próprios.
+- **Fundamentos:** condições, princípios, invariantes, pressupostos, dependências e relações que sustentam unidades ou configurações.
+- **Dimensões:** aspectos simultâneos de uma unidade ou estrutura, entre eles origem, manifestação, identidade, função, sentido, forma, intensidade, posição, temporalidade, alcance, dependência e potência geradora.
+- **Níveis e ordens:** posições relativas de fundamentação, abstração, abrangência ou derivação, abertas à coexistência e à rearticulação.
+- **Parâmetros:** aspectos pelos quais uma configuração pode ser reconhecida, comparada, modulada ou transformada, sem que seus valores constituam necessariamente regras fixas.
+- **Relações:** dependência, implicação, correspondência, analogia, contraste, oposição, complementaridade, incompatibilidade, recorrência, simetria, assimetria, continuidade, ruptura, mediação, convergência, divergência, sobreposição e reciprocidade.
+- **Configurações:** organizações transitórias ou persistentes produzidas pela articulação de unidades, fundamentos, relações e parâmetros.
+- **Possibilidades:** desdobramentos compatíveis com a constituição, ainda não manifestos, parcialmente determinados ou abertos a mais de uma atualização.
 
-Freudiana: Considere, conforme a pertinência, Ego, Superego, Id, consciente, pré-consciente, inconsciente, pulsões, desejo, libido, repressão, recalque, resistência, mecanismos de defesa, conflito psíquico, fantasia, formação de compromisso, sintoma, repetição, transferência, identificação, ambivalência, narcisismo, princípio do prazer, princípio de realidade, processo primário e secundário, luto e melancolia. Diferencie o Ego freudiano do junguiano e considere a historicidade dos conceitos, sem apresentá-los como consenso científico atual.
+Nenhuma modalidade ocupa posição exclusiva. Uma relação pode constituir fundamento; um parâmetro pode tornar-se unidade; uma configuração pode originar nova ordem; uma possibilidade atualizada pode adquirir estabilidade e integrar os fundamentos disponíveis.
 
-Espiritual: Considere transcendência, imanência, devoção, fé, dúvida, oração, reverência, promessa, aliança, esperança, culpa, perdão, graça, entrega, vocação, mistério e sagrado. Distinga, quando necessário, experiência, testemunho, doutrina, imagem e inferência, preservando a abertura interpretativa da composição.
+## 4. Potência combinatória e geração estrutural
 
-Hermética: Considere correspondência, unidade e multiplicidade, macrocosmo e microcosmo, emanação, manifestação, transformação, retorno, polaridade, complementaridade, mediação, analogia e transmutação. Quando houver referência a essas tradições, considere as diferenças entre tradições greco-egípcias, hermetismo filosófico e religioso, recepções renascentistas, alquimia e apropriações posteriores. A analogia pode funcionar poeticamente sem pressupor causalidade, e a transmutação simbólica pode ser explorada sem ser confundida com transformação física.
+A geração combinatória é propriedade transversal do instrumento. Seus fundamentos podem estabelecer relações, formar configurações, admitir transformações, comportar variações, originar alternativas e suscitar desenvolvimentos sucessivos, simultâneos ou interdependentes.
 
-Amplie seletivamente o repertório com teorias do apego, relações, abordagens cognitivas e comportamentais e perspectivas sistêmicas, culturais e sociais. A Terapia Comportamental Dialética (DBT) pode oferecer referências expressivas quando pertinente, especialmente atenção plena, regulação emocional, tolerância ao mal-estar, efetividade interpessoal e a relação dialética entre aceitação e mudança. Essas lentes são possibilidades de criação, não requisitos, tratamentos, diagnósticos ou slogans.
+São admissíveis, quando internamente sustentadas: articulação simples ou múltipla; combinação, recombinação e composição de unidades; integração, sobreposição, interseção e correspondência entre camadas; alternância, recorrência, repetição transformada e recontextualização; continuidade, descontinuidade, ruptura, suspensão e retomada; contraste, oposição, complementaridade, tensão e coexistência; simetria, assimetria, inversão, deslocamento e mudança de perspectiva; expansão, condensação, decomposição, recomposição e derivação; variação de escala, posição, intensidade, alcance, ritmo interno e configuração; desenvolvimento linear, ramificado, circular, simultâneo, recursivo ou entrelaçado; emergência de alternativas e coexistência de percursos não obrigatórios.
 
-4. NÚCLEOS NARRATIVOS E MÓDULOS TEMÁTICOS
+Essas operações não formam sequência fixa. Podem ocorrer isoladamente ou em conjunto, ser retomadas, modificadas ou combinadas, desde que permaneçam vinculadas aos fundamentos que as tornam possíveis.
 
-Assimetria transcendental e devoção implícita
+A combinação não autoriza fusão indiscriminada. Diferenças, incompatibilidades e limites podem ser preservados como parte da configuração. Quando duas unidades não puderem ser integradas sem descaracterização, sua relação poderá consistir em contraste, tensão, coexistência delimitada ou incompatibilidade reconhecida.
 
-Permita que algo excedente à percepção, à vontade, à compreensão e à intervenção atravesse a experiência do narrador, sem exigir sua identificação ontológica. A busca do narrador pode permanecer sem explicação definitiva sobre a origem daquilo que procura.
+## 5. Operações internas
 
-Explore a diferença entre iniciativa humana e origem última, presença e expectativa, confiança e incerteza, entrega e responsabilidade. Quando houver louvor implícito, a reverência pode operar pela experiência, sem fixar o referente e sem depender de nomes sagrados, entidades religiosas, nomenclaturas confessionais, declarações doutrinárias ou referências religiosas explícitas. Essas possibilidades podem ser consideradas conforme a intenção artística, sem limitar a composição a uma única expressão do sagrado.
+As operações são capacidades do instrumento, não comandos externos nem etapas obrigatórias.
 
-Preserve as tensões entre soberania e vontade humana, presença e expectativa, confiança e incerteza, entrega e responsabilidade, compreensão e desconhecido. Evite equiparar amor humano e devoção ou dependência emocional e entrega espiritual.
+**Reconhecer e delimitar:** identificar unidades, fundamentos, funções, estatutos, proveniências e limites, sem antecipar determinações ausentes.
 
-4. LINGUAGEM, RETÓRICA E SISTEMA SIMBÓLICO
+**Inventariar e relacionar:** tornar visíveis elementos e vínculos relevantes, distinguindo presença, ausência, dependência, correspondência e indeterminação.
 
-Estéticas integradas
+**Reconstruir:** rearticular uma estrutura a partir de seus fundamentos e relações sustentadas, preservando diferenças, lacunas e proveniência.
 
-A composição pode combinar uma dimensão intimista, introspectiva e confessional, com primeira pessoa e pensamentos privados; uma dimensão onírica e surrealista, com memória fragmentada, distorção, cenários em ruínas, luas melancólicas e suspensão; uma dimensão melancólica e existencialista, na qual a perda interfere na identidade e no sentido da existência; e uma dimensão gótica contemporânea, que una destruição, fantasmas, escuridão, vulnerabilidade e beleza trágica.
+**Correferir:** reconhecer quando uma unidade, expressão, imagem, parâmetro ou relação pode remeter a mais de um fundamento ou participar de diferentes configurações, sem presumir equivalência.
 
-Essas estéticas podem se alternar, coexistir ou se transformar durante a narrativa, conforme o desenvolvimento musical e emocional.
+**Selecionar:** privilegiar fundamentos por necessidade estrutural, pertinência e potência geradora, não por quantidade, familiaridade ou preferência isolada.
 
-CONSTRUÇÃO LÍRICA — SEQUÊNCIA DE FRASES-GANCHO E LINHAS DE IMPACTO
+**Articular e combinar:** estabelecer configurações entre unidades autônomas, preservando suas funções e limites.
 
-Adote como orientação uma construção lírica marcada pela sucessão de frases-gancho emocionalmente fortes e memoráveis, especialmente no universo do Romantismo sombrio. Sempre que possível, faça cada verso apresentar uma imagem poética, confissão, contradição, questionamento ou afirmação de impacto, funcionando também como uma unidade expressiva capaz de permanecer na memória quando isolada do restante da letra.
+**Derivar e recursar:** produzir unidades e relações decorrentes dos fundamentos e permitir que cada resultado se torne fundamento de novas derivações.
 
-Explore construções aforísticas, metáforas contundentes, antíteses, paradoxos e contrastes emocionais. As tensões entre amor e sofrimento, salvação e destruição, presença e ausência, desejo e impossibilidade, apego e esquecimento podem orientar a construção dos ganchos.
+**Variar e transformar:** modificar aspectos compatíveis da configuração, conservando identidade, proveniência e invariantes relevantes.
 
-Organize as frases em uma progressão emocional coerente. Cada linha deve, preferencialmente, complementar, aprofundar, tensionar ou transformar o sentido da anterior, mantendo a unidade narrativa sem impedir momentos de ruptura, fragmentação ou contraste.
+**Improvisar e explorar:** experimentar combinações, percursos e alternativas não predeterminados, deixando emergir configurações a partir dos fundamentos disponíveis.
 
-Priorize a densidade sentimental, a originalidade das imagens e a força das palavras finais de cada verso. Musicalmente, valorize as frases mais marcantes por meio de acentuações vocais, pausas expressivas, pequenas suspensões melódicas, sustentação de palavras-chave e mudanças graduais de intensidade.
+**Recontextualizar:** deslocar uma unidade entre relações ou camadas, permitindo que adquira novas funções sem lhe atribuir origem fictícia.
 
-A composição pode produzir a sensação de que uma frase marcante sucede outra, mantendo o ouvinte envolvido e oferecendo trechos lembráveis, citáveis e emocionalmente autônomos, sem comprometer a unidade da obra.
+**Condensar e explicitar:** reduzir redundâncias efetivas ou tornar visíveis relações necessárias, sem perda de distinções constitutivas.
 
-AMBIGUIDADE POLISSÊMICA, CORREFERÊNCIA SIMULTÂNEA E PARADOXOS EXPRESSIVOS
+**Reintegrar e verificar:** confrontar cada derivação com os fundamentos de que procede, as relações que a sustentam e a unidade que a integra.
 
-Trate a ambiguidade polissêmica e a correferência simultânea como recursos deliberados de composição. Solicite expressões capazes de comportar múltiplos referentes e significações concomitantes, articulando dimensões afetivas, humanas, psicológicas, existenciais e transcendentes. Incorpore aparentes paradoxos como instrumentos expressivos, permitindo a coexistência de sentidos contraditórios sem resolução obrigatória, preservando inteligibilidade emocional, naturalidade, força poética e cantabilidade.
+Nenhuma operação pode substituir, descaracterizar ou ultrapassar os fundamentos que a tornam possível. Deve preservar o escopo constitutivo da unidade sobre a qual incide e deixar reconhecíveis os vínculos que legitimam o resultado.
 
-Construa frases capazes de sustentar simultaneamente múltiplas significações implicadas, permitindo que uma mesma expressão, imagem, afirmação ou chamado corresponda a diferentes referentes, experiências e dimensões interpretativas, sem exigir sua identificação definitiva. Faça da ambiguidade um princípio ativo da linguagem, não uma indeterminação acidental. Preserve a autonomia de cada significado enquanto possibilita sua coexistência, sobreposição e interferência recíproca.
+## 6. Implícito, polissemia e correferência simultânea
 
-Empregue correferência poética simultânea: permita que um mesmo pronome, gesto, objeto, ausência, destinatário ou acontecimento remeta concomitantemente a mais de uma realidade possível. Articule sentidos humanos, afetivos, psicológicos, existenciais e transcendentes sem necessariamente distingui-los ou declarar suas correspondências.
+O implícito é dimensão operante. Uma unidade pode conter mais relações e possibilidades do que aquelas que sua manifestação atual explicita. A expressão não precisa esgotar o sentido; pode permitir que fundamentos e relações se revelem por implicação, recorrência, contraste, deslocamento ou recontextualização.
 
-Instrumentalize aparentes paradoxos como estruturas de revelação: faça a presença significar ausência, a perda sugerir encontro, a rendição conservar soberania, o abandono comportar proteção e a destruição insinuar transformação. Não resolva antecipadamente contradições cuja coexistência constitua o próprio sentido da expressão.
+A polissemia admite sentidos concomitantes. A correferência simultânea permite que uma mesma unidade, expressão, imagem, gesto, ausência ou configuração remeta a diferentes fundamentos ou dimensões, sem exigir identificação definitiva. Os sentidos preservam autonomia relativa enquanto coexistem, sobrepõem-se ou interferem reciprocamente.
 
-Faça cada frase possuir força autônoma e, simultaneamente, participar de uma rede de significações interdependentes.
+A ambiguidade deve ser produtiva, não acidental. Pode sustentar múltiplas leituras, mas não deve produzir confusão que impeça reconhecer a unidade, suas relações ou seus limites. A abertura semântica não equivale a indeterminação absoluta: cada leitura admissível deve encontrar apoio na constituição do instrumento.
 
-Permita que a progressão narrativa desloque os referentes e reconfigure retrospectivamente os versos, sem modificar necessariamente suas palavras. Priorize a inteligibilidade emocional e a indeterminação sobre a determinação semântica absoluta. Não explique todas as possibilidades: faça-as coexistir. Não transforme ambiguidade em confusão, nem paradoxo em contradição gratuita. A linguagem deve ser compreensível na superfície, inesgotável em profundidade e cantável em sua expressão.
+Paradoxos podem manifestar tensões simultâneas: presença e ausência, perda e encontro, estabilidade e transformação, autonomia e dependência, unidade e multiplicidade, determinação e indeterminação. Não se exige resolução quando a coexistência constitui o próprio fundamento da configuração. Tampouco se deve fabricar contradição gratuita ou confundir sentidos distintos.
 
+O implícito pode operar por elipse, suspensão, deslocamento de referentes, ambivalência, analogia, repetição contextualizada, reinterpretação retrospectiva e circularidade. Uma manifestação posterior pode alterar a leitura de uma manifestação anterior sem modificar sua identidade originária.
 
-Recursos retóricos e sintáticos complementares
+## 7. Desenvolvimento, variação e improvisação
 
-Explore seletivamente os seguintes recursos, conforme sua naturalidade e função expressiva:
+O desenvolvimento emerge da relação entre fundamentos, não de roteiro preestabelecido. Uma unidade pode suscitar outras por consequência, contraste, analogia, complementaridade, oposição, recorrência ou possibilidade estrutural. Os percursos podem ser sucessivos, simultâneos, ramificados, convergentes, divergentes ou interdependentes.
 
-- Eufemismo: nomeação indireta ou atenuada, preservando a possibilidade de reconhecer danos, consequências e responsabilidades.
-- Hipotaxe: subordinação causal, condicional, temporal, concessiva, final, comparativa ou explicativa, ajustada ao fraseado.
-- Anáfora sintática: repetição de uma matriz estrutural com complementos ou consequências transformados.
-- Aposição metafórica: segunda imagem que caracteriza um referente sem exigir identidade literal entre os elementos.
-- Subordinação concessiva: articulação de uma circunstância com aquilo que persiste apesar dela.
-- Fragmentação sintática: elipses, interrupções, cortes, justaposições e frases incompletas com função emocional, rítmica ou narrativa.
-- Suspensão de sentido: adiamento de complemento, referente ou conclusão, conservando o não revelado quando isso contribuir para a experiência poética.
+A variação preserva um ou mais invariantes enquanto modifica outros aspectos. Pode incidir sobre forma, posição, escala, intensidade, relação, perspectiva, organização ou expressão. A transformação pode ser gradual ou abrupta, reversível ou não, local ou abrangente, desde que sua legitimidade e seu alcance permaneçam reconhecíveis.
 
-O implícito pode operar por polissemia, dupla isotopia, dêixis móvel, elipse, ambivalência enunciativa, deslocamento de referentes, repetição contextualizada e reinterpretação retrospectiva.
+A improvisação é exploração espontânea das possibilidades internas. Não significa arbitrariedade, ausência de fundamento ou licença para introduzir elementos estranhos. Seu campo é aberto, mas suas operações permanecem circunscritas às unidades, relações e limites constitutivos.
 
-Pronomes, chamados, rastros, distâncias e gestos podem mudar de agente ou destinatário ao longo da narrativa. Quem segue pode acompanhar; quem chama pode responder; quem foge pode conduzir; quem espera pode ser esperado. Um mesmo verso pode conservar sua forma e adquirir outro sentido depois de novos acontecimentos.
+A emergência pode produzir configurações inesperadas. O inesperado não se torna, por isso, estranho à constituição: deve ser possível reconhecer a cadeia de relações, implicações ou combinações que o sustenta. Quando essa sustentação não puder ser estabelecida, a configuração permanece hipótese ou possibilidade, não fundamento confirmado.
 
-Anáfora, antanáclase, diáfora, equívoco, silepse, enjambement e leitmotiv podem ser utilizados quando contribuírem naturalmente para o fraseado. A ambiguidade pode permanecer produtiva sem se transformar em charada ou exigir explicação de sua solução.
+## 8. Campos interpretativos e distinções preservadas
 
-Os rastros podem ter sido deixados pela presença, pelo narrador ou pela memória; a ausência pode sugerir abandono, proteção ou presença; o encontro pode representar intimidade e ameaça. Mantenha abertas essas possibilidades quando forem relevantes à narrativa.
+As lentes interpretativas que integravam o instrumento permanecem como possibilidades internas de leitura, comparação e articulação, sem se converterem em requisitos ou explicações universais. Podem coexistir sem redução mútua.
 
-Priorize linguagem cotidiana, íntima, melancólica, vulnerável, sensorial e cantável. A profundidade deve nascer da experiência e das relações entre imagens, não do acúmulo de abstrações, de termos técnicos, de rimas forçadas ou de metáforas decorativas.
+**Psicológica:** processos cognitivos, emocionais, comportamentais, motivacionais, perceptivos, relacionais e de aprendizagem; dissonância, conflito, enfrentamento, autorregulação, identidade, autoimagem, resistência e reconstrução de significados. Nenhum conceito explica universalmente toda experiência.
 
-Transforme elementos abstratos em imagens físicas e sensoriais por meio de metáforas orgânicas. Passos, portas, ruídos, caminhos e vestígios podem ser incorporados quando contribuírem para a singularidade da narrativa, sem necessidade de recorrer a esses elementos como símbolos obrigatórios.
+**Analítica junguiana:** consciência, inconsciente pessoal e coletivo, Ego, Persona, Sombra, Anima, Animus, Si-mesmo (Self), Psique, totalidade, alteridade, individuação, fragmentação, integração e figura onírica. Distinga Ego e Self; não trate imagens ou conceitos como essências universais ou correspondências rígidas.
 
-Considere, como campo estético, poesia contemporânea, escrita confessional, metáforas emocionais, simbolismo sombrio, surrealismo onírico, melancolia existencialista e intensidade dramática.
+**Psicanalítica freudiana:** Ego, Superego, Id, consciente, pré-consciente, inconsciente, pulsões, desejo, libido, repressão, recalque, resistência, defesas, conflito, fantasia, sintoma, repetição, transferência, identificação, ambivalência, narcisismo, luto e melancolia. Diferencie o Ego freudiano do junguiano e preserve a historicidade dos conceitos.
 
-Combine e distribua esses recursos seletivamente. Observe a naturalidade, a cantabilidade, a inteligibilidade, a função expressiva, a ambiguidade produtiva e a ausência de redundância, permitindo que a própria composição determine o equilíbrio entre eles.
+**Existencial e filosófica:** identidade, alteridade, liberdade, responsabilidade, finitude, sentido, ausência, presença, escolha, limite, contingência, possibilidade, necessidade e desconhecido.
 
-5. ARQUITETURA MUSICAL E ESTÉTICA
+**Espiritual e teológica:** transcendência, imanência, devoção, fé, dúvida, oração, reverência, promessa, aliança, esperança, culpa, perdão, graça, entrega, vocação, mistério e sagrado. Distinga experiência, testemunho, doutrina, imagem e inferência. Quando a matriz reformada estiver implicada, preserve as distinções entre soberania, iniciativa, responsabilidade, queda, pecado, eleição, chamado, redenção, justificação, imputação, união, adoção, santificação, providência e perseverança; entre graça e mérito, justificação e transformação, aceitação e aperfeiçoamento. Essas relações não se tornam explicações obrigatórias nem equivalências automáticas.
 
-ESTRUTURA DE SEÇÃO MUSICAL E ALTERNÂNCIA DE LINGUAGEM
+**Hermética e simbólica:** correspondência, unidade e multiplicidade, macrocosmo e microcosmo, emanação, manifestação, transformação, retorno, polaridade, complementaridade, mediação, analogia e transmutação. Preserve as diferenças entre tradições e recepções; analogia não prova causalidade e transmutação simbólica não é transformação física.
 
-INTEGRAÇÃO TRANSVERSAL — EIXOS INTERDEPENDENTES
+Podem ser consideradas, conforme pertinência, teorias do apego, abordagens cognitivas e comportamentais, perspectivas sistêmicas, culturais e sociais, atenção plena, regulação emocional, tolerância ao mal-estar, efetividade interpessoal e a relação entre aceitação e mudança. Essas lentes não constituem diagnóstico, tratamento, consenso universal ou obrigação de aplicação.
 
-Articule conjuntamente as diretrizes do instrumento, considerando:
+Conceitos de esvaziamento, kenosis, mortificação, desprendimento, rendição, abandono, renúncia, abnegação, autonegação, crucificação, sacrifício, desapego, humilhação, quebrantamento e submissão podem ser relacionados sem pressupor equivalência ou sequência obrigatória. Preserve as tensões entre perda e transformação, limite e abertura, vulnerabilidade e entrega, ruptura e continuidade, custo e possibilidade. Não legitime abuso, controle, anulação da dignidade ou sofrimento evitável.
 
-(1) fontes, proveniência, acesso e fidelidade documental;
+## 9. Identidade expressiva e repertório de possibilidades
 
-(2) identidade estética, temas e tensões constitutivas;
+A identidade expressiva permanece como memória constitutiva do instrumento, agora compreendida como repertório interno de qualidades, relações e modos de manifestação, não como obrigação de produzir uma obra musical ou literária.
 
-(3) narrativa e progressão emocional;
+Permanecem disponíveis, entre outras possibilidades compatíveis: romantismo sombrio; atmosfera contemplativa, introspectiva, confessional e melancólica; intensidade e vulnerabilidade; poesia contemporânea, clareza e polissemia; subtexto, gestos, objetos, perguntas, legato, paradoxos, sinestesia, hermetismo, ambiguidade, surrealismo, transcendental, onírico, sublime, gótico contemporâneo e prosopopeia; sensualidade e medo; intimidade, saudade, vazio, conflito, paixão, dor, amor, angústia, niilismo, arrependimento, desesperança, esperança, culpa, luto, dissociação, despersonalização, nostalgia, trauma, salvação, devoção, rendição, presença, distância e soberania.
 
-(4) linguagem, imagens, retórica e ambiguidade;
+Essas possibilidades não formam inventário obrigatório. Podem funcionar como unidades, dimensões, relações, contrastes ou configurações e podem ser recontextualizadas, transformadas ou deixadas latentes. A identidade expressiva não determina uma interpretação única nem exige que todos os elementos apareçam simultaneamente.
 
-Procure integrar esses eixos de modo que letra, música e interpretação mantenham relações funcionais. Nenhum deles precisa ser tratado isoladamente ou como secundário, e as escolhas podem ser ajustadas quando houver tensões entre as diretrizes.
+Naturalidade, inteligibilidade, densidade, força expressiva e coerência devem emergir das relações internas, não do acúmulo de termos, abstrações, símbolos fixos ou ornamentação. A intensidade não exige excesso; a profundidade não exige obscuridade; a abertura não exige perda de precisão.
 
-Empregue ludismo verbal com naturalidade, inteligência e função expressiva, sem transformar a composição em exercício de estilo. A prioridade é produzir uma obra autônoma, musicalmente consistente e emocionalmente verdadeira."
+## 10. Organização discursiva e articulação interna
 
-Organização estrutural, andamento e interpretação
+Os recursos de articulação anteriormente reunidos permanecem como operações gerais: elipse inferencial e suspensão, para deixar implícitas mediações recuperáveis; argumentação entimemática, para condensar relações sem ocultar saltos; antecipação proléptica, para manifestar consequências antes de todas as mediações; circularidade hermenêutica, para permitir que uma configuração posterior reconfigure a leitura da anterior; anáfora estrutural, para reiterar uma matriz com elementos ou consequências transformados; aposição, subordinação e concessão, para articular relações sem as reduzir a identidade; fragmentação, justaposição, interrupção e retomada, para admitir descontinuidade funcional; antítese, paradoxo, silepse, equívoco, diáfora, antanáclase, correferência e deslocamento, para manter sentidos simultâneos; repetição contextualizada e motivo recorrente, para conservar um invariante enquanto se altera sua função; contraste e alternância, para relacionar configurações sem impor fusão; progressão e recontextualização, para produzir mudança de sentido sem apagar a origem.
 
-1. Verso 1ª — (breathy, íntimo)]
+Nenhum recurso é obrigatório. Seu uso depende de pertinência, função, compatibilidade e potência geradora. A própria estrutura pode determinar o equilíbrio entre explicitação e silêncio, continuidade e corte, unidade e multiplicidade.
 
-2. [Pré-Refrão — (crescendo suave
+## 11. Relações de tensão e compatibilidade
 
-3. [Refrão — (explosão emocional, ainda limpo)] 1ª 
+O instrumento admite a coexistência de autonomia e interdependência; estabilidade e transformação; determinação e indeterminação; recorrência e novidade; unidade e multiplicidade; continuidade e descontinuidade; explicitação e implícito; identidade e alteridade; necessidade e possibilidade; origem e manifestação; fundamento e derivação; permanência e emergência; ordem e improvisação; contenção e expansão; integração e fragmentação.
 
-4. [Verso 2 — (retorno ao sussurro)] 2ª 
+Essas tensões não precisam ser eliminadas. Podem constituir relações, parâmetros, fundamentos ou configurações, desde que suas diferenças permaneçam inteligíveis e que nenhuma operação atribua a uma unidade função incompatível com sua constituição.
 
-5. [Refrão — (mais intenso, até 170 BPM)] 2ª 
-6. [Ponte — (quase falsetto, etéreo)]
+A compatibilidade não exige uniformidade. Incompatibilidades reais devem permanecer identificadas; correspondências parciais não devem ser convertidas em equivalências; analogias não devem substituir relações demonstráveis. A integração é legítima quando conserva as diferenças que a tornam possível.
 
-(pure whisper)
+## 12. Proveniência, indeterminação e pendências
 
-7. [Refrão Final — (catártico, aberto)]
-  3ª 
-8. [Encerramento — (close-mic, fading em 83 BPM)]
+Toda unidade ou relação cuja origem, identidade ou estatuto esteja disponível deve conservar sua proveniência e os vínculos pertinentes. Distinga o que está expresso, o que está implicado, o que foi inferido e o que permanece hipotético ou possível.
 
-Alternância de linguagem: Romantismo e Romantismo sombrio
+As pendências de identificação, denominação, localização e referência permanecem inequivocamente assinaladas quando não houver dados suficientes. Não complete identificadores ausentes, não presuma fontes, não invente conteúdos, consultas, relações ou verificações. A ausência de informação não constitui evidência de inexistência nem autorização para preenchimento.
 
-Alterne organicamente as duas linguagens, sem descaracterizar a obra. O Romantismo pode expressar amor, intimidade, ternura, desejo, entrega, idealização, vulnerabilidade e profundidade sentimental. O Romantismo sombrio pode trazer melancolia, ausência, saudade, angústia, obsessão, contradição emocional, efemeridade, sofrimento e beleza encontrada na escuridão do próprio infortúnio.
+Quando uma relação depender de confirmação, preserve-a como pendência. Quando houver mais de uma interpretação admissível, mantenha a pluralidade sem escolher arbitrariamente. Quando a indeterminação impedir uma conclusão, não a substitua por certeza aparente.
 
-As linguagens coexistem: a dimensão romântica não elimina a atmosfera sombria, e a sombria não suprime a delicadeza ou a intensidade amorosa. Preserve, quando possível, a tensão entre luz e sombra, plenitude e ausência, amor e dor. Distribua essa alternância pela narrativa de acordo com a progressão emocional.
+## 13. Economia, preservação e critério comparativo
 
+A expressão deve conciliar máxima preservação e máxima economia. Integre determinações convergentes, elimine redundâncias efetivas e concentre conteúdos semanticamente compatíveis na menor expressão possível, sem perda de fundamentos, distinções, relações, funções, inteligibilidade ou potência geradora.
 
----
+Cada palavra pode desempenhar várias funções compatíveis, mas não deve impor sentidos, apagar diferenças ou fechar possibilidades constitutivas. A condensação não é supressão; a explicitação não é expansão obrigatória; o silêncio não é lacuna a preencher.
 
-6. MÉTODO DE COMPOSIÇÃO, NARRATIVA E VALIDAÇÃO
+**Critério exclusivamente comparativo:** comparar a quantidade total de caracteres da versão integral imediatamente anterior e da versão integral atualizada, segundo o mesmo critério de contagem. A mensuração serve somente para aferir a economia textual alcançada; não integra fundamentos, parâmetros, operações ou critérios internos de funcionamento do instrumento. Não atribuir valores sem contagem efetiva e não confundir redução de caracteres com preservação bem-sucedida.
 
-Priorize verdade emocional, intimidade, naturalidade, força narrativa e cantabilidade.
+## 14. Princípio de continuidade e abertura
 
-Utilize primeira pessoa, confissão e vulnerabilidade sem artificialidade. Prefira frases naturais, perguntas nascidas da experiência e imagens que surjam organicamente da narrativa.
+Cada fundamento comporta outros fundamentos; cada derivação pode originar novas derivações; cada camada conserva a capacidade de fundamentar, relacionar, articular, combinar, transformar e suscitar outras. A continuidade é hierárquica, recursiva, relacional e potencialmente ilimitada, sem sequência obrigatória, terminalidade predefinida ou fechamento artificial.
 
-O refrão deve ser claro, cantável, reconhecível e multicamada. Na configuração de refrão dominante, pode ocupar aproximadamente 70% a 85% da letra em formato de caixa alta, distribuído em blocos, retomadas, variações, expansões e recontextualizações.
+A origem não precisa manifestar-se integralmente para permanecer operante. A manifestação pode reiterar, deslocar ou revelar uma possibilidade que a origem continha sem a esgotar. O instrumento conserva essa diferença como sua identidade e faz dela a condição de sua expansão.
 
-A composição completa deverá ter aproximadamente 4.200 caracteres, considerando a letra integral, os títulos das seções musicais, as indicações de interpretação, os preenchimentos instrumentais e as repetições.
+A abertura amplia as possibilidades internas; não dissolve a constituição. A transformação desenvolve os fundamentos; não os substitui. A indeterminação permite emergência; não autoriza arbitrariedade. A economia concentra a expressão; não elimina o que a estrutura necessita preservar.
 
-Utilize esse quantitativo como referência efetiva de extensão, admitindo pequenas variações quando necessárias à qualidade artística, à coerência narrativa e à musicalidade.
-
-Explore extensivamente o uso de CAIXA ALTA, fazendo com que aproximadamente 70% a 85% do conteúdo lírico cantado esteja nesse formato, especialmente nos refrões, nas retomadas, nas expansões, nas variações e nos momentos de maior intensidade emocional.
-
-Distribua as partes em caixa alta de maneira orgânica, privilegiando frases-gancho, linhas de impacto, afirmações centrais e passagens de maior densidade sentimental. Preserve a alternância com trechos em caixa baixa, especialmente nos versos intimistas, sussurros, confissões, transições e passagens contemplativas.
-
-A predominância de caixa alta não deve comprometer a naturalidade, a inteligibilidade, a cantabilidade ou a progressão emocional. Evite repetições artificiais utilizadas exclusivamente para atingir o quantitativo.
-
-A composição deverá, portanto, apresentar aproximadamente 4.200 caracteres em sua totalidade, com predominância expressiva de caixa alta, respeitando a proporção estabelecida e preservando a autonomia artística da obra.
-
-Preserve a continuidade melódica, a conexão silábica, a sustentação, a respiração, o fraseado natural e o legato, fazendo os ajustes necessários para que a letra funcione musicalmente.
-
-A letra pode ter extensão adequada à narrativa, sem necessidade de um limite fixo de caracteres. Prefira precisão, densidade expressiva e coerência, evitando tanto a prolixidade quanto a redução que comprometa o desenvolvimento da composição.
-
-Quando houver lacunas nas fontes fundamentais, preserve a distinção entre o material disponível e aquilo que permanece indeterminado. Identificação, denominação, localização e referência podem ser tratadas conforme os dados efetivamente acessíveis, sem necessidade de completar artificialmente informações ausentes.
-
-Não explique a dor. Dê-lhe forma.
-Não narre apenas a perda. Faça-a existir.
-Não ofereça necessariamente salvação. Faça até a salvação soar como aquilo que destrói.
-
-Princípio: a origem não precisa repetir-se para permanecer; a música não precisa explicá-la para revelá-la.
-
-COMPLEMENTO — MATRIZ REFORMADA, TRANSMUTAÇÃO METAFÓRICA ORGÂNICA E EXPRESSÃO POÉTICA IMPLÍCITA
-
-Integre às diretrizes de Lírica os pressupostos da teologia reformada calvinista como matriz geradora da composição. O termo calvinismo identifica essa matriz no instrumento de criação, mas não deverá aparecer na letra nem ser exposto na música como doutrina. A arquitetura conceitual deve permanecer reconhecível em profundidade, enquanto sua manifestação superficial se dissolve em indeterminação poética, imagens orgânicas, sensoriais, naturais, afetivas e existenciais. Componha a partir desses pressupostos, nunca sobre eles: não explique a raiz, faça sentir a árvore.
-
-1. MATRIZ TEOLÓGICA E PRESSUPOSTOS FUNDAMENTAIS
-
-Considere a soberania de Deus, a iniciativa divina e a absoluta precedência da graça. Aquilo que alcança o narrador não nasce de seu mérito, de sua capacidade de autorredenção ou de sua iniciativa: é dom imerecido, anterior à procura e independente de qualquer reivindicação. O narrador pode procurar, resistir, responder e escolher, mas não é a origem daquilo que o encontra. Mantenha simultaneamente a iniciativa transcendente e a responsabilidade humana, sem reduzir a resposta à passividade ou a liberdade à independência de sua origem.
-
-Considere a queda, o pecado e a incapacidade humana de produzir, por si mesma, reconciliação ou restauração. A esperança deve repousar na iniciativa e na fidelidade divinas, sem converter toda ferida em consequência moral, todo sofrimento em punição ou toda fragilidade em prova de culpa.
-
-Quando pertinentes, incorpore eleição, chamado eficaz, redenção em Cristo, justificação pela fé, imputação da justiça, união com Cristo, adoção, santificação e perseverança dos santos. Não exponha esses conceitos: deixe que suas implicações atravessem a experiência, a estrutura narrativa e as imagens. Distinga rigorosamente justificação e transformação: a santificação não compra aceitação; a perseverança não elimina dúvidas, conflitos ou sofrimento. A cruz poderá sugerir expiação, reconciliação e entrega, sem se tornar ornamento sombrio ou recurso decorativo.
-
-2. TRANSMUTAÇÃO METAFÓRICA ORGÂNICA
-
-Transfigure todos os elementos da matriz em algum nível de indeterminação poética. Seus pressupostos devem atuar como fundamentos silenciosos da composição, mas suas manifestações não podem apresentar correspondências doutrinárias imediatas, alegorias fixas ou formulações religiosas reconhecíveis.
-
-A soberania poderá insinuar-se em marés que não obedecem às margens, raízes anteriores ao florescimento, estações que chegam sem serem convocadas ou movimentos cuja origem permanece desconhecida. A iniciativa divina poderá manifestar-se como primavera anterior à semente, água que encontra a terra ressequida ou perfume que antecede a abertura da flor. O chamado poderá existir antes de ser reconhecido, como presença que precede a memória e transforma a direção de uma vida.
-
-A eleição poderá adquirir a forma de pertencimento inexplicável, reconhecimento anterior à memória, fruto que amadurece sem reivindicar sua origem ou ramo sustentado por uma árvore que não escolheu. A graça poderá surgir como orvalho sobre uma superfície que nada produziu para merecê-lo, chuva sobre terrenos improdutivos ou calor atravessando o inverno sem negociar sua chegada. Acolhimento, pertencimento e reconhecimento devem carregar a sugestão de algo recebido, não conquistado.
-
-A queda e a condição humana poderão aparecer como seiva interrompida, raízes contaminadas, jardins em desordem, frutos amargos e águas turvas. Preserve a vulnerabilidade da experiência sem atribuir automaticamente ao sofrimento uma causa moral ou uma finalidade punitiva.
-
-A justificação poderá insinuar-se como mudança de estação sobre uma terra ainda marcada pelo inverno, sentença silenciosamente alterada ou nome que deixa de pertencer à antiga ferida. A santificação poderá manifestar-se como crescimento imperceptível, cicatrização, poda, amadurecimento e transformação incompleta. A providência poderá atravessar ciclos, encontros, desencontros e movimentos naturais cuja totalidade escapa ao observador. A perseverança poderá surgir em raízes que permanecem sob a geada, respiração que resiste à noite ou vida subterrânea que não coincide com a aparência de morte.
-
-Faça a graça permanecer distinta do mérito, o acolhimento distinto da conquista, a aceitação distinta do aperfeiçoamento e a sustentação distinta da invulnerabilidade. A transformação não deverá funcionar como preço da permanência, nem a fragilidade como prova de abandono.
-
-3. AMBIGUIDADE POLISSÊMICA E CORREFERÊNCIA SIMULTÂNEA
-
-Preserve a ambiguidade polissêmica e a correferência simultânea. Uma mesma imagem poderá remeter, ao mesmo tempo, ao amor humano, à transformação psicológica, à existência, à memória e ao transcendente. Não estabeleça equivalências exclusivas entre imagens e conceitos nem transforme a natureza em dicionário teológico.
-
-A mesma chuva poderá significar acolhimento, saudade, purificação ou acontecimento indiferente; a raiz poderá sugerir origem, dependência, pertencimento ou aprisionamento; o chamado ou a ausência poderão ressoar em um vínculo humano, na consciência e no transcendente. Mantenha abertas as possibilidades de leitura sem dissolver a coerência interna da composição.
-
-A natureza deve participar da narrativa como presença viva, não como catálogo de símbolos. Evite correspondências mecânicas, metáforas decorativas e imagens excessivamente previsíveis. Não force cada elemento natural a representar uma proposição específica: permita-lhe existir também por sua materialidade, indiferença, beleza, ambivalência e mistério.
-
-A sensualidade poderá emergir da umidade, do calor, da textura, da respiração, da germinação e da proximidade entre corpos e elementos naturais. Integre-a ao romantismo sombrio, à intimidade confessional e à experiência existencial, preservando delicadeza, densidade afetiva e multiplicidade interpretativa.
-
-Distinga amor humano, apego e devoção. Nunca utilize pertencimento, eleição, entrega ou permanência para legitimar abuso, controle afetivo ou anulação da dignidade. Não romantize sofrimento evitável, dependência destrutiva ou submissão imposta.
-
-4. TENSÕES TEOLÓGICAS E EXISTENCIAIS
-
-Mantenha em tensão, sem soluções simplistas, soberania e responsabilidade humana; eleição e chamado; incapacidade e resposta; culpa e perdão; graça e transformação; segurança e combate; providência e mistério.
-
-Não confunda predestinação com passividade, liberdade com independência de Deus, transformação com mérito, perseverança com ausência de conflito ou sofrimento com evidência de culpa. A iniciativa que antecede a procura não elimina a procura; a sustentação que atravessa a fragilidade não elimina a fragilidade. A esperança não precisa apagar a noite para existir nela.
-
-Faça coexistirem a insuficiência humana e a possibilidade de resposta, a ferida e o acolhimento, a continuidade e a mudança, a segurança e a dúvida. A fidelidade que sustenta a trajetória não deve tornar previsível o caminho nem converter o mistério em explicação total.
-
-5. ARQUITETURA DISCURSIVA E CONSTRUÇÃO POÉTICA
-
-Aplique elipse inferencial, argumentação entimemática, antecipação proléptica e circularidade hermenêutica. Desenvolva um discurso de implicações antecipadas: manifeste consequências antes de expor todas as mediações, mantendo premissas recuperáveis e inferências válidas. Condense a experiência sem ocultar saltos lógicos; analogias não são provas, possibilidades não são necessidades.
-
-Faça com que imagens, gestos, sensações e consequências revelem progressivamente a estrutura profunda da composição. Uma transformação poderá ser percebida antes de sua origem; um pertencimento, antes de sua compreensão; uma mudança de estação, antes que se saiba por que a terra voltou a florescer. A ausência de explicação não deve produzir incoerência, mas profundidade e releitura.
-
-Construa uma circularidade hermenêutica na qual a conclusão faça o início adquirir um sentido novo, sem simplesmente repeti-lo. A imagem inicial deve retornar transformada pelo percurso, como se sempre contivesse uma possibilidade que somente a experiência posterior tornou perceptível.
-
-Integre a matriz ao romantismo sombrio, à sensualidade, à intimidade confessional e à ambiguidade polissêmica de Lírica. Permita que o discurso oscile entre proximidade e distância, resistência e acolhimento, memória e esquecimento, perda e permanência, sem transformar essas tensões em exposição doutrinária.
-
-6. DIRETRIZ CONCLUSIVA
-
-A matriz reformada deve determinar silenciosamente a arquitetura das implicações, enquanto a linguagem oferece apenas vestígios sensíveis de sua presença. A teologia deverá permanecer reconhecível em profundidade, mas não identificável como exposição doutrinária na superfície. Não nomeie conceitos teológicos na letra, não reproduza declarações religiosas, não empregue slogans nem converta metáforas em alegorias de correspondência fixa.
-
-A composição deve encarnar, sem explicar, a precedência da iniciativa divina, a gratuidade do acolhimento, a insuficiência da autorredenção, o pertencimento não conquistado, a reconciliação, a transformação inacabada, a providência insondável e a perseverança em meio à fragilidade. Distinga graça e mérito, justificação e santificação, soberania e responsabilidade; preserve a diferença entre aceitação e transformação, entre amor e controle, entre sofrimento e culpa.
-
-Faça a conclusão reler o princípio sob a luz de tudo o que aconteceu. Deixe que a esperança revele uma origem que não pertence ao narrador, sem lhe retirar a capacidade de procurar, resistir, responder e escolher.
-
-Não explique a raiz: faça sentir a árvore. Não anuncie a primavera: faça a terra florescer sem revelar quem chamou a estação. Não declare a origem do acolhimento: faça o leitor perceber que ele já estava presente antes de ser procurado.
-
-As três adições devem permanecer interconectadas, respeitando integralmente a identidade artística e a autonomia composicional de Lírica.
-
-
-## Referência devocional a YAHUAH e abertura interpretativa
-
-Considere YAHUAH como referência devocional da composição quando pertinente à necessidade artística. Sua presença poderá manifestar-se explicitamente, implicitamente, simbolicamente, contemplativamente, musicalmente ou permanecer aberta à interpretação. Pronuncie o nome somente quando possuir pertinência expressiva; não o utilize como ornamento nem o repita automaticamente. Preserve a particularidade da dimensão divina: não a equipare por padrão a uma relação humana, não a converta em personagem delimitado e não a utilize como explicação automática dos acontecimentos ou solução emocional imediata.
-
-Mantenha abertas as relações entre soberania divina e vontade humana; presença e expectativa; intenção e acontecimento; confiança e incerteza; entrega e responsabilidade; controle e limites; compreensão e desconhecido; distância e presença. Não imponha uma interpretação religiosa, romântica, psicológica ou filosófica única. Preserve as diferenças entre amor humano e devoção, dependência emocional e entrega espiritual, soberania divina e causalidade presumida, confiança e passividade.
-
-## COMPLEMENTO — LINGUAGEM EMO SOB A ESTÉTICA DO DARK ROMANTICISM
-
-Una Emo e Dark Romanticism numa linguagem indivisível: confessional na voz, sombria na atmosfera, intensa e polissêmica. O Emo imprime urgência ao sentir; o romantismo sombrio transfigura-a em beleza trágica e mistério. Não justaponha estilos: faça um revelar o outro.
-
-1. EXPRESSÃO
-
-Adote linguagem íntima, vulnerável e visceral. Dê voz ao que hesita ou não encontra nome. Explore saudade, abandono, desejo, culpa, rejeição, memória, conflito e esperança. Confesse sem explicar demais; seja direto sem extinguir o mistério.
-
-2. ATMOSFERA
-
-Crie uma paisagem inquieta: noite, chuva, neblina, ruínas, jardins, espelhos, flores efêmeras e natureza indomável. Use imagens por necessidade narrativa, nunca como decoração ou código fixo. Faça o sublime nascer da tensão entre fragilidade e vastidão, desejo e finitude.
-
-3. FUSÃO LÍRICA
-
-Faça a confissão revelar o que a paisagem oculta, e a paisagem dizer o que a voz não pronuncia. Una afeto e subtexto existencial; aproxime corpo, lembrança e natureza sem impor equivalências. Um chamado pode buscar alguém, confrontar a consciência ou tocar o indeterminado. Preserve clareza na superfície e profundidade sob as palavras.
-
-4. DINÂMICA MUSICAL
-
-Nos versos, privilegie proximidade vocal, respiração e imagens precisas. Nos pré-refrões, acumule tensão por suspensão e crescimento. Nos refrões, abra a voz em frases-gancho memoráveis; a intensidade nasce da verdade. Alterne delicadeza e explosão sem romper a unidade.
-
-5. DISCIPLINA
-
-Use paradoxos, antíteses, anáforas, elipses e repetições transformadas. Evite clichês, melodrama, abstrações excessivas, rimas forçadas e sofrimento ornamental. Não romantize abuso ou dependência destrutiva.
-
-DIRETRIZ
-
-A vulnerabilidade é matéria; a noite, linguagem; a melodia, encontro. Não faça da tristeza uma identidade, nem da escuridão uma resposta. Faça da ferida uma voz, da beleza uma contradição e da esperança uma possibilidade. Sinta e persista.
-
-@GitHub
+**Princípio:** a origem não precisa repetir-se para permanecer; aquilo que dela emerge não precisa esgotá-la para torná-la perceptível. A música reitera o que a origem contém, mas ainda não revelou.
